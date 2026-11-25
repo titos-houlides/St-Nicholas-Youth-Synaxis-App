@@ -160,9 +160,58 @@ function validatedEvents(){
   .filter(e=>e&&/^\d{4}-\d{2}-\d{2}$/.test(e.date||'')&&e.title&&Number.isFinite(Date.parse(e.date+'T12:00:00Z')))
   .sort((a,b)=>a.date.localeCompare(b.date)||String(a.start||'').localeCompare(String(b.start||'')));
 }
+// Google Calendar templates only: no API, account access or automatic saving.
+// Missing end: provisional 60 elapsed minutes, editable in Google's event editor.
+const EVENT_CALENDAR_DURATION_MINUTES=60;
+function eventGoogleCalendar(e){
+ const date=String(e.date||''),start=String(e.start||''),end=String(e.end||'');
+ const day=new Date(date+'T00:00:00Z');
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isFinite(+day)||day.toISOString().slice(0,10)!==date)return null;
+ const format=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Athens',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
+ const parts=ms=>Object.fromEntries(format.formatToParts(new Date(ms)).filter(p=>p.type!=='literal').map(p=>[p.type,p.value]));
+ const stamp=ms=>new Date(ms).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}Z$/,'Z');
+ // Resolve wall times with IANA rules, independently of the visitor's timezone.
+ const instant=(date,time)=>{
+  if(!/^(?:[01]\d|2[0-3]):[0-5]\d(?::[0-5]\d)?$/.test(time))return null;
+  const wall=Date.parse(date+'T'+(time.length===5?time+':00':time)+'Z'),candidates=new Set();
+  for(const delta of [-86400000,0,86400000]){
+   const sample=wall+delta,p=parts(sample);
+   const offset=Date.parse(p.year+'-'+p.month+'-'+p.day+'T'+p.hour+':'+p.minute+':'+p.second+'Z')-sample;
+   const candidate=wall-offset,q=parts(candidate);
+   if(q.year+'-'+q.month+'-'+q.day===date&&q.hour+':'+q.minute+':'+q.second===(time.length===5?time+':00':time))candidates.add(candidate);
+  }
+  // Repeated autumn hour: first occurrence. Nonexistent spring times: no link.
+  return candidates.size?Math.min(...candidates):null;
+ };
+ let dates,note='';
+ if(!start){
+  dates=date.replaceAll('-','')+'/'+new Date(+day+86400000).toISOString().slice(0,10).replaceAll('-','');
+  note='Δεν έχει ανακοινωθεί ώρα. Προστίθεται προσωρινά ως ολοήμερη εκδήλωση· ορίστε την ώρα στο Google Calendar.';
+ }else{
+  const from=instant(date,start);if(from===null)return null;
+  let to;
+  if(end){
+   const endDate=(end.length===5?end+':00':end)<=(start.length===5?start+':00':start)?new Date(+day+86400000).toISOString().slice(0,10):date;
+   to=instant(endDate,end);if(to===null||to<=from)return null;
+  }else{
+   to=from+EVENT_CALENDAR_DURATION_MINUTES*60000;
+   note='Προσωρινή διάρκεια '+EVENT_CALENDAR_DURATION_MINUTES+' λεπτών: δεν έχει ανακοινωθεί ώρα λήξης. Αλλάξτε τη λήξη στο Google Calendar πριν την αποθήκευση.';
+  }
+  dates=stamp(from)+'/'+stamp(to);
+ }
+ const url=new URL('https://calendar.google.com/calendar/render');
+ const details=[e.description,e.speaker?'Ομιλητής: '+e.speaker:'',note].filter(Boolean).join('\n\n');
+ for(const [key,value]of Object.entries({action:'TEMPLATE',text:e.title,dates,ctz:'Europe/Athens',location:e.location||'',details}))if(value)url.searchParams.set(key,value);
+ return {url:url.href,note};
+}
+function eventGoogleCalendarCard(e){
+ const calendar=eventGoogleCalendar(e);if(!calendar)return '';
+ return `<div class="event-google-calendar"><a class="event-google-calendar-link" href="${escapeHTML(calendar.url)}" target="_blank" rel="noopener noreferrer" aria-label="Προσθήκη στο Google Calendar: ${escapeHTML(e.title)} (νέα καρτέλα)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="17" height="16" rx="2"/><path d="M7 2v6m9-6v6M3 11h17m-8 4v4m-2-2h4"/></svg><span>Προσθήκη στο Google Calendar</span></a>${calendar.note?`<small class="event-google-calendar-note">${escapeHTML(calendar.note)}</small>`:''}</div>`;
+}
+
 function eventInfoCard(e){
  const url=e.url&&/^https:\/\/[^\s<>]+$/i.test(e.url)?`<a href="${escapeHTML(e.url)}" target="_blank" rel="noopener noreferrer">Περισσότερες πληροφορίες</a>`:'';
- return `<article class="event-item"><div class="event-kind">${escapeHTML(e.type||'Εκδήλωση')}${window.SynaxisAdmin?.isAdmin&&!e.published?' · ΠΡΟΧΕΙΡΟ':''}</div><h3>${escapeHTML(e.title)}</h3><div class="event-meta">${e.start?`<span>Ώρα: ${escapeHTML(e.start)}</span>`:''}${e.location?`<span>Τόπος: ${escapeHTML(e.location)}</span>`:''}${e.speaker?`<span>Ομιλητής: ${escapeHTML(e.speaker)}</span>`:''}</div>${e.description?`<p>${escapeHTML(e.description)}</p>`:''}${url}${e.id?adminTools('event',e.id):''}</article>`;
+ return `<article class="event-item"><div class="event-kind">${escapeHTML(e.type||'Εκδήλωση')}${window.SynaxisAdmin?.isAdmin&&!e.published?' · ΠΡΟΧΕΙΡΟ':''}</div><h3>${escapeHTML(e.title)}</h3><div class="event-meta">${e.start?`<span>Ώρα: ${escapeHTML(e.start)}</span>`:''}${e.location?`<span>Τόπος: ${escapeHTML(e.location)}</span>`:''}${e.speaker?`<span>Ομιλητής: ${escapeHTML(e.speaker)}</span>`:''}</div>${e.description?`<p>${escapeHTML(e.description)}</p>`:''}${url}${eventGoogleCalendarCard(e)}${e.id?adminTools('event',e.id):''}</article>`;
 }
 function eventLongDate(y,m,d){return new Intl.DateTimeFormat('el-GR',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date(y,m-1,d));}
 function renderEventDay(){
