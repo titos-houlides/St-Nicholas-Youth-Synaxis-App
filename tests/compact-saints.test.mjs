@@ -17,7 +17,7 @@ const cards = records => context.cards(records);
 
 test('Events, unrelated JavaScript, full hymn page and nameday integration remain byte-identical', () => {
   const calendarBoundary='// Ἑτήσιον Ἑορτολόγιον';
-  const withoutRecordingRender=text=>text.slice(0,text.indexOf('function renderRecordings('))+text.slice(text.indexOf('function renderEvents('));
+  const withoutRecordingRender=text=>{text=text.replaceAll('$'+'{eventGoogleCalendarCard(e)}','');return text.slice(0,text.indexOf('function renderRecordings('))+text.slice(text.indexOf('function renderEvents('));};
   assert.equal(withoutRecordingRender(app.slice(0,app.indexOf(calendarBoundary))),withoutRecordingRender(oldApp.slice(0,oldApp.indexOf(calendarBoundary))));
   assert.equal(app.slice(app.indexOf('function showSaintHymn(')), oldApp.slice(oldApp.indexOf('function showSaintHymn(')));
   const css = read('assets/css/style.css').toString();

@@ -49,6 +49,16 @@ test('action is a safe keyboard-native link and retains exact Greek labels',()=>
 test('approved application changes only by the new helper/card action and scoped CSS',()=>{
  const previous=p=>execFileSync('git',['-c','safe.directory='+root.replaceAll('\\','/'),'show','3ca0ffeea010055acede9dfe13516d99dcbc1b16:'+p],{cwd:root}).toString();
  const withoutHelper=app.slice(0,app.indexOf('// Google Calendar templates only:'))+app.slice(app.indexOf('function eventInfoCard('));
- assert.equal(withoutHelper.replace('$'+'{eventGoogleCalendarCard(e)}',''),previous('assets/js/app.js'));
+ assert.equal(withoutHelper.replaceAll('$'+'{eventGoogleCalendarCard(e)}',''),previous('assets/js/app.js'));
  assert.ok(read('assets/css/style.css').toString().startsWith(previous('assets/css/style.css')));
+});
+
+test('each upcoming event also includes its own Google Calendar action',()=>{
+ let rendered='';
+ const scope=vm.createContext({Intl,URL,Date,window:{SYNAXIS_EVENTS:[{date:'2026-11-26',start:'20:00',title:'Upcoming synaxis'}]},main:{querySelector:()=>({})},getAthensDateParts:()=>({year:2026,month:11,day:25}),activeNav(){},escapeHTML:context.escapeHTML,screen(_title,_back,html){rendered=html;}});
+ vm.runInContext(app.slice(app.indexOf('const EVENTS_MONTHS='),app.indexOf('function navigate(')),scope);
+ vm.runInContext('drawEventsCalendar=()=>{};renderEventDay=()=>{};renderEvents();',scope);
+ assert.equal((rendered.match(/class="upcoming-item"/g)||[]).length,1);
+ assert.equal((rendered.match(/class="event-google-calendar-link"/g)||[]).length,1);
+ assert.ok(rendered.includes('Upcoming+synaxis'));
 });
