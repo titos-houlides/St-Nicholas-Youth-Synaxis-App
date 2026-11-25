@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "activatedOn": "2026-11-25",
+  "applicationCommit": "bbec56c2791bcc696c713510246f855ff4a634ab",
+  "project": {
+    "ref": "svkeczjcbsgczvwyblmg",
+    "name": "INANP",
+    "createdNewProject": false
+  },
+  "migration": {
+    "sourceFile": "supabase/migrations/20261125091829_recording_views.sql",
+    "sourceVersion": "20261125091829",
+    "sourceSHA256": "2f7775a28caf5ec8e8d14c90405ddd21e8c4754065bb43b3d733b4cab9149237",
+    "exactPreparedSQLApplied": true,
+    "remoteVersion": "20261125095716",
+    "remoteName": "recording_views",
+    "versionNote": "The authenticated migration integration assigned its own application timestamp. Do not reapply the source filename as a second migration or rewrite the existing remote migration history."
+  },
+  "function": {
+    "name": "recording-views",
+    "status": "ACTIVE",
+    "version": 2,
+    "verifyJWT": false,
+    "sourceBytesMatchPreparedFiles": true,
+    "bundleSHA256": "fae0e712a3c4ec9d99bf038debc06b4c1d1daa61aa6b32c7f56497aff5c9ace1"
+  },
+  "secrets": {
+    "project": "svkeczjcbsgczvwyblmg",
+    "allowedOrigin": "https://orthodox-prayer-gr.netlify.app",
+    "hashSecretConfigured": true,
+    "originSecretConfigured": true,
+    "secretDigestVerificationPassed": true,
+    "secretValuesDisplayed": false,
+    "temporarySecretFileRemoved": true
+  },
+  "verification": {
+    "automated": {
+      "passed": 40,
+      "failed": 0,
+      "skipped": 0,
+      "postActivation": true,
+      "output": "activation-automated-results.txt"
+    },
+    "liveHTTP": {
+      "project": "svkeczjcbsgczvwyblmg",
+      "allowedOrigin": "https://orthodox-prayer-gr.netlify.app",
+      "checks": [
+        {
+          "name": "authorized_origin_preflight",
+          "status": 204
+        },
+        {
+          "name": "unauthorized_origin_denied",
+          "status": 403
+        },
+        {
+          "name": "caller_total_rejected",
+          "status": 400
+        },
+        {
+          "name": "edge_to_restricted_rpc_start",
+          "status": 200,
+          "initialViews": 0
+        },
+        {
+          "name": "edge_early_completion_rejected",
+          "status": 425
+        },
+        {
+          "name": "public_totals_read_no_fabricated_views",
+          "status": 200,
+          "rows": 0
+        }
+      ],
+      "committedPublicViews": 0
+    },
+    "livePostgreSQL": {
+      "isolatedUncommittedFixture": true,
+      "serverWaitSeconds": 10.2,
+      "startAccepted": true,
+      "earlyCompletionRejected": true,
+      "incrementAfterWait": true,
+      "repeatedCompletionNotIncremented": true,
+      "anonymousRead": true,
+      "anonymousUpdateDenied": true,
+      "anonymousRPCDenied": true,
+      "transactionRolledBack": true,
+      "committedTestRecordings": 0,
+      "committedTestViews": 0
+    },
+    "publicREST": {
+      "readStatus": 200,
+      "insertStatus": 401,
+      "updateStatus": 401,
+      "deleteStatus": 401,
+      "rpcStatus": 401,
+      "denialSQLState": "42501",
+      "privateSchemaStatus": 406,
+      "privateSchemaError": "PGRST106",
+      "privateSchemaExposed": false
+    },
+    "originalData": {
+      "recordings": 5,
+      "events": 8,
+      "membership": 1,
+      "audioObjects": 5,
+      "recordingRowsUnchanged": true,
+      "eventRowsUnchanged": true,
+      "membershipRowsUnchanged": true,
+      "audioMetadataUnchanged": true,
+      "existingPoliciesUnchanged": true,
+      "existingBuiltinSecretDigestsUnchanged": 7,
+      "existingAdminFunctionCodeHashUnchanged": true
+    },
+    "afterCleanup": {
+      "publicCounterRows": 0,
+      "privateAttemptRows": 0,
+      "ownUncountedTestTicketRemoved": true
+    }
+  },
+  "advisors": {
+    "preExistingWarning": {
+      "name": "auth_leaked_password_protection",
+      "changed": false,
+      "url": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection"
+    },
+    "intentionalInfo": {
+      "name": "rls_enabled_no_policy",
+      "count": 2,
+      "reason": "The two non-exposed private tables deliberately have no visitor policies. Only the server role has schema/table access; anonymous private schema requests are rejected.",
+      "url": "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy"
+    }
+  },
+  "boundaries": {
+    "netlifyRequests": 0,
+    "netlifyBuilds": 0,
+    "netlifyDeployments": 0,
+    "netlifyUploads": 0,
+    "githubPushes": 0,
+    "frontendCodeChanged": false,
+    "existingRecordingFilesModified": false,
+    "unrelatedMigrations": 0
+  },
+  "limitations": [
+    "No completed public HTTP play was manufactured against existing recordings. The live database increment and deduplication path was verified with an uncommitted rollback fixture; the deployed HTTP path was verified through ticket issuance and early-completion denial.",
+    "The live website will use the counter only after the owner chooses to upload the local frontend. Only the exact authorized production origin is allowed; localhost/preview origins are deliberately not added.",
+    "Project-level secret configuration automatically refreshed Edge Function runtime versions. The existing synaxis-admin function retained identical source hash and authentication settings; it was not separately redeployed.",
+    "Existing provider logs and the previously documented limits of anonymous counting remain applicable."
+  ]
+}

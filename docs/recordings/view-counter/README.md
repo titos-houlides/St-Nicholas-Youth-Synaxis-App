@@ -1,4 +1,6 @@
-# Recording view counter — prepared, not activated in production
+# Recording view counter — Supabase active; frontend release pending
+
+**Status 2026-11-25:** The authorized Supabase activation is complete. See [the activation report](activation-2026-11-25.md). The sections below retain the original preparation/activation procedure from commit bbec56c as historical reference; do not reapply the migration. No frontend deployment or GitHub push was performed.
 
 The tiny eye/total sits beside the recording card's existing chevron, stays visible when collapsed, and uses only scoped grey styling. Native audio controls, downloads, year selection, administration, prayers, Saints and Events retain their existing behavior. Existing recordings show **0** until real counted plays are available; historical views are never backfilled or guessed.
 

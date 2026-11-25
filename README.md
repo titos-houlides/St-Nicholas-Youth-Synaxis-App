@@ -42,7 +42,7 @@ The second command requires a local Chrome installation and uses an isolated loc
 
 ## Recording view counters
 
-Recording cards include a discreet eye/total. Counting requires ten seconds of actual playback and the separately approved backend activation. See [activation, permissions and local test results](docs/recordings/view-counter/README.md). Production counters have not been activated by this implementation.
+Recording cards include a discreet eye/total. Counting requires ten seconds of actual playback and the separately approved backend activation. See [activation, permissions and local test results](docs/recordings/view-counter/README.md). The Supabase backend was activated on 2026-11-25; the live frontend remains unchanged until the owner uploads it. See the [activation report](docs/recordings/view-counter/activation-2026-11-25.md).
 
 ## Supabase and offline use
 
