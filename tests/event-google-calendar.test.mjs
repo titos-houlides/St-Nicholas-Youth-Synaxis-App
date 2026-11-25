@@ -13,15 +13,14 @@ test('Google link preserves Greek metadata, explicit end and source data',()=>{
  assert.equal(p.get('action'),'TEMPLATE');assert.equal(p.get('text'),e.title);
  assert.equal(p.get('ctz'),'Europe/Athens');assert.equal(p.get('location'),e.location);
  assert.equal(p.get('dates'),'20261105T180000Z/20261105T193000Z');
- assert.ok(p.get('details').startsWith(e.description));assert.ok(p.get('details').includes(e.speaker));
+ assert.ok(p.get('details').startsWith(e.description));assert.ok(p.get('details').endsWith(e.speaker));
  assert.equal(context.link(e).note,'');assert.equal(JSON.stringify(e),before);
 });
-test('missing end uses disclosed editable 60 minutes and absent optional metadata is omitted',()=>{
+test('missing end keeps the internal 60 minutes without explanatory text',()=>{
  const p=params(event);
  assert.equal(p.get('dates'),'20261105T180000Z/20261105T190000Z');
- assert.equal(p.has('location'),false);assert.ok(p.get('details').includes('60 λεπτών'));
- assert.ok(p.get('details').includes('δεν έχει ανακοινωθεί ώρα λήξης'));
- assert.ok(context.card(event).includes('event-google-calendar-note'));assert.equal('end' in event,false);
+ assert.equal(p.has('location'),false);assert.equal(p.has('details'),false);assert.equal(context.link(event).note,'');
+ assert.ok(!context.card(event).includes('event-google-calendar-note'));assert.equal('end' in event,false);
 });
 test('Athens winter/summer rules and both DST transitions preserve precise instants',()=>{
  assert.equal(params({...event,date:'2026-07-05',end:'21:00'}).get('dates'),'20260705T170000Z/20260705T180000Z');
@@ -61,4 +60,5 @@ test('each upcoming event also includes its own Google Calendar action',()=>{
  assert.equal((rendered.match(/class="upcoming-item"/g)||[]).length,1);
  assert.equal((rendered.match(/class="event-google-calendar-link"/g)||[]).length,1);
  assert.ok(rendered.includes('Upcoming+synaxis'));
+ assert.ok(!rendered.includes('event-google-calendar-note'));
 });

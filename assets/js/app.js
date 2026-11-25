@@ -195,7 +195,6 @@ function eventGoogleCalendar(e){
    to=instant(endDate,end);if(to===null||to<=from)return null;
   }else{
    to=from+EVENT_CALENDAR_DURATION_MINUTES*60000;
-   note='Προσωρινή διάρκεια '+EVENT_CALENDAR_DURATION_MINUTES+' λεπτών: δεν έχει ανακοινωθεί ώρα λήξης. Αλλάξτε τη λήξη στο Google Calendar πριν την αποθήκευση.';
   }
   dates=stamp(from)+'/'+stamp(to);
  }
@@ -206,7 +205,7 @@ function eventGoogleCalendar(e){
 }
 function eventGoogleCalendarCard(e){
  const calendar=eventGoogleCalendar(e);if(!calendar)return '';
- return `<div class="event-google-calendar"><a class="event-google-calendar-link" href="${escapeHTML(calendar.url)}" target="_blank" rel="noopener noreferrer" aria-label="Προσθήκη στο Google Calendar: ${escapeHTML(e.title)} (νέα καρτέλα)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="17" height="16" rx="2"/><path d="M7 2v6m9-6v6M3 11h17m-8 4v4m-2-2h4"/></svg><span>Προσθήκη στο Google Calendar</span></a>${calendar.note?`<small class="event-google-calendar-note">${escapeHTML(calendar.note)}</small>`:''}</div>`;
+ return `<div class="event-google-calendar"><a class="event-google-calendar-link" href="${escapeHTML(calendar.url)}" target="_blank" rel="noopener noreferrer" aria-label="Προσθήκη στο Google Calendar: ${escapeHTML(e.title)} (νέα καρτέλα)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="17" height="16" rx="2"/><path d="M7 2v6m9-6v6M3 11h17m-8 4v4m-2-2h4"/></svg><span>Προσθήκη στο Google Calendar</span></a></div>`;
 }
 
 function eventInfoCard(e){
