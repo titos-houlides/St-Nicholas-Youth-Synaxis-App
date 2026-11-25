@@ -1,0 +1,7 @@
+project_id = "st-nicholas-youth-synaxis-app"
+
+# Anonymous visitors do not have user JWTs. The handler validates the payload,
+# origin, ticket and server-side rate limits; publishable keys are not JWTs.
+[functions.recording-views]
+verify_jwt = false
+entrypoint = "./functions/recording-views/index.js"

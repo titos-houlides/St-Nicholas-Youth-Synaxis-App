@@ -25,6 +25,11 @@ test('all original files survive; Phase 1 snapshots and untouched files preserve
     // The Saints feature intentionally changes these two presentation files.
     // Validate their Phase 1 snapshot here; compact-saints.test.mjs separately
     // enforces the permitted feature boundaries against that snapshot.
+    // The only admin integration change supplies its existing public client to the counter.
+    if(destination==='assets/js/admin/admin.js'){
+      assert.deepEqual(Buffer.from(read(destination).toString().replace(' window.SynaxisRecordingViews?.configure({client:sb,url:API,key:KEY});\n','')),expected);
+      continue;
+    }
     const actual = ['assets/js/app.js', 'assets/css/style.css', 'index.html', 'sw.js'].includes(destination)
       ? execFileSync('git', ['-c', `safe.directory=${root.replaceAll('\\', '/')}`, 'show',
         `${structureBaseline}:${destination}`], { cwd: root, maxBuffer: 5 * 1024 * 1024 })

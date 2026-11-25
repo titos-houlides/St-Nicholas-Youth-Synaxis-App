@@ -41,7 +41,7 @@ test('all literal runtime references exist with exact case; script order is reta
   assert.deepEqual(scripts, ['assets/js/data/prayers.js', 'assets/js/data/calendar/saints.js',
     'assets/js/data/calendar/saints-additional.js', 'assets/js/data/calendar/saints-bulk.js',
     'assets/js/data/calendar/saints-rubrics.js', 'assets/js/data/calendar/saints-editorial.js', 'assets/js/data/events.js',
-    'assets/js/data/recordings.js', 'assets/js/admin/admin.js', 'assets/js/app.js']);
+    'assets/js/data/recordings.js', 'assets/js/recordings/recording-views.js', 'assets/js/admin/admin.js', 'assets/js/app.js']);
   assert.ok(read('assets/js/app.js').toString().includes("register('./sw.js')"));
   assert.equal(json('manifest.webmanifest').start_url, './');
   assert.equal(json('manifest.webmanifest').scope, './');

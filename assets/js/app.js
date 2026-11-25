@@ -126,15 +126,18 @@ function renderRecordings(){
  const filtered=all.filter(x=>x&&x.title&&(isAdmin||x.file)&&String(x.year||'2026-2027')===chosenRecordingsYear)
    .sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
  const items=filtered.map(x=>{
+   const recordingId=String(x.id||'').toLowerCase();
+   const views=`<span class="synaxis-recording-views" data-recording-views="${escapeHTML(recordingId)}" role="img" aria-label="Προβολές: 0" title="Προβολές"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.5"/></svg><span data-recording-view-count>0</span></span>`;
    const audio=String(x.file||'');
    const validAudio=/^(?:\.\/|\/[^/]|[a-zA-Z0-9_.-])[^?#]*\.(?:mp3|m4a|ogg|wav)(?:[?#].*)?$|^https:\/\/[^\s]+$/i.test(audio);
    const player=validAudio?`<audio controls preload="none" src="${escapeHTML(audio)}" aria-label="Ηχογράφηση: ${escapeHTML(x.title)}"></audio>`:'<p class="admin-note">Δεν έχει προστεθεί αρχείο ήχου.</p>';
    const download=validAudio?recordingDownloadLink(audio,x.title):'';
-   return `<article class="synaxis-recording"><details class="synaxis-recording-details" name="synaxis-one-open"><summary class="synaxis-recording-toggle"><span class="synaxis-recording-title">${escapeHTML(x.title)}</span><svg class="recording-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="synaxis-recording-content">${x.date?`<p class="recording-meta">${escapeHTML(x.date)}</p>`:''}${x.description?`<p>${escapeHTML(x.description)}</p>`:''}${isAdmin&&!x.published?'<p class="synaxis-draft">Πρόχειρο — μη δημοσιευμένο</p>':''}${player}${download}${isAdmin&&x.id?adminTools('recording',x.id):''}</div></details></article>`;
+   return `<article class="synaxis-recording" data-recording-id="${escapeHTML(recordingId)}" data-recording-public="${x.published!==false}"><details class="synaxis-recording-details" name="synaxis-one-open"><summary class="synaxis-recording-toggle"><span class="synaxis-recording-title">${escapeHTML(x.title)}</span>${views}<svg class="recording-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><div class="synaxis-recording-content">${x.date?`<p class="recording-meta">${escapeHTML(x.date)}</p>`:''}${x.description?`<p>${escapeHTML(x.description)}</p>`:''}${isAdmin&&!x.published?'<p class="synaxis-draft">Πρόχειρο — μη δημοσιευμένο</p>':''}${player}${download}${isAdmin&&x.id?adminTools('recording',x.id):''}</div></details></article>`;
  }).join('');
  const adminAdd=isAdmin?'<div class="synaxis-admin-toolbar"><button type="button" class="synaxis-add-button" data-admin-action="new-recording">＋ Προσθήκη ηχογράφησης</button></div>':'';
  const switcher=`<div class="synaxis-year-tabs" role="group" aria-label="Ακαδημαϊκό έτος">${years.map(y=>`<button type="button" data-recording-year="${y}" aria-pressed="${y===chosenRecordingsYear}" class="${y===chosenRecordingsYear?'selected':''}">${y.replace('-','–')}</button>`).join('')}</div>`;
  screen('Ηχογραφημένες Συνάξεις','home',`${switcher}${adminAdd}${items?`<div class="recordings-list">${items}</div>`:'<div class="synaxis-empty"><p>Δεν έχουν δημοσιευθεί ακόμη ηχογραφήσεις για αυτή τη χρονιά.</p></div>'}`,'Ομιλίες, συζητήσεις και ηχογραφήσεις από τις συναντήσεις μας.');
+ window.SynaxisRecordingViews?.mount(main);
  main.querySelectorAll('[data-recording-year]').forEach(b=>b.onclick=()=>{chosenRecordingsYear=b.dataset.recordingYear;renderRecordings()});
  // Pause playback when an open recording is collapsed. Only one is expanded at a time.
  main.querySelectorAll('.synaxis-recording-details').forEach(details=>{

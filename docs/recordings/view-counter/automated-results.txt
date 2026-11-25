@@ -1,0 +1,51 @@
+Syntax passed: 30 JS/MJS files and inline HTML script.
+Pattern-based credential scan passed (not a proof that arbitrary secrets are absent).
+✔ calendar data is relocated verbatim from the approved app, with one runtime mapping owner (116.6525ms)
+✔ all 366 approved presentation models remain identical after extracting their data (225.0372ms)
+✔ four source layers, styles, native control and card markup retain approved bytes (300.8417ms)
+✔ HTML and service worker change only to load and precache the calendar data script (101.6373ms)
+✔ Events, unrelated JavaScript, full hymn page and nameday integration remain byte-identical (77.2353ms)
+✔ every calendar record is represented exactly once, including reviewed records without hymns (91.8426ms)
+✔ generic or unchecked headings do not establish an individual hymn attribution (0.7839ms)
+✔ multiple supported hymns share a card without merging different or compound saints (50.3242ms)
+✔ source-backed November mappings separate saints and apodosis without rewriting hymns (45.8204ms)
+✔ Saints renders exactly one native date field and no custom calendar grid/navigation (122.7531ms)
+✔ annual presentation entities have unique stable identities and explicit source provenance (76.1281ms)
+✔ mandatory independent subjects are separated; generic feast evidence is never a duplicate card (51.3396ms)
+✔ all original files survive; Phase 1 snapshots and untouched files preserve baseline bytes (2866.4738ms)
+✔ every loaded prayer, calendar, event, recording and metadata value matches baseline (52.2947ms)
+✔ editorial ledger preserves frozen queues, fingerprints and individually documented decisions (15.5807ms)
+✔ verified editorial batches use guarded original records and preserve exactly-once source accounting (55.2033ms)
+✔ January queue is reviewed; independently named subjects retain only source-supported shared or personal hymns (2.1468ms)
+✔ annual frozen work queues are individually classified, without claiming all variants are verified (19.3629ms)
+✔ major feasts, independent saints and unverified variants retain specific, supported associations (1.2176ms)
+✔ all literal runtime references exist with exact case; script order is retained (73.4056ms)
+✔ every runtime asset is served byte-for-byte over HTTP, including versioned URLs (493.7824ms)
+✔ service worker installs all relocated entries, activates and retains existing fetch semantics (69.0436ms)
+▶ prepared migration enforces permissions, timing, idempotency and quotas in isolated PostgreSQL
+  ✔ starts at zero; anonymous and authenticated users can only read published aggregates (28.1857ms)
+  ✔ server refuses completion before ten seconds, then increments exactly once (48.2381ms)
+  ✔ service role can count; unpublished IDs and forged/expired tickets cannot (16.6764ms)
+  ✔ per-session and global request budgets reject excess calls (214.19ms)
+  ✔ per-recording and global increment caps cannot be bypassed with new sessions (26.9252ms)
+  ✔ expired pseudonymous attempt data is pruned without resetting totals (11.947ms)
+✔ prepared migration enforces permissions, timing, idempotency and quotas in isolated PostgreSQL (2641.8233ms)
+✔ no view before ten seconds; pauses and seek jumps earn no playback credit (60.3474ms)
+✔ fast playback, buffering and repeated timeupdate events cannot inflate elapsed listening time (8.1554ms)
+✔ the same browser session is deduplicated after reload and in another tab (17.2283ms)
+✔ drafts, blocked storage and offline playback remain functional without counting (12.0436ms)
+✔ network failures never invent a count and a reconnect can redeem a qualified play (10.4455ms)
+✔ published aggregate totals are fetched once and zero remains the honest missing-data default (10.362ms)
+✔ Edge Function hashes the anonymous session, generates tickets, and never accepts a caller total (47.7723ms)
+✔ unapproved origins, malformed IDs, oversized payloads and unknown methods are rejected (3.6067ms)
+✔ Edge failures and rate limits are bounded; secrets never appear in responses (12.0039ms)
+✔ a stalled download does not discard audio that continues from its buffer (5.4047ms)
+✔ structured or caller-chosen identity/ticket values fail closed (2.8995ms)
+ℹ tests 40
+ℹ suites 0
+ℹ pass 40
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3075.1643

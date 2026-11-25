@@ -15,16 +15,17 @@ vm.runInContext(app.slice(app.indexOf('const CAL_MAJOR_FIXED='),app.indexOf('let
 vm.runInContext(helper + ';this.cards=calSaintCards;', context);
 const cards = records => context.cards(records);
 
-test('Events, all non-Saints JavaScript, full hymn page and nameday integration remain byte-identical', () => {
+test('Events, unrelated JavaScript, full hymn page and nameday integration remain byte-identical', () => {
   const calendarBoundary='// Ἑτήσιον Ἑορτολόγιον';
-  assert.equal(app.slice(0, app.indexOf(calendarBoundary)), oldApp.slice(0, oldApp.indexOf(calendarBoundary)));
+  const withoutRecordingRender=text=>text.slice(0,text.indexOf('function renderRecordings('))+text.slice(text.indexOf('function renderEvents('));
+  assert.equal(withoutRecordingRender(app.slice(0,app.indexOf(calendarBoundary))),withoutRecordingRender(oldApp.slice(0,oldApp.indexOf(calendarBoundary))));
   assert.equal(app.slice(app.indexOf('function showSaintHymn(')), oldApp.slice(oldApp.indexOf('function showSaintHymn(')));
   const css = read('assets/css/style.css').toString();
   const oldCSS = previous('assets/css/style.css');
   assert.ok(css.startsWith(oldCSS));
   const added = css.slice(oldCSS.length).replace(/\/\*[\s\S]*?\*\//g, '');
   for (const match of added.matchAll(/([^{}]+)\{/g)) {
-    assert.ok(match[1].trim().split(',').every(selector => selector.trim().startsWith('.compact-saints')), match[1]);
+    assert.ok(match[1].trim().split(',').every(selector => (selector.trim().startsWith('.compact-saints')||selector.trim().startsWith('.synaxis-recording-views'))), match[1]);
   }
 });
 
@@ -93,7 +94,7 @@ test('Saints renders exactly one native date field and no custom calendar grid/n
  assert.equal(render,prior.slice(prior.indexOf('function renderSaintCalendar('),prior.indexOf('function selectCalDay(')));
  assert.equal(app.slice(app.indexOf('function selectCalDay('),app.indexOf('// Presentation-only grouping:')),prior.slice(prior.indexOf('function selectCalDay('),prior.indexOf('// Presentation-only grouping:')));
  const approvedCSS=execFileSync('git',['-c',`safe.directory=${root.replaceAll('\\','/')}`,'show','7ac9bea:assets/css/style.css'],{cwd:root});
- assert.deepEqual(read('assets/css/style.css'),approvedCSS);
+ assert.equal(read('assets/css/style.css').toString().split('/* Recording view counter:')[0].trimEnd(),approvedCSS.toString().trimEnd());
 });
 
 test('annual presentation entities have unique stable identities and explicit source provenance',()=>{

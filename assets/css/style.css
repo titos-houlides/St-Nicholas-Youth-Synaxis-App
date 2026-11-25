@@ -1089,3 +1089,7 @@ html, body, .app {
 .compact-saints .saints-native-date:focus-within{outline:2px solid #eee;outline-offset:3px}
 .compact-saints .saints-native-date>input:focus,.compact-saints .native-date-fallback>input{opacity:1;background:#111;color:#eee;padding:8px 12px}
 .compact-saints .native-date-fallback>span,.compact-saints .native-date-fallback>svg{visibility:hidden}
+
+/* Recording view counter: scoped, no changes to existing control styles. */
+.synaxis-recording-views{display:inline-flex;align-items:center;gap:4px;flex:0 0 auto;margin-left:auto;color:#a6a6a6;font:400 11px/1.2 system-ui,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.synaxis-recording-views svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}

@@ -40,7 +40,7 @@ test('all 366 approved presentation models remain identical after extracting the
 
 test('four source layers, styles, native control and card markup retain approved bytes',()=>{
  for(const name of ['saints.js','saints-additional.js','saints-bulk.js','saints-rubrics.js'])assert.deepEqual(read('assets/js/data/calendar/'+name),previous('assets/js/data/calendar/'+name),name);
- assert.deepEqual(read('assets/css/style.css'),previous('assets/css/style.css'));
+ assert.equal(read('assets/css/style.css').toString().split('/* Recording view counter:')[0].trimEnd(),previous('assets/css/style.css').toString().trimEnd());
  for(const [start,end] of [['function renderSaintCalendar(','// Presentation-only grouping:'],['function renderCalendarDayOnly(','function showSaintHymn(']]){
   assert.equal(before.slice(before.indexOf(start),before.indexOf(end)),after.slice(after.indexOf(start),after.indexOf(end)),start);
  }
@@ -48,7 +48,7 @@ test('four source layers, styles, native control and card markup retain approved
 
 test('HTML and service worker change only to load and precache the calendar data script',()=>{
  const line='<script src="assets/js/data/calendar/saints-editorial.js"></script>\n';
- assert.equal(read('index.html').toString().replace(line,''),previous('index.html').toString());
+ assert.equal(read('index.html').toString().replace(line,'').replace('<script src="assets/js/recordings/recording-views.js"></script>\n',''),previous('index.html').toString());
  const old="'./assets/js/data/calendar/saints-rubrics.js',";
- assert.equal(read('sw.js').toString(),previous('sw.js').toString().replace(old,old+"'./assets/js/data/calendar/saints-editorial.js',"));
+ assert.equal(read('sw.js').toString().replace("'./assets/js/recordings/recording-views.js',",''),previous('sw.js').toString().replace(old,old+"'./assets/js/data/calendar/saints-editorial.js',"));
 });

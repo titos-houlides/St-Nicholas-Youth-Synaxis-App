@@ -441,6 +441,7 @@ async function init(){
  }catch(err){notice('Δεν φορτώθηκε το Supabase. Χρειάζεται σύνδεση στο διαδίκτυο.',true);return;}
  if(!window.supabase?.createClient){notice('Η βιβλιοθήκη Supabase δεν φορτώθηκε.',true);return}
  sb=window.supabase.createClient(API,KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false}});
+ window.SynaxisRecordingViews?.configure({client:sb,url:API,key:KEY});
  btns();
  sb.auth.onAuthStateChange(()=>{setTimeout(()=>refreshAuth(),0)});
  await refreshAuth();

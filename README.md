@@ -40,6 +40,10 @@ node scripts/browser-smoke.mjs
 
 The second command requires a local Chrome installation and uses an isolated local profile with external requests blocked. See docs/testing.md for its limitations.
 
+## Recording view counters
+
+Recording cards include a discreet eye/total. Counting requires ten seconds of actual playback and the separately approved backend activation. See [activation, permissions and local test results](docs/recordings/view-counter/README.md). Production counters have not been activated by this implementation.
+
 ## Supabase and offline use
 
 The existing browser publishable key, project URL, authentication configuration, bucket, queries, and upload behavior are retained. Never add service-role keys, passwords, private tokens, browser profiles or session exports. Access control depends on server-side Supabase policies, which this restructuring does not audit or modify.

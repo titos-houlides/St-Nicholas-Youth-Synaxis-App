@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased — Recording view counters (2026-11-25)
+
+- Add a small, scoped grey eye/total to recording cards and count only after ten seconds of actual playback, with anonymous browser-session deduplication.
+- Prepare a public-read-only aggregate table, restricted atomic counting RPC, short-lived tickets and persistent rate limits behind a dependency-free Edge Function.
+- Preserve source texts, both calendars, existing audio/admin behavior and PWA strategy. Add playback, permission, quota and isolated Chrome regressions.
+- Backend migration, secrets, function deployment, GitHub push and Netlify deployment remain pending explicit approval.
+
+
 ## Unreleased — Calendar data organization (2026-11-25)
 
 - Move current Saints Calendar metadata, aliases and guarded editorial relationships into assets/js/data/calendar/saints-editorial.js, after the unchanged four source layers.

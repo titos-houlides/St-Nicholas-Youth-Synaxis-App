@@ -1,0 +1,84 @@
+{
+  "externalRequestsBlocked": true,
+  "productionWrites": false,
+  "comparisons": [
+    "home",
+    "small",
+    "akathist-0",
+    "akathist-1",
+    "akathist-2",
+    "akathist-3",
+    "akathist-4",
+    "prayer",
+    "events",
+    "recordings",
+    "favorites",
+    "hymn-page",
+    "events-closed",
+    "events-open",
+    "events-interaction"
+  ],
+  "errors": [],
+  "missingAssets": [],
+  "chromeVersion": "Chrome/158.0.8127.88",
+  "baselineRef": "a6474c8",
+  "auditedDateScreenshots": [
+    "audit-11-25",
+    "audit-11-26"
+  ],
+  "eventsScreenshotsPixelIdentical": true,
+  "saintsScreenshotsPixelIdentical": true,
+  "saintsScreenshotPairsCompared": 8,
+  "approvedNovember25ScreenshotsPixelIdentical": true,
+  "screenshotDirectory": "docs/recordings/view-counter/screenshots",
+  "annualRenderedDates": 366,
+  "nativeDateControl": {
+    "viewports": [
+      390,
+      900
+    ],
+    "customGridAbsent": true,
+    "tabAndArrowKeys": true,
+    "enterCallsNativePicker": true,
+    "missingAndThrowingApiFallback": true,
+    "dateChangesWithoutScroll": true
+  },
+  "saintsInteractions": true,
+  "recordingViews": {
+    "syntheticFixturesOnly": true,
+    "productionRequests": false,
+    "checks": [
+      {
+        "width": 390,
+        "initialZero": true,
+        "actualAudioPlayback": true,
+        "pauseAndSeekExcluded": true,
+        "fastPlaybackUsesWallTime": true,
+        "countedOnce": true,
+        "reloadDeduplication": true,
+        "keyboardCollapsePauses": true,
+        "yearSwitchPreserved": true,
+        "noHorizontalOverflow": true
+      },
+      {
+        "width": 900,
+        "initialZero": true,
+        "actualAudioPlayback": true,
+        "pauseAndSeekExcluded": true,
+        "fastPlaybackUsesWallTime": true,
+        "countedOnce": true,
+        "reloadDeduplication": true,
+        "keyboardCollapsePauses": true,
+        "yearSwitchPreserved": true,
+        "noHorizontalOverflow": true
+      }
+    ],
+    "fixtureScreenshotChangesExpected": true
+  },
+  "preferencePersistence": true,
+  "serviceWorker": {
+    "script": "http://127.0.0.1:62438/current/sw.js",
+    "scope": "http://127.0.0.1:62438/current/"
+  },
+  "warmedOfflineReloadAndAkathist": true
+}

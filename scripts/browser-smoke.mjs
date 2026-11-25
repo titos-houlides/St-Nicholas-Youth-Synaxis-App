@@ -10,6 +10,7 @@ import { root, baseline, original, read, structureBaseline } from '../tests/help
 const chromePath = process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 assert.ok(fs.existsSync(chromePath), 'Set CHROME_PATH to an installed Chrome executable.');
 const compactReview = process.argv.includes('--compact-calendar');
+const recordingReview=process.argv.includes('--recording-views');
 const originalFiles = compactReview
   ? new Map(execFileSync('git', ['-c', 'safe.directory='+root.replaceAll('\\','/'), 'ls-tree', '-r', '--name-only', (process.env.REVIEW_REF||structureBaseline)], {cwd:root,encoding:'utf8'}).trim().split('\n').map(p=>[p,execFileSync('git',['-c','safe.directory='+root.replaceAll('\\','/'),'show',(process.env.REVIEW_REF||structureBaseline)+':'+p],{cwd:root,maxBuffer:5*1024*1024})]))
   : new Map(baseline.files.map(file => [file.path, original(file.path)]));
@@ -23,6 +24,11 @@ const server = http.createServer((req, res) => {
   try {
     assert.ok(['baseline', 'current'].includes(scope));
     assert.ok(!name.split('/').includes('..'));
+    if(recordingReview&&name==='view-counter-test.wav'){
+      const samples=8000*45,bytes=Buffer.alloc(44+samples*2);
+      bytes.write('RIFF');bytes.writeUInt32LE(bytes.length-8,4);bytes.write('WAVEfmt ',8);bytes.writeUInt32LE(16,16);bytes.writeUInt16LE(1,20);bytes.writeUInt16LE(1,22);bytes.writeUInt32LE(8000,24);bytes.writeUInt32LE(16000,28);bytes.writeUInt16LE(2,32);bytes.writeUInt16LE(16,34);bytes.write('data',36);bytes.writeUInt32LE(samples*2,40);
+      res.writeHead(200,{'Content-Type':'audio/wav','Content-Length':bytes.length});res.end(bytes);return;
+    }
     const bytes = scope === 'baseline' ? originalFiles.get(name) : read(name);
     assert.ok(bytes);
     res.writeHead(200, { 'Content-Type': mime[path.extname(name)] || 'application/octet-stream',
@@ -94,6 +100,21 @@ try {
     ['leap-day', 'renderSaintCalendar(2028,2,29)'], ['events', 'renderEvents()'],
     ['recordings', 'renderRecordings()'], ['favorites', 'renderFavorites()'] ];
   if(compactReview) flows.push(['saints-closed', 'calPickerOpen=false;renderSaintCalendar(2026,10,27)'], ['saints-open','calPickerOpen=true;renderSaintCalendar(2026,10,27)'],['hymn-page',"showSaintHymn('12-06',0)"], ['events-closed','eventView=[2026,11];eventSelected=[2026,11,5];eventPickerOpen=false;renderEvents()'], ['events-open','eventView=[2026,11];eventSelected=[2026,11,5];eventPickerOpen=true;renderEvents()'], ['events-interaction', 'eventView=[2026,11];eventSelected=[2026,11,5];eventPickerOpen=false;renderEvents();document.querySelector("#synaxis-events-toggle").click();document.querySelector("[data-event-month=\\\"1\\\"]").click();document.querySelector("[data-event-day=\\\"6\\\"]").click()']);
+  function recordingFixture(id='11111111-1111-4111-8111-111111111111',total=0){
+    window.__viewRequests=[];const originalFetch=window.fetch;
+    window.fetch=async(url,options)=>{
+      if(String(url).endsWith('/functions/v1/recording-views')){
+        const body=JSON.parse(options.body);window.__viewRequests.push(body);
+        return new Response(JSON.stringify(body.action==='start'?{ticket:'22222222-2222-4222-8222-222222222222',wait_ms:10000,views:total}:{counted:true,views:1}),{headers:{'Content-Type':'application/json'}});
+      }
+      return originalFetch(url,options);
+    };
+    window.SYNAXIS_RECORDINGS=[{id,title:'Νεανική Σύναξη – 19 Νοεμβρίου 2026',year:'2026-2027',date:'2026-11-19',file:location.pathname.replace('index.html','')+'view-counter-test.wav',published:true},{id:'88888888-8888-4888-8888-888888888888',title:'Δοκιμή προηγούμενου έτους',year:'2025-2026',file:location.pathname.replace('index.html','')+'view-counter-test.wav',published:true}];
+    window.SynaxisRecordingViews?.configure({url:location.origin,key:'local-fixture',client:{from:()=>({select:()=>({in:async()=>({data:total?[{recording_id:id,views:total}]:[]})})})}});
+    chosenRecordingsYear='2026-2027';renderRecordings();
+  }
+  const recordingAction='('+recordingFixture.toString()+')()';
+  if(recordingReview)flows.push(['recording-counter-closed',recordingAction],['recording-counter-open',recordingAction+';document.querySelector(".synaxis-recording-details").open=true']);
   const reviewDates=process.env.REVIEW_DATES?process.env.REVIEW_DATES.split(',').map(key=>key.split('-').map(Number)):[[1,10],[11,24],[11,21],[11,25],[11,26],[11,27],[7,12],[2,29]];
   if(compactReview)for(const [m,d] of reviewDates)flows.push([`audit-${m}-${d}`,`calPickerOpen=false;renderSaintCalendar(${m===2?2028:2026},${m},${d})`]);
   const reviewDir=path.join(root,process.env.REVIEW_DIR||'docs/calendar/reviews');
@@ -127,7 +148,7 @@ try {
         await waitFor('!calLoading');
         await evaluate('renderCalendarDayOnly()');
       }
-      if(compactReview && (['saints-closed','saints-open','events-closed','events-open'].includes(name)||name.startsWith('audit-'))){
+      if(compactReview && (['saints-closed','saints-open','events-closed','events-open'].includes(name)||name.startsWith('audit-')||name.startsWith('recording-counter-'))){
         await evaluate("document.getAnimations().forEach(a=>{if(Number.isFinite(a.effect.getComputedTiming().endTime))a.finish()});window.scrollTo(0,0)");
         for(const width of [390,900]){
           if(width===390){
@@ -177,10 +198,10 @@ try {
     snapshots[scope] = result;
   }
   const changedScreens=new Set(['calendar','leap-day','saints-closed','saints-open']);
-  const mismatches = flows.map(([name]) => name).filter(name => !changedScreens.has(name)&&!name.startsWith('audit-')).filter(name => !isDeepStrictEqual(snapshots.current[name], snapshots.baseline[name]));
+  const mismatches = flows.map(([name]) => name).filter(name => !changedScreens.has(name)&&!name.startsWith('audit-')&&!name.startsWith('recording-counter-')).filter(name => !isDeepStrictEqual(snapshots.current[name], snapshots.baseline[name]));
   if (mismatches.length) fs.writeFileSync(path.join(root, '.local-test/browser-differences.json'), JSON.stringify(snapshots, null, 2));
   assert.deepEqual(mismatches, [], 'rendered Greek content and computed styles must match');
-  report.comparisons = flows.map(([name]) => name).filter(name=>!changedScreens.has(name)&&!name.startsWith('audit-'));
+  report.comparisons = flows.map(([name]) => name).filter(name=>!changedScreens.has(name)&&!name.startsWith('audit-')&&!name.startsWith('recording-counter-'));
   if(compactReview)report.auditedDateScreenshots=flows.map(([name])=>name).filter(name=>name.startsWith('audit-'));
   if(compactReview){
     for(const name of ['events-closed','events-open'])for(const width of [390,900])assert.equal(screenshots['current/'+name+'/'+width],screenshots['baseline/'+name+'/'+width], 'Events screenshot unchanged: '+name+' '+width);
@@ -274,6 +295,48 @@ try {
       assert.equal(await evaluate('route.index'),index);
     }
     report.saintsInteractions=true;
+  }
+  if(recordingReview){
+    const checks=[];
+    for(const width of [390,900]){
+      const id=width===390?'11111111-1111-4111-8111-111111111111':'44444444-4444-4444-8444-444444444444';
+      await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width===390});
+      await send('Page.navigate',{url:origin+'/current/index.html'});
+      await waitFor("document.readyState==='complete' && typeof renderRecordings==='function' && !document.documentElement.classList.contains('launch-pending')");
+      await evaluate('('+recordingFixture.toString()+')('+JSON.stringify(id)+')');
+      assert.equal(await evaluate("document.querySelector('[data-recording-view-count]').textContent"),'0');
+      await evaluate("document.querySelector('.synaxis-recording-details').open=true");
+      assert.equal(await evaluate("document.documentElement.scrollWidth<=innerWidth"),true);
+      assert.equal(await evaluate("getComputedStyle(document.querySelector('.synaxis-recording-views')).fontSize"),'11px');
+      await send('Runtime.evaluate',{expression:"(()=>{const a=document.querySelector('audio');a.muted=true;return a.play()})()",awaitPromise:true,userGesture:true});
+      await pause(3100);
+      assert.ok(await evaluate("document.querySelector('audio').currentTime>2"));
+      assert.equal(await evaluate("__viewRequests.filter(r=>r.action==='complete').length"),0);
+      await evaluate("document.querySelector('audio').pause();document.querySelector('audio').currentTime=20");
+      await pause(1100);
+      assert.equal(await evaluate("__viewRequests.filter(r=>r.action==='complete').length"),0);
+      await send('Runtime.evaluate',{expression:"(()=>{const a=document.querySelector('audio');a.playbackRate=2;return a.play()})()",awaitPromise:true,userGesture:true});
+      await pause(8100);
+      await waitFor("document.querySelector('[data-recording-view-count]').textContent==='1'");
+      assert.equal(await evaluate("__viewRequests.filter(r=>r.action==='complete').length"),1);
+      await evaluate("document.querySelector('audio').pause();document.querySelector('.synaxis-recording-toggle').focus()");
+      assert.equal(await evaluate("document.activeElement.classList.contains('synaxis-recording-toggle')"),true);
+      await send('Input.dispatchKeyEvent',{type:'keyDown',key:' ',code:'Space',windowsVirtualKeyCode:32,text:' '});
+      await send('Input.dispatchKeyEvent',{type:'keyUp',key:' ',code:'Space',windowsVirtualKeyCode:32});
+      await waitFor("!document.querySelector('.synaxis-recording-details').open && document.querySelector('audio').paused");
+      const shot=await send('Page.captureScreenshot',{format:'png'});
+      fs.writeFileSync(path.join(reviewDir,'recording-counter-counted-'+width+'.png'),Buffer.from(shot.data,'base64'));
+      await send('Page.navigate',{url:origin+'/current/index.html'});
+      await waitFor("document.readyState==='complete' && typeof renderRecordings==='function' && !document.documentElement.classList.contains('launch-pending')");
+      await evaluate('('+recordingFixture.toString()+')('+JSON.stringify(id)+',1)');
+      await evaluate("document.querySelector('.synaxis-recording-details').open=true");
+      await send('Runtime.evaluate',{expression:"(()=>{const a=document.querySelector('audio');a.muted=true;return a.play()})()",awaitPromise:true,userGesture:true});
+      await pause(1200);assert.equal(await evaluate('__viewRequests.length'),0,'same-session reload does not send another ticket');
+      await evaluate("document.querySelector('audio').pause();document.querySelector('[data-recording-year]').click()");
+      assert.equal(await evaluate("document.querySelector('.synaxis-recording-title').textContent"),'Δοκιμή προηγούμενου έτους');
+      checks.push({width,initialZero:true,actualAudioPlayback:true,pauseAndSeekExcluded:true,fastPlaybackUsesWallTime:true,countedOnce:true,reloadDeduplication:true,keyboardCollapsePauses:true,yearSwitchPreserved:true,noHorizontalOverflow:true});
+    }
+    report.recordingViews={syntheticFixturesOnly:true,productionRequests:false,checks};
   }
   report.preferencePersistence = true;
   await waitFor('Boolean(navigator.serviceWorker.controller)');
