@@ -1,0 +1,63 @@
+{
+  "id": "01-january-02-07",
+  "status": "verified",
+  "validation": {"nodeTestsPassed": 15, "chromeRenderedDates": 366, "eventsPixelIdenticalPairs": 4, "screenshots": "docs/calendar/editorial/screenshots/01-january-02-07", "baselineCommit": "d731422"},
+  "scope": "Earliest five unresolved January dates; January 1 and 6 were not in the frozen unresolved queue.",
+  "days": {
+    "01-02": {
+      "sources": ["https://www.oca.org/saints/troparia/2026/01/02", "https://www.goarch.org/chapel/saints?contentid=518&language=en"],
+      "copyright": "No new hymn/translation imported. OCA/GOARCH consulted for identity and attribution. GOARCH explicitly reserves reproduction rights; no permission for its English Sylvester hymn is assumed. Existing local Greek text is unchanged; original-source reuse remains subject to its existing permissions.",
+      "reviews": [{"index": 0, "status": "resolved", "decision": "The local hymn is the Theophany forefeast troparion, not Sylvester's personal hymn.", "correction": "Separate Sylvester from the forefeast; link original row 0 only to the forefeast.", "confidence": "High attribution: OCA January 2 gives the matching translated content in Tone 4 under the forefeast; GOARCH separately identifies Sylvester and a different personal hymn.", "limitation": "No personal Greek Sylvester hymn imported. Local spelling and punctuation retained; translation corroboration is not a critical-edition comparison."}],
+      "subjects": [
+        {"label": "Ἅγιος Σίλβεστρος πάπας Ῥώμης", "kind": "saint", "records": [], "hymns": [], "evidence": "https://www.goarch.org/chapel/saints?contentid=518&language=en"},
+        {"label": "Προεόρτια τῶν Θεοφανείων", "kind": "forefeast", "records": [0], "hymns": [0], "evidence": "https://www.oca.org/saints/troparia/2026/01/02"}
+      ]
+    },
+    "01-03": {
+      "sources": ["https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/01/03/ma/gr-en/se.m01.d03.ma.pdf", "https://www.oca.org/saints/troparia/2026/01/03"],
+      "copyright": "GOARCH PDF permits parish worship copying, with restrictions including sale. No PDF translation or new hymn is copied; only the already supplied local Greek record is linked. This is not blanket public/commercial redistribution clearance.",
+      "reviews": [{"index": 0, "status": "resolved", "decision": "The forefeast hymn belongs to neither Malachi nor Gordios individually.", "correction": "Three separate subjects; link original row 0 only to the forefeast.", "confidence": "High: DCS PDF pp. 1-2 identifies the two saints separately and prints the Greek forefeast apolytikion in Mode 4; OCA independently corroborates attribution.", "limitation": "DCS documents a melodic model that is blank in the local dataset; recorded as evidence without editing original metadata. Personal hymns for the saints are not present locally.", "documentedModel": "Κατεπλάγη Ἰωσήφ"}],
+      "subjects": [
+        {"label": "Ἅγιος Προφήτης Μαλαχίας", "kind": "saint", "records": [], "hymns": [], "evidence": "https://www.oca.org/saints/troparia/2026/01/03"},
+        {"label": "Ἅγιος Μάρτυς Γόρδιος", "kind": "saint", "records": [], "hymns": [], "evidence": "https://www.oca.org/saints/troparia/2026/01/03"},
+        {"label": "Προεόρτια τῶν Θεοφανείων", "kind": "forefeast", "records": [0], "hymns": [0], "evidence": "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/01/03/ma/gr-en/se.m01.d03.ma.pdf"}
+      ]
+    },
+    "01-04": {
+      "sources": ["https://www.oca.org/saints/troparia/2026/01/04", "https://www.oca.org/readings/daily/2026/01/04"],
+      "copyright": "No OCA hymn text or translation reproduced. Local Greek records retained verbatim and referenced by index. No new reuse licence is asserted.",
+      "reviews": [
+        {"index": 0, "status": "legitimate-collective", "decision": "The Seventy Apostles are a source-supported synaxis, separate from Theoctistus.", "correction": "Keep one collective card and associate only original apostolic hymn row 0.", "confidence": "High: OCA gives the Seventy synaxis and its corresponding short Tone 3 apostolic troparion, independently of Theoctistus.", "limitation": "No attempt to enumerate the Seventy as individual January 4 cards. English corroboration does not certify every accent in the supplied Greek edition."},
+        {"index": 1, "status": "resolved", "decision": "The second row is the forefeast hymn rather than an apostolic or monastic hymn.", "correction": "Give the forefeast its own card linked to row 1; show Theoctistus separately without borrowing either local hymn.", "confidence": "High: OCA's same-day forefeast Tone 4 and apostolic Tone 3 entries distinguish the two hymns; daily calendar identifies Theoctistus of Sicily separately.", "limitation": "Theoctistus's personal hymn is absent from this local date; not imported."}
+      ],
+      "subjects": [
+        {"label": "Σύναξις τῶν Ἁγίων Ἑβδομήκοντα Ἀποστόλων", "kind": "collective", "records": [0], "hymns": [0], "evidence": "https://www.oca.org/saints/troparia/2026/01/04"},
+        {"label": "Ὅσιος Θεόκτιστος τῆς Σικελίας", "kind": "saint", "records": [], "hymns": [], "evidence": "https://www.oca.org/readings/daily/2026/01/04"},
+        {"label": "Προεόρτια τῶν Θεοφανείων", "kind": "forefeast", "records": [1], "hymns": [1], "evidence": "https://www.oca.org/saints/troparia/2026/01/04"}
+      ]
+    },
+    "01-05": {
+      "sources": ["https://www.oca.org/saints/troparia/2026/01/05", "https://www.oca.org/saints/all-lives/2026/01/05", "https://apostoliki-diakonia.gr/en/eortologio/january-en/"],
+      "copyright": "Factual identities and hymn attribution only; no new source hymn/translation reproduced. Existing local Greek row remains byte-identical.",
+      "reviews": [{"index": 0, "status": "resolved", "decision": "The Elisha/Jordan hymn is the Theophany eve troparion, not a hymn of Theopemptus, Theonas or Syncletica.", "correction": "Separate the three independently identified saints and the eve; link row 0 only to the eve.", "confidence": "High: OCA explicitly assigns the matching translated Jordan/Elisha narrative to Theophany eve in Tone 4 and separately lists the martyrs and Syncletica. Apostoliki Diakonia corroborates the saints' date.", "limitation": "The martyrs have a joint troparion in the external source, but it is not the local row and is not imported or assigned individually."}],
+      "subjects": [
+        {"label": "Ἅγιος Θεόπεμπτος ἐπίσκοπος Νικομηδείας", "kind": "saint", "records": [], "hymns": [], "evidence": "https://www.oca.org/saints/all-lives/2026/01/05"},
+        {"label": "Ἅγιος Μάρτυς Θεωνᾶς", "kind": "saint", "records": [], "hymns": [], "evidence": "https://www.oca.org/saints/all-lives/2026/01/05"},
+        {"label": "Ὁσία Συγκλητικὴ Ἀλεξανδρείας", "kind": "saint", "records": [], "hymns": [], "evidence": "https://apostoliki-diakonia.gr/en/eortologio/january-en/"},
+        {"label": "Παραμονὴ τῶν Θεοφανείων", "kind": "forefeast", "records": [0], "hymns": [0], "evidence": "https://www.oca.org/saints/troparia/2026/01/05"}
+      ]
+    },
+    "01-07": {
+      "sources": ["https://www.oca.org/saints/troparia/2026/01/07", "https://www.oca.org/saints/all-lives/2026/01/07", "https://apostoliki-diakonia.gr/en/eortologio/january-en/"],
+      "copyright": "No new hymn text or translation reproduced; original Greek hymns and mode fields preserved. Factual attribution does not grant new redistribution rights.",
+      "reviews": [
+        {"index": 0, "status": "resolved", "decision": "The righteous-memory hymn is the Forerunner's synaxis apolytikion.", "correction": "Associate row 0 only with the synaxis, separate from the Theophany afterfeast.", "confidence": "High: OCA explicitly gives the corresponding text under the Forerunner synaxis in Tone 2; its calendar identifies the same date.", "limitation": "Local text edition retained without silently adapting it to the English source."},
+        {"index": 1, "status": "resolved", "decision": "The baptism-in-Jordan hymn is assigned to the Theophany afterfeast.", "correction": "Associate original row 1 with a separate afterfeast card, not a duplicate Forerunner card.", "confidence": "High: OCA explicitly assigns the corresponding troparion to the afterfeast in Tone 1.", "limitation": "No new hymn copied, no assumed cross-feast borrowing."}
+      ],
+      "subjects": [
+        {"label": "Σύναξις τοῦ Τιμίου Προδρόμου καὶ Βαπτιστοῦ Ἰωάννου", "kind": "feast", "records": [0], "hymns": [0], "evidence": "https://www.oca.org/saints/troparia/2026/01/07"},
+        {"label": "Μεθέορτα τῶν Θεοφανείων", "kind": "afterfeast", "records": [1], "hymns": [1], "evidence": "https://www.oca.org/saints/troparia/2026/01/07"}
+      ]
+    }
+  }
+}

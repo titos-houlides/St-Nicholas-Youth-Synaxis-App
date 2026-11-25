@@ -1,0 +1,1091 @@
+@import url('https://fonts.googleapis.com/css2?family=GFS+Didot&family=Noto+Sans:wght@400;600&family=Noto+Serif:wght@400;500;600&display=swap');
+:root{--paper:#f5f0e5;--cream:#fbf8f0;--ink:#382c25;--wine:#672d31;--gold:#a0804b;--line:#d9cbb5}
+*{box-sizing:border-box}body{margin:0;background:#e9e1d4;color:var(--ink);font-family:'Noto Serif',Georgia,serif}.app{max-width:540px;margin:auto;min-height:100dvh;background:var(--paper);padding-bottom:90px;box-shadow:0 0 45px #3b2a1615}header{padding:calc(env(safe-area-inset-top) + 16px) 24px 14px}.topline{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:13px;color:var(--gold);font-size:10px;letter-spacing:2px}.smallcross{font-size:21px}.topline button{border:1px solid var(--line);background:none;color:var(--ink);padding:6px;border-radius:6px;font-size:12px}.hero{text-align:center;padding:25px 20px 36px}.ornament{color:var(--gold);font-size:14px}.seal{font-size:63px;color:var(--gold);line-height:1.5;margin:12px auto 5px;text-shadow:0 1px #fff}.eyebrow{font-size:10px;letter-spacing:2px;color:var(--wine)}h1{font-family:'GFS Didot',Georgia,serif;font-size:clamp(30px,8vw,41px);font-weight:400;line-height:1.25;color:var(--wine);margin:17px 0}.rule{display:flex;align-items:center;gap:15px;color:var(--gold);justify-content:center}.rule:before,.rule:after{content:'';height:1px;width:65px;background:var(--line)}.hero p{font-size:13px;color:#77695c;margin-top:18px}.today{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 24px;padding:17px 3px;display:flex;flex-direction:column;gap:5px}.today span{font-size:10px;letter-spacing:1.6px;color:var(--gold)}.today strong{font-size:14px;font-weight:400}.section{padding:26px 24px}.section h2{font-family:'GFS Didot',Georgia,serif;font-weight:400;color:var(--wine);font-size:24px;margin:0 0 17px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.card{background:var(--cream);border:1px solid var(--line);border-radius:3px;min-height:133px;padding:17px 12px;text-align:left;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between}.card .symbol{color:var(--gold);font-size:25px}.card .label{font-size:14px;line-height:1.4}.card .arrow{align-self:flex-end;color:var(--gold)}.notice{margin:0 24px 30px;border-left:2px solid var(--gold);padding:12px 14px;background:#eee7d9;font-size:12px;line-height:1.8;color:#6c5b4d}nav{position:fixed;bottom:0;max-width:540px;width:100%;background:#fbf8f3;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:10px 4px calc(env(safe-area-inset-bottom) + 10px)}nav button{background:none;border:0;color:#86796c;font-size:10px;display:flex;align-items:center;gap:5px;flex-direction:column;cursor:pointer;flex:1;font-family:inherit}nav button span{font-size:23px}nav button.active{color:var(--wine)}.subpage{padding:24px}.back{background:none;border:0;font-family:inherit;color:var(--wine);padding:0 0 25px;font-size:14px}.subpage h2{font-family:'GFS Didot',Georgia,serif;font-weight:400;font-size:31px;color:var(--wine)}.item{padding:17px 0;border-bottom:1px solid var(--line)}.item h3{font-size:16px;font-weight:500}.muted{color:#7c6e61;font-size:13px;line-height:1.9}.badge{font-size:11px;color:#8b6e43;background:#e9dfcc;padding:5px 8px;display:inline-block}.large{font-size:1.22em}@media(min-width:541px){nav{left:50%;transform:translateX(-50%)}}
+/* Customizable reading and color themes */
+:root{--scale:1}body{font-size:calc(16px * var(--scale))} .hero h1{font-size:calc(clamp(30px,8vw,41px) * var(--scale))}.section h2,.subpage h2{font-size:calc(25px * var(--scale))}.card .label{font-size:calc(14px * var(--scale))}.hero p,.today strong,.muted,.notice,.item h3{font-size:calc(14px * var(--scale))}.card{min-height:calc(133px * var(--scale));gap:8px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card .label{overflow-wrap:anywhere}nav button{font-size:calc(10px * min(var(--scale),1.4))}.appearance{margin:0 24px 8px;padding:19px;background:var(--cream);border:1px solid var(--line);box-shadow:0 6px 22px #0000000a}.appearance[hidden]{display:none}.settings-title{display:flex;align-items:center;justify-content:space-between;color:var(--wine)}.settings-title button{background:none;border:0;font-size:18px;color:var(--ink)}.appearance p{font-size:13px;margin:18px 0 10px}.themes{display:flex;gap:10px;flex-wrap:wrap}.theme-choice{border:2px solid transparent;border-radius:10px;background:transparent;padding:4px;display:flex;flex-direction:column;align-items:center;gap:4px;font-family:inherit;color:var(--ink);font-size:11px}.theme-choice.selected{border-color:var(--gold)}.swatch{width:42px;height:36px;border-radius:6px;border:1px solid #9b8b7a;display:block}.font-controls{display:flex;align-items:center;gap:8px}.font-controls button{border:1px solid var(--line);background:var(--paper);color:var(--wine);border-radius:6px;padding:10px 12px;font-size:17px}.font-controls span{min-width:52px;text-align:center;font-size:13px}.icon{width:27px;height:27px;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.card .symbol{display:flex}.card .symbol .icon{width:30px;height:30px}
+body[data-theme=white]{--paper:#ffffff;--cream:#f8f8f8;--ink:#242424;--wine:#533b42;--gold:#8a765b;--line:#dedede;background:#eaeaea}
+body[data-theme=dark]{--paper:#1c1b1a;--cream:#292724;--ink:#f1e7d7;--wine:#e4c48f;--gold:#c7a76d;--line:#50483d;background:#111}
+body[data-theme=dark] nav{background:#292724}body[data-theme=dark] .notice{background:#302a23;color:#e4d6bf}
+body[data-theme=burgundy]{--paper:#f6eced;--cream:#fff8f7;--ink:#3c2428;--wine:#782c3c;--gold:#a68169;--line:#dec7c9;background:#eadde0}
+body[data-theme=green]{--paper:#f1f5ec;--cream:#fcfdf9;--ink:#29382b;--wine:#3c644c;--gold:#778b64;--line:#cbd8c6;background:#e1e8db}
+body[data-theme=white] .notice,body[data-theme=burgundy] .notice,body[data-theme=green] .notice{background:var(--cream);color:var(--ink)}
+
+/* Uniform vector artwork: no platform-dependent emoji glyphs */
+.sacred-cross{width:1em;height:1.22em;display:inline-block;vertical-align:middle;overflow:visible;color:var(--gold)}
+.smallcross .sacred-cross{width:19px;height:24px}
+.seal .sacred-cross{width:63px;height:85px}
+.topline #settings{display:flex;align-items:center;justify-content:center;width:38px;height:38px;color:var(--wine)}
+.topline #settings .icon{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linejoin:round}
+nav button span{height:26px;display:flex;align-items:center;justify-content:center}
+nav button .icon{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+nav button .sacred-cross{width:20px;height:25px;color:currentColor}
+
+.prayer-item{border-bottom:1px solid var(--line);padding:23px 0}.prayer-item h3{font-size:calc(19px * var(--scale,1));font-weight:500;color:var(--wine);line-height:1.5}.prayer-text{font-family:'GFS Didot',Georgia,serif;font-size:calc(21px * var(--scale,1));line-height:1.9;white-space:pre-wrap;overflow-wrap:anywhere}.source{margin-top:18px;font-size:12px;line-height:1.7;color:var(--gold)}.source summary{cursor:pointer}.source a{color:var(--wine);overflow-wrap:anywhere}
+
+.service-list{display:grid;grid-template-columns:1fr;gap:12px;margin:20px 0}.service-card{width:100%;display:flex;align-items:center;gap:16px;text-align:left;min-height:84px}.service-card .label{flex:1}.service-card .arrow{margin-left:auto}.subpage .item{margin:22px 0}.subpage .item .back{margin:8px 0}
+/* Version 8: desktop and mobile reading layout */
+@media (min-width:541px){.app{max-width:800px}nav{max-width:800px}.hero{padding-top:44px}.section{max-width:690px;margin:auto}.subpage{padding:36px clamp(24px,6vw,80px)}.grid{gap:15px}.card{min-height:154px}}
+.subpage{padding-bottom:130px}.subpage h2{font-size:calc(29px * var(--scale));line-height:1.36;margin:18px 0 20px}.backline{display:flex;justify-content:flex-start}.back{cursor:pointer}.intro{font-size:calc(14px * var(--scale));color:var(--ink);opacity:.8;line-height:1.85;margin:22px 0}.entry-list{display:grid;grid-template-columns:1fr;gap:9px;margin:29px 0}.entry{width:100%;display:flex;align-items:center;gap:16px;background:var(--cream);border:1px solid var(--line);padding:16px 18px;color:var(--ink);text-align:left;cursor:pointer;border-radius:4px;font-family:inherit;min-height:80px}.entry:hover:not(.disabled),.entry:focus-visible{border-color:var(--gold);box-shadow:0 2px 10px #00000009}.entrybody{display:flex;flex-direction:column;gap:6px;flex:1}.entrybody strong{font-size:calc(16px * var(--scale));font-weight:500;line-height:1.5}.entrybody small{font-size:calc(12px * var(--scale));line-height:1.5;color:var(--ink);opacity:.7}.entryicon{display:flex;align-items:center;justify-content:center;min-width:34px}.entryarrow{font-size:26px;color:var(--gold)}.entry.disabled{opacity:.5;cursor:default;border-style:dashed}.card.inactive{opacity:.48;cursor:default;border-style:dashed}.card.inactive .arrow{font-size:10px}.service-part{padding:25px 0 28px;border-bottom:1px solid var(--line);scroll-margin-top:38px}.service-part h3{font-family:'GFS Didot',Georgia,serif;color:var(--wine);font-size:calc(22px * var(--scale));font-weight:400;line-height:1.5;margin:0 0 14px}.prayer-text{font-size:calc(20px * var(--scale));line-height:1.88;white-space:pre-line;overflow-wrap:anywhere}.reading{margin-top:10px}.rubric{color:var(--gold);font-size:calc(13px * var(--scale));font-style:italic;line-height:1.75}.source-note{font-size:calc(12px * var(--scale));color:var(--ink);opacity:.7;line-height:1.8}.intext-link{border:1px solid var(--line);border-left:3px solid var(--gold);padding:20px;margin:28px 0;scroll-margin-top:30px;background:var(--cream)}.intext-link p{font-size:calc(13px * var(--scale));line-height:1.8}.intext-link button,.return-inline,.favorite-action{font:inherit;font-size:calc(14px * var(--scale));line-height:1.5;padding:10px 15px;border-radius:3px;border:1px solid var(--gold);background:transparent;color:var(--wine);cursor:pointer;display:block;margin:12px 0}.intext-link button:disabled{opacity:.4;cursor:not-allowed;border-color:var(--line)}.read-actions{display:flex;flex-wrap:wrap;gap:7px}.favorite-action[aria-pressed=true]{background:var(--cream)}.stance-heading{text-align:center;color:var(--gold);font-family:'GFS Didot',serif;font-size:calc(24px * var(--scale));padding:30px 0 8px;border-bottom:1px solid var(--line)}.source{margin-top:27px;padding:15px;background:var(--cream);border:1px solid var(--line);color:var(--ink);border-radius:3px}.source summary{color:var(--wine);cursor:pointer}.topline{font-size:11px}body[data-theme=dark] .entrybody small{opacity:.65}button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* End-of-Hymn return button, immediately above source details */
+.return-at-end{margin:26px 0 16px;padding:4px 0 0;display:flex;justify-content:flex-start}
+.return-at-end .return-inline{margin:0;padding:13px 18px;background:var(--cream);border-color:var(--gold);font-weight:500;min-height:48px;max-width:100%;text-align:left}
+.return-at-end .return-inline:hover,.return-at-end .return-inline:focus-visible{background:var(--paper)}
+
+
+/* v10: typographic table of contents — no decorative icons or arrows */
+.section{padding-top:35px;padding-bottom:34px}
+.section h2{font-family:'GFS Didot','Palatino Linotype',Georgia,serif;text-align:center;font-size:calc(31px * var(--scale));margin:0 0 20px;line-height:1.4;letter-spacing:.015em}
+.grid{display:flex;flex-direction:column;gap:0;max-width:550px;margin:0 auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.card,.card.inactive{appearance:none;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;min-height:0;height:auto;padding:20px 10px 22px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;text-align:center;box-shadow:none;color:var(--wine);width:100%;font-family:'GFS Didot','Palatino Linotype',Georgia,serif}
+.card:last-child{border-bottom:0}
+.card .label{font-family:inherit;font-size:calc(25px * var(--scale));line-height:1.42;font-weight:400;overflow-wrap:normal}
+.card:hover:not(:disabled),.card:focus-visible{background:var(--cream);color:var(--wine)}
+.card:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.card.inactive{opacity:.56;cursor:default}
+.coming-soon{font-family:'Noto Serif',Georgia,serif;font-size:calc(10px * var(--scale));letter-spacing:.035em;color:var(--ink)}
+/* The same typographic treatment applies to choices within sections. */
+.entry-list{display:flex;flex-direction:column;gap:0;margin:30px 0 24px;border-top:1px solid var(--line)}
+.entry,.entry.disabled{appearance:none;display:flex;align-items:center;justify-content:center;min-height:0;border:0;border-bottom:1px solid var(--line);background:transparent;border-radius:0;padding:20px 8px 21px;text-align:center;box-shadow:none;color:var(--wine);font-family:'GFS Didot','Palatino Linotype',Georgia,serif}
+.entry:hover:not(.disabled),.entry:focus-visible{background:var(--cream);box-shadow:none}
+.entrybody{gap:5px;align-items:center}
+.entrybody strong{font-family:inherit;font-weight:400;font-size:calc(23px * var(--scale));line-height:1.5}
+.entrybody small{font-family:'Noto Serif',Georgia,serif;font-size:calc(11px * var(--scale));line-height:1.55;color:var(--ink)}
+.entry.disabled{opacity:.55;border-style:solid}
+/* Bottom navigation contains words only. */
+nav{align-items:stretch;gap:0;padding-top:11px;padding-bottom:calc(env(safe-area-inset-bottom) + 13px);background:var(--cream)}
+nav button{font-family:'GFS Didot','Palatino Linotype',Georgia,serif;font-size:calc(15px * min(var(--scale),1.4));line-height:1.35;padding:9px 5px;justify-content:center;display:flex;flex-direction:row;gap:0;letter-spacing:0}
+nav button.active{color:var(--wine);text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:1px}
+.topline #settings{width:auto;height:auto;font-family:'GFS Didot','Palatino Linotype',Georgia,serif;font-size:15px;padding:7px 10px;color:var(--wine)}
+@media(min-width:541px){.grid{gap:0}.card{min-height:0;padding:22px 10px}.section{max-width:650px;margin:auto}}
+@media(max-width:370px){.topline{letter-spacing:1px}.card .label{font-size:calc(22px * var(--scale))}nav button{font-size:calc(13px * min(var(--scale),1.4))}}
+
+/* v11 — restore miniature line-art icons only in bottom navigation */
+nav{align-items:stretch;gap:0;padding:10px 4px calc(env(safe-area-inset-bottom) + 10px);background:var(--cream)}
+nav button{font-family:'GFS Didot','Palatino Linotype',Georgia,serif;font-size:calc(13px * min(var(--scale),1.4));line-height:1.25;padding:6px 5px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;letter-spacing:0;min-height:58px}
+nav button span{height:26px;display:flex;align-items:center;justify-content:center}
+nav button .icon{width:25px;height:25px;stroke:currentColor;stroke-width:1.6;fill:none}
+nav button.active{color:var(--wine);text-decoration:none}
+/* Active navigation retains its colour, without a selection underline. */
+nav button{position:relative}
+/* Isokrates: functional note pad, matching the book's quiet editorial aesthetic. */
+.ison-panel{max-width:600px;margin:24px auto 0}
+.ison-lead{font-family:'GFS Didot',Georgia,serif;font-size:calc(18px * var(--scale));line-height:1.85;text-align:center;color:var(--ink);margin-bottom:25px}
+.ison-notes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 26px}
+.ison-note{min-height:72px;border:1px solid var(--line);border-radius:4px;background:var(--cream);font-family:'GFS Didot',Georgia,serif;font-size:calc(24px * var(--scale));color:var(--wine);cursor:pointer}
+.ison-note.chosen{border-color:var(--gold);background:var(--paper);box-shadow:inset 0 0 0 1px var(--gold)}
+.ison-note:hover{border-color:var(--gold)}
+.ison-play{display:block;width:100%;padding:15px;border:1px solid var(--wine);border-radius:3px;background:var(--wine);color:var(--cream);font-family:'GFS Didot',Georgia,serif;font-size:calc(20px * var(--scale));cursor:pointer;min-height:56px}
+.ison-play.playing{background:transparent;color:var(--wine)}
+.ison-options{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;margin-top:28px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ison-options label{font-family:'GFS Didot',Georgia,serif;font-size:calc(17px * var(--scale));color:var(--wine)}
+.ison-options label span{font-size:13px;color:var(--ink)}
+.ison-options input[type=range]{grid-column:1 / -1;width:100%;accent-color:var(--wine);min-height:28px}
+.ison-options select{min-width:130px;padding:9px 13px;border:1px solid var(--line);background:var(--cream);color:var(--ink);border-radius:4px;font-family:inherit;font-size:14px}
+.ison-status{font-size:calc(13px * var(--scale));color:var(--wine);line-height:1.7;margin:20px 0 0}
+.ison-disclaimer{font-size:calc(11px * var(--scale));color:var(--ink);opacity:.72;line-height:1.9;margin-top:26px}
+.ison-miniplayer[hidden]{display:none}
+.ison-miniplayer{position:fixed;z-index:10;bottom:calc(env(safe-area-inset-bottom) + 87px);left:50%;transform:translateX(-50%);max-width:800px;width:calc(100% - 8px);display:flex;align-items:center;gap:10px;background:var(--cream);color:var(--wine);border:1px solid var(--gold);border-radius:5px;padding:9px 12px;box-shadow:0 4px 18px #00000017;font-family:'GFS Didot',Georgia,serif;font-size:14px}
+.ison-miniplayer #ison-mini-label{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ison-miniplayer button{padding:8px 6px;background:transparent;color:var(--wine);border:0;border-left:1px solid var(--line);font:inherit;font-size:13px;cursor:pointer}
+@media(max-width:380px){.ison-notes{gap:7px}.ison-note{min-height:60px;font-size:22px}.ison-miniplayer{font-size:12px}.ison-miniplayer button{font-size:12px}}
+
+/* v12: the supplied Byzantine artwork is the entire home cover, not a duplicate header.
+   Everything starting with "ΤΟ ΠΡΟΣΕΥΧΗΤΑΡΙΟΝ ΜΟΥ" remains unchanged. */
+body.home-page header{display:none}
+.hero-image{position:relative;display:block;width:100%;padding:0;margin:0;background:#f6efe0;line-height:0}
+.hero-image img{display:block;width:100%;height:auto;object-fit:contain}
+.hero-settings{position:absolute;right:0;top:0;width:clamp(43px,9%,68px);height:clamp(43px,9%,65px);padding:0;border:0;background:transparent;cursor:pointer;border-radius:6px;line-height:normal}
+.hero-settings:focus-visible{outline:3px solid var(--wine);outline-offset:-4px;background:#fdf5e634}
+/* Keep the settings visible and usable when opened from the cover. */
+body.home-page .appearance:not([hidden]){margin-top:14px;margin-bottom:14px}
+@media (min-width:541px){.hero-image{max-width:800px;margin:0 auto}}
+
+/* v33: Crisp, responsive VECTOR header instead of upscaled, low-resolution WebP artwork. */
+body.home-page header.site-header{display:block}
+header.site-header{
+  position:sticky;top:0;z-index:40;width:100%;height:auto;
+  padding:env(safe-area-inset-top) 0 0;
+  background:#f5efdf;
+  box-shadow:0 2px 8px #55411f10;
+}
+header.site-header .header-art{
+  position:relative;
+  width:100%;height:58px;
+  background:#f5efdf;
+  isolation:isolate;
+}
+header.site-header .header-art::after{
+  content:'';position:absolute;left:12px;right:12px;bottom:4px;
+  height:1px;background:#d6c39e;z-index:0;
+}
+header.site-header button{
+  position:absolute;top:0;height:52px;min-width:52px;width:12%;max-width:74px;
+  background:transparent;border:0;cursor:pointer;padding:0;
+  display:flex;justify-content:center;align-items:center;
+  color:#a8803d;z-index:1;touch-action:manipulation;
+  -webkit-tap-highlight-color:transparent;
+}
+header.site-header .header-home{left:0}
+header.site-header .header-settings{right:0}
+header.site-header .header-home svg{width:21px;height:35px;display:block;overflow:visible}
+header.site-header .header-settings{
+  top:6px;right:10px;width:38px;height:40px;min-width:38px;
+  border:1px solid #ddcba9;border-radius:9px;
+  background:#f7f0e2;
+}
+header.site-header .header-settings svg{width:20px;height:20px;display:block}
+header.site-header button:focus-visible{
+  outline:2px solid var(--wine);outline-offset:-2px;
+}
+header.site-header button:active{color:#784b25}
+/* The artwork begins directly beneath the sticky strip: no duplicate cross or gear. */
+.hero-image{margin:0;padding:0}
+.hero-image img{width:100%;height:auto;display:block}
+/* Reading targets and settings stay visible below the always-on header. */
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top))}
+.appearance{scroll-margin-top:calc(70px + env(safe-area-inset-top))}
+.service-part,.intext-link,.stance-heading{scroll-margin-top:calc(76px + env(safe-area-inset-top))}
+
+/* v14 · Isokrates studio, within the established Byzantine typography */
+.ison-panel{max-width:660px;margin:20px auto 0}
+.ison-lead{font-size:calc(17px * var(--scale));margin:0 0 18px}
+.ison-now{background:var(--cream);border:1px solid var(--line);text-align:center;padding:20px 14px 18px;margin-bottom:14px}
+.ison-now-overline{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.ison-now-note{font-family:'GFS Didot',Georgia,serif;color:var(--wine);font-size:calc(53px * var(--scale));line-height:1.3;padding:4px 0}
+.ison-hz{display:block;font-family:system-ui,sans-serif;color:var(--ink);font-size:13px;font-variant-numeric:tabular-nums;opacity:.76}
+.ison-notes{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:17px 0 14px}
+.ison-note{min-height:66px;border-radius:6px;font-size:calc(22px * var(--scale));transition:background-color .15s,border-color .15s}
+.ison-note.chosen{background:var(--wine);color:var(--cream);border-color:var(--wine);box-shadow:0 0 0 2px var(--gold)}
+.ison-play{margin:8px 0 14px;border-radius:6px}
+.ison-status{margin:4px 0 22px;min-height:30px}
+.ison-adjustments,.ison-controls,.ison-volume-setting{border-top:1px solid var(--line);padding:21px 0}
+.ison-setting-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ison-setting-head label,.ison-control label{font-family:'GFS Didot',Georgia,serif;color:var(--wine);font-size:calc(19px * var(--scale));line-height:1.5}
+.ison-setting-head output{color:var(--wine);font-family:system-ui,sans-serif;font-size:13px;font-variant-numeric:tabular-nums;font-weight:600}
+.ison-helper{font-size:calc(12px * var(--scale));line-height:1.6;color:var(--ink);opacity:.75;margin:5px 0 10px}
+.ison-slider-row{display:grid;grid-template-columns:40px 1fr 40px;gap:10px;align-items:center;margin-top:9px}
+.ison-slider-row input[type=range],.ison-volume-setting input[type=range]{width:100%;accent-color:var(--wine);cursor:pointer;height:34px;touch-action:pan-y}
+.ison-slider-row .ison-step{height:40px;width:40px;border:1px solid var(--line);background:var(--cream);color:var(--wine);font-size:24px;line-height:1;border-radius:5px;cursor:pointer}
+.ison-slider-row .ison-step:active{background:var(--line)}
+.ison-slider-ticks{display:flex;justify-content:space-between;color:var(--ink);opacity:.6;font-family:system-ui,sans-serif;font-size:10px;padding:0 50px;font-variant-numeric:tabular-nums}
+.ison-reset{background:none;border:none;color:var(--wine);font-family:'GFS Didot',Georgia,serif;font-size:14px;text-decoration:underline;text-underline-offset:3px;margin:15px 0 3px;padding:7px 0;cursor:pointer}
+.ison-setting-spaced{margin-top:19px}
+.ison-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 14px}
+.ison-control{display:flex;flex-direction:column;gap:6px;min-width:0}
+.ison-control label{font-size:calc(17px * var(--scale))}
+.ison-control select{width:100%;min-height:45px;max-width:100%;padding:8px 26px 8px 10px;background:var(--cream);color:var(--ink);border:1px solid var(--line);border-radius:5px;font-family:'GFS Didot',Georgia,serif;font-size:calc(15px * min(var(--scale),1.3));text-overflow:ellipsis}
+.ison-volume-setting{padding-bottom:8px}
+.ison-volume-setting input{margin-top:8px}
+.ison-disclaimer{margin-top:19px}
+.ison-panel button:focus-visible,.ison-panel select:focus-visible,.ison-panel input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:390px){.ison-notes{gap:6px}.ison-note{min-height:58px;font-size:calc(20px * var(--scale))}.ison-setting-head label{font-size:calc(17px * var(--scale))}.ison-controls{grid-template-columns:1fr}.ison-slider-row{grid-template-columns:38px 1fr 38px;gap:7px}.ison-slider-row .ison-step{width:38px;height:38px}}
+
+/* v15 — touch-first Isokratis inspired by the user's pad-controller reference */
+.ison-panel{max-width:580px;margin:14px auto 0;font-family:system-ui,-apple-system,sans-serif}
+.ison-console{padding:13px;background:#292a2b;border:1px solid #4e493e;border-radius:10px;color:#faf7ee;box-shadow:0 7px 25px #241c1024}
+.ison-console-title{display:flex;align-items:center;justify-content:space-between;gap:10px;font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.17em;font-weight:750;color:#ead5a3;margin:0 1px 15px}
+.ison-live{font-size:10px;letter-spacing:0;font-weight:500;color:#ddd6c4;text-align:right;max-width:60%;line-height:1.4}
+.ison-top-controls{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:11px}
+.ison-adjust{background:#202122;padding:8px 9px 10px;border:1px solid #42413a;border-radius:7px}
+.ison-adjust-title{display:block;text-align:center;font-size:11px;font-weight:600;letter-spacing:.045em;color:#f4e0b9;padding-bottom:6px}
+.ison-adjust-tools{display:flex;justify-content:center;align-items:center;gap:10px}
+.ison-adjust-tools button{width:34px;height:34px;border:1px solid #688d84;border-radius:50%;background:#132b29;color:#a8ebcd;font-size:23px;font-weight:400;cursor:pointer;touch-action:manipulation}
+.ison-adjust-tools button:active{background:#195e53}
+.ison-adjust-tools output{font-size:24px;line-height:1;min-width:36px;text-align:center;font-variant-numeric:tabular-nums;color:#fff}
+.ison-slide-wrap{display:flex;align-items:center;gap:10px;padding:2px 1px 14px;font-family:system-ui,sans-serif;font-size:11px;color:#dbcda9}
+.ison-slide-wrap input{flex:1;min-width:0;accent-color:#b9a46a;touch-action:pan-y}
+.ison-slide-wrap button{font-size:10px;border:1px solid #81755f;background:transparent;color:#efe8d6;border-radius:4px;padding:7px 8px;cursor:pointer}
+.ison-pads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.ison-note{appearance:none;width:100%;min-height:68px;aspect-ratio:1.42;border:2px solid #141414;border-radius:5px;background:#555;color:white;font-family:'GFS Didot',Georgia,serif;font-size:calc(24px * min(var(--scale,1),1.4));font-weight:600;box-shadow:inset 0 0 0 1px #ffffff20;letter-spacing:.025em;text-shadow:0 1px 2px #0004;transition:transform .08s,filter .1s,border-color .1s;touch-action:manipulation;cursor:pointer}
+.ison-note:active{transform:scale(.96)}
+.ison-note.chosen{border-color:#f4e0a4;box-shadow:inset 0 0 0 2px #f6df99,0 0 0 1px #f6df99;filter:brightness(1.13)}
+.ison-pad-0{background:#6d218b}.ison-pad-1{background:#087e87}.ison-pad-2{background:#5c4112}.ison-pad-3{background:#1525a9}.ison-pad-4{background:#ac341b}.ison-pad-5{background:#aca014}.ison-pad-6{background:#168315}.ison-pad-7{background:#6d116f}.ison-pad-8{background:#2f4617}.ison-pad-9{background:#776010}
+.ison-system{min-height:69px;appearance:none;padding:7px 5px;border:2px solid #161616;border-radius:5px;background:#33302b;color:#f1e2b2;font-family:system-ui,sans-serif;font-size:clamp(10px,2.6vw,13px);line-height:1.25;font-weight:650;cursor:pointer;touch-action:manipulation}
+.ison-system.chosen{background:#202f50;color:#fff3c7;border-color:#dfc786;box-shadow:inset 0 0 0 1px #dfc786}
+.ison-active-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:13px}
+.ison-active-row>div{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;min-width:0}
+.ison-now-overline{font-size:11px;letter-spacing:.045em;color:#cfbb94}
+.ison-active-row strong{font-family:'GFS Didot',Georgia,serif;font-weight:500;font-size:27px;color:white}
+.ison-active-row small{font-size:11px;color:#d0c7bc;font-variant-numeric:tabular-nums}
+.ison-play{appearance:none;width:auto;flex:0 0 auto;margin:0;padding:11px 15px;min-height:43px;border:1px solid #e7d29b;background:#f4e4bb;color:#322a26;border-radius:5px;font-family:system-ui,sans-serif;font-size:13px;font-weight:700;cursor:pointer}
+.ison-play.playing{border-color:#deac9c;color:white;background:#873b38}
+.ison-volume-row{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;margin:15px 3px 3px;color:#e1d0a5;font-size:12px}
+.ison-volume-row label,.ison-volume-row output{white-space:nowrap}.ison-volume-row output{font-variant-numeric:tabular-nums}
+.ison-volume-row input{width:100%;min-width:0;accent-color:#9fbe8d;touch-action:pan-y}
+.ison-voice-card{margin:17px 0 0;border:1px solid var(--line);border-radius:8px;background:var(--cream);padding:17px 17px 15px;font-family:'GFS Didot',Georgia,serif}
+.ison-voice-card h3{font-size:calc(22px * var(--scale));color:var(--wine);font-weight:400;margin:0 0 6px}
+.ison-voice-card p{font-size:calc(13px * var(--scale));line-height:1.7;color:var(--ink);margin:0 0 12px}
+.ison-voice-card label[for=ison-voice-mode]{font-size:14px;color:var(--wine);display:block;margin:9px 0 7px}
+.ison-voice-card select{width:100%;font:inherit;font-size:14px;padding:10px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:4px}
+.ison-voice-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:13px 0}
+.ison-voice-buttons button,.ison-upload{font-family:system-ui,sans-serif;font-size:12px;font-weight:650;min-height:40px;padding:10px 13px;background:var(--paper);border:1px solid var(--gold);border-radius:5px;color:var(--wine);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.ison-upload input{display:none}
+.ison-voice-card .ison-small{opacity:.78;font-size:12px;margin:0 0 4px}
+.ison-clear{appearance:none;border:0;text-decoration:underline;text-underline-offset:3px;background:transparent;color:var(--wine);font-family:'GFS Didot',Georgia,serif;font-size:12px;margin:0 0 6px;padding:5px 0;cursor:pointer}
+.ison-clear:disabled{opacity:.4;cursor:default}
+.ison-voice-card .ison-voice-status{font-size:12px;color:var(--wine);margin:6px 0 0}
+.ison-advanced{margin:14px 0;border:1px solid var(--line);padding:12px 15px;border-radius:6px;background:var(--cream)}
+.ison-advanced summary{cursor:pointer;font-family:'GFS Didot',Georgia,serif;font-size:17px;color:var(--wine)}
+.ison-controls{padding:15px 0 0;border:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ison-control label{font-size:14px}.ison-control select{font-size:13px;min-height:41px}
+.ison-disclaimer{font-size:calc(11px * var(--scale));line-height:1.75;margin:18px 0 0;color:var(--ink);opacity:.73}
+.ison-panel button:focus-visible,.ison-panel input:focus-visible,.ison-panel select:focus-visible,.ison-panel summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:420px){.subpage:has(.ison-panel){padding-left:13px;padding-right:13px}.ison-console{padding:10px}.ison-pads{gap:5px}.ison-note{min-height:62px;font-size:calc(23px * min(var(--scale),1.2))}.ison-system{font-size:10px;min-height:62px}.ison-adjust-tools{gap:6px}.ison-voice-card{padding:14px}.ison-controls{grid-template-columns:1fr}}
+@media(max-width:355px){.ison-note{min-height:54px}.ison-adjust-tools button{width:29px;height:29px}.ison-adjust-tools output{min-width:29px;font-size:21px}.ison-slide-wrap{gap:5px}.ison-slide-wrap button{padding:6px 5px}}
+
+
+/* v16 — Clean, compact Byzantine home cover.
+   Hide (rather than overlay) all existing cover artwork below the title.
+   The original picture stays intact on disk. All reader content is untouched. */
+.hero-image {
+  aspect-ratio: 727 / 397;
+  overflow: hidden;
+  height: auto;
+  background: #f6efe0;
+}
+.hero-image img {
+  width: 100%;
+  height: auto;
+  max-width: none;
+  object-fit: initial;
+}
+
+
+/* v17 — Date visible, table of contents begins only after the first scroll.
+   Reserve the first screen (between the sticky top header and bottom navigation)
+   for the Byzantine cover and its date. The empty breathing room is AFTER the
+   date, preserving the spacing and scale of the existing artwork and typography. */
+body.home-page .home-cover {
+  min-height: calc(100svh - 58px - 88px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-bottom: 18px;
+}
+body.home-page .home-cover > .hero-image,
+body.home-page .home-cover > .today { flex: 0 0 auto; }
+/* If the viewport is shorter than the cover itself, allow normal scrolling. */
+@supports (height: 100dvh) {
+ body.home-page .home-cover {
+  min-height: calc(100dvh - 58px - 88px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+ }
+}
+
+
+/* v18: solo/choir and deep, chest-register drone controls */
+.ison-ensemble {margin:0 0 12px;padding:0;border:0;min-width:0}
+.ison-ensemble legend{padding:0 0 7px;color:#e9d8b2;font:600 12px system-ui,sans-serif}
+.ison-ensemble-buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ison-ensemble-buttons button{min-height:43px;padding:8px;border:1px solid #86785f;border-radius:6px;background:#383737;color:#f1e5d3;font:650 14px system-ui,sans-serif;cursor:pointer;touch-action:manipulation}
+.ison-ensemble-buttons button.chosen{background:#d6b877;border-color:#f6dfac;color:#242321;box-shadow:inset 0 0 0 1px #f2dfbc}
+.ison-bass-control{margin:0 0 15px;padding:10px 12px;background:#202121;border-radius:7px;border:1px solid #514e43}
+.ison-bass-title{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#f0dfb7;font:600 12px system-ui,sans-serif}
+.ison-bass-title output{font-variant-numeric:tabular-nums;font-weight:650;color:#f9e8ba}
+.ison-bass-control input{display:block;width:100%;accent-color:#c6a86d;margin:13px 0 5px;touch-action:pan-y}
+.ison-bass-markers{display:flex;justify-content:space-between;gap:10px;color:#bbb3a5;font:10px system-ui,sans-serif}
+@media(max-width:355px){.ison-ensemble-buttons button{font-size:12px;min-height:40px}}
+
+/* v20 · saints action next to date, respecting the established cover and typography */
+.today{display:flex;align-items:center;justify-content:space-between;gap:14px;min-width:0}
+.today-left{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1}
+.today-left span{font-size:inherit}
+.today-left strong{display:block;overflow-wrap:break-word}
+.today-saints-trigger{flex:0 0 auto;min-width:125px;max-width:41%;min-height:51px;padding:5px 12px;
+  border:1px solid var(--line);background:transparent;border-radius:5px;color:var(--wine);
+  text-align:center;font-family:'GFS Didot',Georgia,serif;font-size:calc(16px * min(var(--scale),1.3));line-height:1.26;cursor:pointer}
+.today-saints-trigger span{color:var(--gold);font-size:19px;display:inline;letter-spacing:0}
+.today-saints-trigger:hover,.today-saints-trigger:focus-visible{border-color:var(--gold);background:var(--cream)}
+.today-saints-trigger:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
+.saints-day-intro{font-family:'GFS Didot',Georgia,serif;text-align:center;color:var(--gold);font-size:calc(17px * var(--scale));margin:5px 0 24px}
+.saints-help{font-family:'GFS Didot',Georgia,serif;font-size:calc(18px * var(--scale));line-height:1.65;text-align:center;color:var(--ink);margin:12px 0 25px}
+.saint-day-list{border-top:1px solid var(--line);margin:18px 0 20px}
+.saint-day-item{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);padding:18px 10px;
+  color:var(--wine);cursor:pointer;text-align:left;font-family:'GFS Didot',Georgia,serif;display:flex;flex-direction:column;gap:7px}
+.saint-day-item:hover,.saint-day-item:focus-visible{background:var(--cream)}
+.saint-day-item:focus-visible{outline:2px solid var(--wine);outline-offset:-2px}
+.saint-name{font-size:calc(22px * var(--scale));line-height:1.35}
+.saint-day-item small{font-size:calc(12px * min(var(--scale),1.25));color:var(--gold);line-height:1.4}
+.saints-footnote{font-family:'GFS Didot',Georgia,serif;font-size:calc(14px * var(--scale));line-height:1.65;color:var(--ink);opacity:.75;margin:24px 0}
+.saint-hymn-header{text-align:center;font-family:'GFS Didot',Georgia,serif;color:var(--wine);font-size:calc(23px * var(--scale));margin:30px 0 8px}
+.saint-hymn{max-width:700px;margin:auto}
+@media(max-width:410px){.today{gap:9px}.today-saints-trigger{min-width:108px;max-width:39%;padding:5px 7px;font-size:calc(14px * min(var(--scale),1.2))}}
+
+/* Ἑτήσιον Ἑορτολόγιον — all dates, large accessible typographic grid */
+.cal-year-nav,.cal-month-nav{display:flex;align-items:center;justify-content:center;gap:18px;color:var(--wine);font-family:'GFS Didot',Georgia,serif}
+.cal-year-nav{margin:5px 0 13px}.cal-year-nav strong{font-size:19px;min-width:4em;text-align:center;font-weight:400;color:var(--gold)}
+.cal-month-nav{margin-bottom:24px;justify-content:space-between}
+.cal-month-nav h3{font-family:'GFS Didot',Georgia,serif;font-size:calc(26px * var(--scale));font-weight:400;text-align:center;color:var(--wine);margin:0;flex:1}
+.cal-year-nav button,.cal-month-nav button{border:1px solid var(--line);border-radius:3px;background:var(--cream);color:var(--wine);font:inherit;font-size:27px;min-height:42px;min-width:42px;cursor:pointer}
+.cal-weekdays,.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center;gap:5px}
+.cal-weekdays{margin:0 0 8px;color:var(--gold);font-size:14px}
+.cal-weekdays span{padding:7px 0}
+.cal-grid{padding-bottom:14px;border-bottom:1px solid var(--line)}
+.cal-grid .cal-empty{display:block;min-height:45px}
+.cal-day{min-width:0;min-height:45px;border:1px solid transparent;background:transparent;color:var(--ink);border-radius:3px;font-family:'GFS Didot',Georgia,serif;font-size:calc(17px * min(var(--scale),1.25));cursor:pointer;position:relative}
+.cal-day.feast{color:var(--wine);font-weight:600}
+.cal-day.today:not(.selected){border-color:var(--gold)}
+.cal-day.selected{background:var(--wine);color:#fff;border-color:var(--wine)}
+.cal-day.with-hymn:not(.selected)::after{content:'';display:block;position:absolute;bottom:3px;left:50%;transform:translateX(-50%);width:4px;height:4px;border-radius:50%;background:var(--gold)}
+.cal-day:hover:not(.selected),.cal-day:focus-visible:not(.selected){background:var(--cream);border-color:var(--line)}
+.cal-day:focus-visible,.cal-year-nav button:focus-visible,.cal-month-nav button:focus-visible,.cal-tools button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.cal-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:17px 0 10px;font-family:'GFS Didot',Georgia,serif}
+.cal-tools button{border:1px solid var(--gold);background:transparent;color:var(--wine);border-radius:3px;font-family:inherit;padding:10px 16px;cursor:pointer}
+.cal-tools label{font-size:calc(12px * var(--scale));color:var(--gold);display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.cal-tools input{font-family:inherit;color:var(--wine);font-size:14px;padding:6px 4px;max-width:155px;border:1px solid var(--line);background:var(--cream);border-radius:2px}
+.cal-detail-title{text-align:center;font-size:calc(22px * var(--scale));color:var(--wine);font-family:'GFS Didot',Georgia,serif;margin:20px 0 22px;line-height:1.5}
+.cal-section{padding:12px 0 19px;border-top:1px solid var(--line)}
+.cal-section h3{color:var(--gold);font-family:'GFS Didot',Georgia,serif;font-size:calc(18px * var(--scale));font-weight:400;margin:2px 0 12px}
+.cal-feasts,.cal-names{color:var(--ink);font-family:'GFS Didot',Georgia,serif;font-size:calc(18px * var(--scale));line-height:1.8}
+.cal-feasts{color:var(--wine)}
+.cal-note,.cal-source-small,.cal-method{font-size:calc(13px * var(--scale));color:var(--ink);opacity:.75;line-height:1.75;font-family:'GFS Didot',Georgia,serif}
+.cal-source-small{font-size:calc(12px * var(--scale));margin-top:10px}.cal-method{margin:22px 0}
+@media(max-width:400px){.cal-weekdays,.cal-grid{gap:2px}.cal-day{min-height:41px}.cal-grid .cal-empty{min-height:41px}.cal-month-nav h3{font-size:calc(23px * var(--scale))}.cal-detail-title{font-size:calc(18px * var(--scale))}}
+
+/* v22: iPhone native audio explanatory note */
+.ison-ios-tip{color:#d9c38f;font:12px/1.6 system-ui,sans-serif;margin-top:8px}
+
+/* v22: the hero image is physically cropped to 727x397; avoid an overflow clip during iOS GPU compositing. */
+.hero-image{overflow:visible;height:auto;aspect-ratio:auto;}
+.hero-image img{aspect-ratio:727 / 397;object-fit:contain;}
+
+/* v26 — Calendar days: uniform square geometry on iOS, Android, desktop.
+   Today = muted-gold tile, selected date = burgundy tile.
+   No thin vertical marker or stretched pseudo-element. */
+.cal-grid .cal-day{
+  -webkit-appearance:none;
+  appearance:none;
+  display:grid;
+  place-items:center;
+  justify-self:center;
+  align-self:center;
+  width:min(100%,50px);
+  height:auto;
+  min-height:0;
+  aspect-ratio:1 / 1;
+  padding:0;
+  margin:0;
+  border:1px solid transparent;
+  border-radius:5px;
+  line-height:1;
+  background:transparent;
+  box-shadow:none;
+  font-variant-numeric:lining-nums tabular-nums;
+  -webkit-tap-highlight-color:transparent;
+}
+.cal-grid .cal-day.today,
+.cal-grid .cal-day.today:not(.selected){
+  background:color-mix(in srgb,var(--gold) 24%,var(--paper));
+  border:1px solid var(--gold);
+  color:var(--ink);
+  box-shadow:none;
+}
+.cal-grid .cal-day.selected:not(.today){
+  background:var(--wine);
+  border:1px solid var(--wine);
+  color:#fff;
+  box-shadow:none;
+}
+.cal-grid .cal-day.today.selected{
+  background:color-mix(in srgb,var(--gold) 32%,var(--paper));
+  border:2px solid var(--wine);
+  color:var(--ink);
+  box-shadow:none;
+}
+.cal-grid .cal-day.today:hover,
+.cal-grid .cal-day.today:focus-visible{
+  background:color-mix(in srgb,var(--gold) 34%,var(--paper));
+}
+.cal-grid .cal-day.with-hymn:not(.selected)::after{
+  bottom:2px;
+}
+body[data-theme=dark] .cal-grid .cal-day.today{
+  color:#1c1b1a;
+  background:#d2b783;
+  border-color:#d2b783;
+}
+body[data-theme=dark] .cal-grid .cal-day.today.selected{border-color:#f5e9d0}
+@media(max-width:400px){.cal-grid .cal-day{width:min(100%,44px)}}
+
+/* v28 — iOS Safari calendar numeral alignment.
+   Explicitly center the numeral independent of button's anonymous text layout.
+   Keep the exact date-cell dimensions, today's gold tile, and selection colors. */
+.cal-grid .cal-day { position:relative; display:block; box-sizing:border-box; text-align:center; }
+.cal-grid .cal-day .cal-day-number {
+  position:absolute;
+  left:50%; top:50%;
+  transform:translate(-50%, -50%);
+  display:block;
+  width:max-content;
+  white-space:nowrap;
+  text-align:center;
+  line-height:1;
+  pointer-events:none;
+  font-size:inherit;
+  letter-spacing:normal;
+  color:inherit;
+}
+
+/* v31: scoped to the Isokratis audio-engine option; no other screens change. */
+.ison-voice-card .ison-engine{border-top:1px solid var(--line);padding-top:12px;margin-top:12px;margin-bottom:13px}
+.ison-voice-card .ison-engine>label{display:block;color:var(--wine);font-size:14px;margin-bottom:6px}
+.ison-voice-card .ison-engine .ison-small{margin-top:5px;line-height:1.6}
+
+/* v33: explicit explanation for the saints/feasts action. */
+.today-saints-trigger{line-height:1.2;font-size:calc(15px * min(var(--scale),1.2));}
+@media(max-width:410px){.today-saints-trigger{font-size:calc(14px * min(var(--scale),1.1));}}
+
+
+/* v34: text-only typography controls. The Byzantine cover, menus, header,
+   calendar and Isokratis do not inherit these reader settings. */
+:root { --reader-font:"Noto Serif", Georgia, serif; --rubric-red:#9b3a32; }
+.prayer-text {
+  font-family:var(--reader-font);
+  font-weight:400;
+  line-height:1.85;
+  white-space:normal;
+  font-kerning:normal;
+  text-rendering:optimizeLegibility;
+}
+.prayer-text .liturgical-paragraph { margin:0 0 .20em; padding:0; }
+.prayer-text .liturgical-paragraph:last-child { margin-bottom:0; }
+.prayer-text .liturgical-gap { height:.45em; }
+.prayer-text .rubric-initial {
+  color:var(--rubric-red);
+  font-weight:600;
+  font-size:1.07em;
+}
+body[data-theme=dark]{--rubric-red:#eba093;}
+.reader-font-settings {margin-top:22px;padding-top:2px;border-top:1px solid var(--line);}
+.reader-font-choices {display:grid;grid-template-columns:1fr 1fr;gap:9px;}
+.reader-font-choice {
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
+  gap:5px;min-height:91px;padding:11px;border:1px solid var(--line);
+  border-radius:5px;background:var(--paper);color:var(--ink);
+  text-align:left;cursor:pointer;font-family:inherit;
+}
+.reader-font-choice.selected {border:2px solid var(--wine);padding:10px;background:var(--cream);}
+.reader-font-choice span{font-size:12px;line-height:1.45;color:var(--wine);}
+.reader-font-choice .font-sample{font-size:15px;line-height:1.45;word-break:normal;font-weight:400;}
+.sample-classic{font-family:"Noto Serif", Georgia, serif;}
+.sample-ecclesiastical{font-family:"GFS Didot", Georgia, serif;}
+.sample-palatino{font-family:Palatino,"Palatino Linotype",Georgia,serif;}
+.sample-simple{font-family:"Noto Sans",Arial,sans-serif;}
+.reader-font-settings .reader-font-help {color:var(--ink);opacity:.7;font-size:11px;line-height:1.7;margin-top:13px;}
+@media(max-width:350px){.reader-font-choices{grid-template-columns:1fr;}.reader-font-choice{min-height:68px;}}
+
+/* v35: The studio already has its own heading; no duplicate page title. */
+.subpage:has(.ison-panel) > h2,
+.subpage:has(.ison-panel) > .rule { display:none; }
+.subpage:has(.ison-panel) .back { padding-bottom:0; }
+/* Keep the familiar 3-column pads; place additional accidentals and scale modes below. */
+.ison-extras, .ison-scale-modes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; margin-top:7px; }
+.ison-extras .ison-note { min-height:65px; aspect-ratio:auto; }
+.ison-scale-modes .ison-system { min-height:64px; }
+@media(max-width:420px) {
+ .ison-extras, .ison-scale-modes { gap:5px; margin-top:5px; }
+ .ison-extras .ison-note { min-height:62px; }
+}
+/* While the studio is open, its own controls are sufficient; keep the
+   floating mini-player for other sections only. */
+body:has(.ison-panel) #ison-miniplayer { display:none !important; }
+
+/* v36 — Compact low / normal / high *whole-tone* scale switch above the existing pads. */
+.ison-register { border:1px solid #bba77c66; border-radius:8px; margin:20px 0 12px; padding:12px 10px 10px; min-width:0; }
+.ison-register legend { padding:0 7px; color:#e7d0a1; font-weight:650; font-size:14px; letter-spacing:.04em; }
+.ison-register-buttons { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:7px; }
+.ison-register-buttons button { appearance:none; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:4px; min-width:0; min-height:83px; padding:6px 2px; color:#efe0bf; background:#292725; border:1px solid #857659; border-radius:6px; font-family:inherit; cursor:pointer; touch-action:manipulation; }
+.ison-register-buttons button strong { font-family:'GFS Didot',Georgia,serif; font-size:29px; font-weight:500; line-height:1; color:#d8bb7d; }
+.ison-register-buttons button span { font-size:clamp(10px,2.9vw,14px); font-weight:650; }
+.ison-register-buttons button small { font-size:clamp(10px,2.6vw,12px); color:#bdb09a; }
+.ison-register-buttons button.chosen { border:2px solid #edd69d; background:#746035; color:#fff6dd; box-shadow:inset 0 0 0 1px #f6e2b0; }
+.ison-register-buttons button.chosen strong, .ison-register-buttons button.chosen small { color:#fff0be; }
+.ison-register-buttons button:focus-visible { outline:3px solid #fff0be; outline-offset:2px; }
+.ison-register-help { color:#c6bbab; margin:9px 2px 0; font-size:12px; line-height:1.45; }
+.ison-pads .ison-note { letter-spacing:0; }
+@media(max-width:390px) { .ison-register { padding:9px 6px; } .ison-register-buttons { gap:5px; } .ison-register-buttons button { min-height:75px; } }
+
+/* v41 — One continuous four-row keyboard. Starts at the bottom-left,
+   ascending rightward and upward. All pads remain equal-sized. */
+.ison-pads { grid-template-columns:repeat(3,minmax(0,1fr)); grid-template-rows:repeat(4,minmax(0,auto)); }
+.ison-pads .ison-note[data-note="di-low"] { grid-area:4 / 1; }
+.ison-pads .ison-note[data-note="ke-low"] { grid-area:4 / 2; }
+.ison-pads .ison-note[data-note="zo-low"] { grid-area:4 / 3; }
+.ison-pads .ison-note[data-note="ni"]     { grid-area:3 / 1; }
+.ison-pads .ison-note[data-note="pa"]     { grid-area:3 / 2; }
+.ison-pads .ison-note[data-note="vou"]    { grid-area:3 / 3; }
+.ison-pads .ison-note[data-note="ga"]     { grid-area:2 / 1; }
+.ison-pads .ison-note[data-note="di"]     { grid-area:2 / 2; }
+.ison-pads .ison-note[data-note="ke"]     { grid-area:2 / 3; }
+.ison-pads .ison-note[data-note="zo"]     { grid-area:1 / 1; }
+.ison-pads .ison-note[data-note="ni-hi"]  { grid-area:1 / 2; }
+.ison-pads .ison-note[data-note="pa-hi"]  { grid-area:1 / 3; }
+
+
+/* v42 — Byzantine book opening. Exact user-selected image preserved unchanged.
+   Each duplicate image uses a clip-path to animate one illustrated region;
+   all layers crossfade to the original full image for a seamless resting view.
+   All transitions are transform/opacity only to avoid layout jumps on iOS. */
+body.home-page .home-cover {
+  min-height: 0 !important;
+  padding-bottom: 0 !important;
+  display:block;
+}
+body.home-page .home-cover + .section {
+  padding-top: 10px;
+  padding-bottom: 34px;
+}
+body.home-page .home-cover + .section h2 {
+  margin-top: 0;
+  margin-bottom: 17px;
+}
+/* The separator belongs to the Saints/date card; Contents follows immediately. */
+.hero-image {
+  position:relative;
+  overflow:hidden !important;
+  aspect-ratio:727 / 397 !important;
+  height:auto !important;
+  background:#f7f0e3;
+  isolation:isolate;
+}
+.hero-image > img.hero-still,
+.hero-image > img.hero-layer {
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;height:100%;
+  aspect-ratio:727 / 397;
+  object-fit:fill;
+  max-width:none;
+  margin:0;
+}
+.hero-image > .hero-layer { pointer-events:none; display:none; }
+.home-entrance .hero-image > .hero-layer {display:block;will-change:transform,opacity;}
+/* Regions chosen to isolate the angels/arches and the central cross/title. */
+.hero-layer-left  {clip-path:polygon(0 0,28% 0,28% 100%,0 100%)}
+.hero-layer-right {clip-path:polygon(72% 0,100% 0,100% 100%,72% 100%)}
+.hero-layer-cross {clip-path:polygon(28% 0,72% 0,72% 70%,28% 70%)}
+.hero-layer-title {clip-path:polygon(28% 65%,72% 65%,72% 100%,28% 100%)}
+.home-entrance .hero-image > .hero-still {
+  animation: cover-restore 1.8s linear both;
+}
+.home-entrance .hero-layer-left  {animation: archangel-enter-left 1.8s cubic-bezier(.22,.70,.25,1) both;}
+.home-entrance .hero-layer-right {animation: archangel-enter-right 1.8s cubic-bezier(.22,.70,.25,1) both;}
+.home-entrance .hero-layer-cross {animation: sacred-cross-pop 1.8s cubic-bezier(.2,.7,.24,1) both;}
+.home-entrance .hero-layer-title {animation: sacred-title-pop 1.8s cubic-bezier(.2,.7,.24,1) both;}
+@keyframes archangel-enter-left {
+  0%{transform:translate3d(-49%,0,0);opacity:0}
+  18%{opacity:1}
+  64%{transform:translate3d(0,0,0);opacity:1}
+  81%{opacity:1}
+  100%{transform:none;opacity:0}
+}
+@keyframes archangel-enter-right {
+  0%{transform:translate3d(49%,0,0);opacity:0}
+  18%{opacity:1}
+  64%{transform:translate3d(0,0,0);opacity:1}
+  81%{opacity:1}
+  100%{transform:none;opacity:0}
+}
+@keyframes sacred-cross-pop {
+  0%,10%{transform:scale(.48);opacity:0;filter:blur(4px)}
+  38%{opacity:1;filter:blur(0)}
+  56%{transform:scale(1.045);opacity:1;filter:none}
+  66%,81%{transform:scale(1);opacity:1;filter:none}
+  100%{transform:none;opacity:0;filter:none}
+}
+@keyframes sacred-title-pop {
+  0%,24%{transform:translate3d(0,8%,0) scale(.72);opacity:0;filter:blur(5px)}
+  49%{opacity:1;filter:blur(0)}
+  62%{transform:scale(1.035);opacity:1;filter:none}
+  72%,81%{transform:scale(1);opacity:1;filter:none}
+  100%{transform:none;opacity:0;filter:none}
+}
+@keyframes cover-restore {
+  0%,70%{opacity:0}
+  85%,100%{opacity:1}
+}
+.home-entrance .today-left {
+  animation: section-rise .75s ease-out .78s both;
+}
+.home-entrance .today-saints-trigger {
+  animation: section-rise .75s ease-out .95s both;
+}
+.home-enter-contents h2 {
+  animation: section-rise .75s ease-out 1.07s both;
+}
+.home-enter-contents .grid {
+  animation: section-rise .72s ease-out 1.17s both;
+}
+@keyframes section-rise {
+  0%{opacity:0;transform:translate3d(0,28px,0)}
+  100%{opacity:1;transform:translate3d(0,0,0)}
+}
+@media (prefers-reduced-motion:reduce) {
+  .home-entrance .hero-image > .hero-still,
+  .home-entrance .hero-layer,
+  .home-entrance .today-left,
+  .home-entrance .today-saints-trigger,
+  .home-enter-contents h2,
+  .home-enter-contents .grid {animation:none !important;transition:none !important;transform:none !important;opacity:1 !important;filter:none !important;}
+  .home-entrance .hero-image > .hero-layer {display:none !important;}
+}
+
+
+/* v43: iOS native launch image is intentionally blank. The DOM remains
+   invisible until the full Byzantine cover is decoded, then starts the
+   coordinated animation without flashing a static cover first. */
+html.launch-pending,html.launch-pending body {background:#f5f0e5!important}
+html.launch-pending .app {visibility:hidden!important}
+html.launch-revealed .site-header {animation:launch-header-fade .58s ease-out both}
+html.launch-revealed nav {animation:launch-nav-rise .7s ease-out .68s both}
+@keyframes launch-header-fade {
+  from{opacity:0;transform:translate3d(0,-8px,0)}
+  to{opacity:1;transform:translate3d(0,0,0)}
+}
+@keyframes launch-nav-rise {
+  from{opacity:0;transform:translate3d(0,12px,0)}
+  to{opacity:1;transform:translate3d(0,0,0)}
+}
+@media (prefers-reduced-motion:reduce){
+ html.launch-revealed .site-header,html.launch-revealed nav{animation:none!important}
+}
+
+/* v46 — clean saint names / availability and on-demand calendar picker. */
+.calendar-pick-action{margin:2px 0 18px;display:flex;justify-content:center}
+.calendar-choose-button{display:flex;justify-content:center;align-items:center;gap:14px;min-height:48px;border:1px solid var(--gold);border-radius:6px;padding:10px 20px;background:var(--cream);font:inherit;font-family:'GFS Didot',Georgia,serif;color:var(--wine);font-size:calc(17px * var(--scale));cursor:pointer}
+.calendar-choose-button[aria-expanded="true"]{background:var(--paper);border-color:var(--wine)}
+.calendar-choose-chevron{font-family:system-ui,sans-serif;font-size:22px;line-height:1;color:var(--gold)}
+.calendar-choose-button:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+.calendar-date-menu[hidden]{display:none!important}
+.calendar-date-menu{padding:12px 0 18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.saint-day-item{display:flex;flex-direction:column;align-items:flex-start;gap:7px;text-align:left;white-space:normal;font-family:'GFS Didot',Georgia,serif;color:var(--ink);cursor:default}
+.saint-day-item-link{cursor:pointer}
+.saint-day-item-link:focus-visible{outline:2px solid var(--wine);outline-offset:-2px}
+.saint-day-item small{font-family:'Noto Serif',Georgia,serif;font-size:calc(12px * min(var(--scale),1.2));letter-spacing:0;line-height:1.55}
+.saint-day-item .hymn-yes{color:var(--wine)}
+.saint-day-item .hymn-not-confirmed{color:var(--gold)}
+.calendar-bulk-hymns{margin:18px 0 4px;padding:10px 12px;border:1px solid var(--line);border-radius:5px}
+.calendar-bulk-hymns summary{font-family:'GFS Didot',Georgia,serif;color:var(--wine);font-size:calc(17px * min(var(--scale),1.2));cursor:pointer;line-height:1.4}
+.calendar-bulk-hymns[open] summary{margin-bottom:12px}
+.calendar-bulk-hymns .saint-day-list{margin:12px 0 0}
+.calendar-bulk-hymns .saint-name{font-size:calc(17px * min(var(--scale),1.3))}
+
+/* v47: printed-Menaion style: dedicatee, mode, melodic model and source. */
+.calendar-commemoration{font-family:'GFS Didot',Georgia,serif;font-size:calc(16px * var(--scale));line-height:1.65;color:var(--ink);padding:4px 0 12px}
+.saint-day-item .hymn-melodic-name{color:var(--gold);font-style:italic;font-size:calc(13px * min(var(--scale),1.2))}
+.hymn-subject{text-align:center;color:var(--wine);font-family:'GFS Didot',Georgia,serif;font-size:calc(20px * var(--scale));line-height:1.5;margin:8px 0 25px}
+.hymn-rubrics{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 14px;margin:0 0 18px;background:var(--cream)}
+.hymn-rubric-line{display:flex;flex-direction:column;gap:4px;padding:10px 0;color:var(--ink);line-height:1.55}
+.hymn-rubric-line + .hymn-rubric-line{border-top:1px solid var(--line)}
+.hymn-rubric-line span{font:500 calc(12px * var(--scale)) 'Noto Serif',Georgia,serif;color:var(--gold)}
+.hymn-rubric-line strong{font:400 calc(19px * var(--scale)) 'GFS Didot',Georgia,serif;color:var(--wine)}
+.hymn-rubric-note{font:400 calc(13px * var(--scale))/1.65 'Noto Serif',Georgia,serif;color:var(--ink);opacity:.78;margin:8px 0}
+.hymn-audio-source{display:inline-block;border:1px solid var(--gold);border-radius:4px;padding:11px 14px;font:400 calc(14px * var(--scale)) 'Noto Serif',Georgia,serif;color:var(--wine);text-decoration:none;margin:12px 0 3px}
+.hymn-audio-source:hover,.hymn-audio-source:focus-visible{background:var(--cream);outline:2px solid var(--gold)}
+
+/* v47: group multiple apolytikia of the SAME known saint under one name. */
+.saint-person{border-bottom:1px solid var(--line);padding:17px 5px 19px}
+.saint-person>.saint-name{font-family:'GFS Didot',Georgia,serif;color:var(--wine);margin-bottom:10px}
+.saint-hymn-options{display:flex;flex-direction:column;gap:7px}
+.saint-hymn-option{background:transparent;border:1px solid var(--line);border-radius:4px;padding:12px 14px;color:var(--wine);font:400 calc(15px * var(--scale)) 'GFS Didot',Georgia,serif;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:5px}
+.saint-hymn-option:hover,.saint-hymn-option:focus-visible{background:var(--cream);border-color:var(--gold)}
+.saint-hymn-option small{font:400 calc(12px * var(--scale)) 'Noto Serif',Georgia,serif;color:var(--gold);line-height:1.5}
+
+
+/* v48 · Νεανική Σύναξη · MONOCHROME visual system. The original photo & crest are user-provided. */
+:root {color-scheme:dark;--mono:#050505;--mono-surface:#121212;--mono-border:#333;--mono-muted:#adadad}
+html.launch-pending,html.launch-pending body{background:#000!important}
+html.launch-pending .app{visibility:hidden!important}
+body,body[data-theme=monochrome]{--paper:#050505;--cream:#111111;--ink:#f6f6f6;--wine:#ffffff;--gold:#e2e2e2;--line:#303030;--rubric-red:#ffffff;background:#000!important;color:#f6f6f6}
+body[data-theme=monochrome] .app{background:#050505;box-shadow:none}
+.app{background:#050505;max-width:800px;padding-bottom:95px}
+header.site-header,body.home-page header.site-header{background:#030303!important;position:sticky;top:0;z-index:1000;display:block;padding:0!important;border-bottom:1px solid #343434}
+header.site-header .header-art {display:flex!important;align-items:center;justify-content:space-between;gap:9px;max-width:800px;min-height:75px;padding:7px 16px!important;margin:0 auto;background:#030303!important;position:relative}
+header.site-header .header-art::before,header.site-header .header-art::after{display:none!important;content:none!important}
+header.site-header .header-home,header.site-header .header-settings{position:static!important;flex:0 0 auto;display:flex;align-items:center;justify-content:center;top:auto;right:auto;left:auto;transform:none!important}
+header.site-header .header-home{width:57px;height:57px!important;border:0!important;background:transparent!important;padding:0!important;border-radius:0!important}
+header.site-header .header-home .brand-icon{display:block;object-fit:contain;width:57px;height:57px;filter:none}
+header.site-header .header-settings{width:38px!important;height:38px!important;border:0!important;background:transparent!important;color:#fff!important;padding:6px!important}
+header.site-header .header-settings svg{width:26px!important;height:26px!important;stroke:#fff!important}
+.brand-title{flex:1;min-width:0;text-align:center;display:flex;flex-direction:column;gap:5px;align-items:center;justify-content:center;color:#fff}
+.brand-title strong{font-family:'GFS Didot','Times New Roman',serif;font-size:clamp(12px,3.35vw,18px);letter-spacing:.07em;line-height:1.25;font-weight:500;white-space:nowrap}
+.brand-title span{font-size:clamp(8px,2vw,10px);letter-spacing:.12em;line-height:1.3;color:#c6c6c6;white-space:nowrap}
+@media(max-width:380px){.brand-title strong{font-size:11px}.brand-title span{font-size:8px}.header-home .brand-icon{width:49px!important;height:49px!important}header.site-header .header-home{width:49px!important;height:49px!important}}
+nav,body[data-theme=monochrome] nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);max-width:800px;background:rgba(5,5,5,.97)!important;border-top:1px solid #333;width:100%;z-index:1001;display:flex;align-items:center;justify-content:space-around;padding:8px 4px calc(env(safe-area-inset-bottom) + 8px);gap:1px;backdrop-filter:blur(14px)}
+nav button{color:#a8a8a8!important;min-width:0;flex:1;display:flex;align-items:center;flex-direction:column;gap:4px;font:400 11px/1.2 'GFS Didot',Georgia,serif;padding:4px 1px!important;min-height:54px}
+nav button span{height:26px;width:28px;display:flex;align-items:center;justify-content:center}
+nav button .icon{width:23px!important;height:23px!important;stroke:#e9e9e9!important;fill:none!important;stroke-width:1.6}
+nav button .nav-logo{width:27px;height:27px;object-fit:contain;display:block}
+nav button.active{color:#fff!important;text-decoration:none!important}
+nav button.active span .icon{stroke:#fff!important}
+@media(max-width:370px){nav button{font-size:10px}}
+#view{background:#050505;color:#fff}
+body.home-page .home-cover{min-height:0!important;display:block!important;padding:0!important;background:#000}
+.synaxis-hero{width:100%;background:#000;overflow:hidden;position:relative;line-height:0;isolation:isolate}
+.synaxis-hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:18%;background:linear-gradient(to bottom,transparent,#000);pointer-events:none}
+.synaxis-photo{display:block;width:100%;height:auto;object-fit:contain;max-width:100%}
+.synaxis-heading{text-align:center;padding:17px 21px 14px;background:#000;color:#fff}
+.synaxis-heading .small-caption,.synaxis-heading .verse-ref{display:block;font:400 10px/1.5 Georgia,serif;letter-spacing:.2em;color:#bdbdbd}
+.synaxis-heading h1{font:400 clamp(27px,7.7vw,46px)/1.13 'GFS Didot',Georgia,serif;color:#fff!important;margin:8px 0 4px;letter-spacing:.035em}
+.synaxis-heading .thin-symbol{font-size:23px;margin:8px auto 14px;color:#fff;display:flex;gap:15px;align-items:center;justify-content:center}
+.synaxis-heading .thin-symbol::before,.synaxis-heading .thin-symbol::after{content:'';height:1px;width:min(22vw,88px);background:#454545}
+.synaxis-heading h2{font:400 clamp(22px,6vw,35px)/1.25 'GFS Didot',Georgia,serif;color:#fff;margin:10px 0 12px}
+.synaxis-heading .verse{font-family:'GFS Didot',Georgia,serif;font-style:italic;color:#ddd;font-size:clamp(15px,3.75vw,20px);line-height:1.65;margin:10px 0 8px}
+.synaxis-today{background:#050505;margin:7px 22px 0;padding:18px 0!important;display:flex!important;flex-direction:column!important;align-items:center;gap:10px!important;border-top:1px solid #343434!important;border-bottom:1px solid #343434!important;text-align:center}
+.synaxis-today .today-left{display:flex;align-items:center;flex-direction:column;gap:6px;width:100%}
+.synaxis-today .today-left span{font-size:10px!important;letter-spacing:2px;color:#aaa!important}
+.synaxis-today .today-left strong{font-family:'GFS Didot',serif;font-size:calc(16px * var(--scale));font-weight:400;color:#fff}
+.synaxis-today .today-saints-trigger{background:#121212!important;border:1px solid #444!important;border-radius:12px!important;min-height:45px!important;width:auto!important;max-width:none!important;color:#fff!important;font-family:'GFS Didot',Georgia,serif;font-size:16px!important;padding:10px 17px!important}
+.synaxis-today .today-saints-trigger span{font-size:18px!important;color:#fff!important}
+.home-actions{padding:23px 18px 9px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;max-width:710px;margin:0 auto}
+.action-card{border:1px solid #393939;border-radius:14px;background:linear-gradient(140deg,#161616,#090909);min-height:106px;padding:14px 10px;display:flex;align-items:center;gap:9px;text-align:left;color:#fff;cursor:pointer;min-width:0}
+.action-card:hover,.action-card:focus-visible{border-color:#bfbfbf;background:#191919}
+.action-card>span:nth-child(2){display:flex;flex-direction:column;gap:6px;min-width:0}
+.action-card strong{font:400 clamp(15px,3.7vw,19px)/1.2 'GFS Didot',Georgia,serif;color:#fff}
+.action-card small{font-size:clamp(7px,1.7vw,10px);letter-spacing:.08em;color:#a7a7a7;line-height:1.25}
+.action-card .action-glyph{font-family:Georgia,serif;font-size:29px;color:#fff;width:34px;flex-shrink:0;text-align:center;line-height:1}
+.action-card i{font-size:23px;font-style:normal;color:#bbb;margin-left:auto}
+.home-secondary{display:flex;justify-content:center;flex-wrap:wrap;gap:13px;padding:19px 18px 30px}
+.home-secondary button{background:none;color:#ddd;border:0;border-bottom:1px solid #555;font:400 15px 'GFS Didot',serif;padding:9px 0}
+.gathering-photo{border:1px solid #444;border-radius:12px;overflow:hidden;background:#000}
+.gathering-photo img{display:block;width:100%;height:auto}
+.gathering-motto{text-align:center;font-family:'GFS Didot',serif;font-size:24px;color:#fff}
+/* All legacy reader/calendar/ison sections inherit the monochrome theme. */
+.subpage h2,.subpage h3,.section h2,.item h3,.entrybody strong,.card .label,.service-part h3,.saint-hymn-header,.rubric{color:#fff!important}
+.subpage,.section,.entry,.card,.appearance,.source,.intext-link,.notice,.ison-panel,.ison-panel *{border-color:var(--line)}
+.intro,.muted,.entrybody small,.source-note,.source,.rubric,.notice,.badge{color:#dedede!important}
+.prayer-text,.reading,.saint-hymn-content{color:#f6f6f6!important}
+/* Red initials become pale white in the black-and-white identity. */
+.entry,.card,.source,.appearance,.intext-link,.notice{background:#111!important;color:#fff!important}
+.source a,.intext-link button,.return-inline,.favorite-action,.inline-link{color:#fff!important;border-color:#777!important}
+.entry-list .entry:hover,.entry-list .entry:focus-visible{background:#222!important}
+.prayer-hub-grid{margin-top:20px}
+.prayer-hub-grid .card{padding:19px 13px!important;border-bottom:1px solid #333!important;border-radius:0!important}
+.prayer-hub-grid .card .label{font-size:calc(22px * var(--scale))!important}
+.inline-link{padding:10px 14px;border:1px solid #555;background:#111;cursor:pointer;font:inherit;border-radius:8px}
+.appearance{background:#0c0c0c!important;box-shadow:none!important}
+.settings-title strong,.settings-title button,.font-controls button,.reader-font-choice span,.font-sample,.theme-choice{color:#fff!important}
+.reader-font-choice,.font-controls button{background:#111!important;border-color:#444!important}
+.reader-font-choice.selected{border-color:#eee!important}
+.cal-day.today,.cal-grid .cal-day.today{border-color:#e4e4e4!important;background:#313131!important;color:#fff!important}
+.cal-grid .cal-day.selected:not(.today){background:#eee!important;color:#050505!important}
+.ison-panel{background:#101010!important;color:#fff!important}
+.ison-panel .ison-note{ /* preserve existing differentiated note pad colors as functional pitch coding */ }
+/* Intro animation after the blank black iOS native splash. */
+html.launch-pending .app{visibility:hidden!important}
+.synaxis-enter .synaxis-photo{animation:synaxis-reveal 1.05s cubic-bezier(.21,.66,.32,1) both}
+.synaxis-enter .synaxis-heading{animation:rise-and-appear .78s ease-out .3s both}
+.synaxis-enter .synaxis-today{animation:rise-and-appear .68s ease-out .55s both}
+@keyframes synaxis-reveal{0%{opacity:0;transform:scale(1.055)}100%{opacity:1;transform:none}}
+@keyframes rise-and-appear{0%{opacity:0;transform:translateY(15px)}100%{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.synaxis-enter .synaxis-photo,.synaxis-enter .synaxis-heading,.synaxis-enter .synaxis-today{animation:none!important}}
+@media(min-width:541px){.app{max-width:800px}.synaxis-hero{max-height:510px}.synaxis-photo{max-height:510px;object-fit:cover;object-position:center 54%}}
+/* Fix legacy entrance animation overriding the fixed navigation centering. */
+html.launch-revealed nav{animation:none!important;left:50%!important;transform:translateX(-50%)!important}
+
+/* v49 · clear parish heading, three tab navigation and event calendar. */
+header.site-header .brand-title{align-items:center;justify-content:center;gap:3px}
+header.site-header .brand-title strong{display:block;white-space:normal;overflow-wrap:normal;text-wrap:balance;font:600 clamp(14px,3.9vw,19px)/1.16 Georgia,'Noto Serif',serif;letter-spacing:.055em;color:#fff;text-align:center}
+header.site-header .brand-title span{display:block;white-space:normal;font:400 clamp(9px,2.2vw,11px)/1.3 Georgia,serif;letter-spacing:.17em;color:#bcbcbc;text-align:center}
+header.site-header .header-art{min-height:84px!important;gap:5px!important;padding:7px 12px!important}
+@media(max-width:375px){header.site-header .brand-title strong{font-size:13px}header.site-header .brand-title span{font-size:9px}}
+nav button{flex:1 1 33.333%;font-size:clamp(12px,3.5vw,15px)!important;min-height:59px}
+nav button span{width:32px;height:30px}
+nav button .icon{height:26px!important;width:26px!important}
+nav button .nav-logo{height:29px;width:29px}
+nav button.active::after,nav button.active::before{display:none!important}
+.home-actions{padding-bottom:27px}
+.action-card[data-go="recordings"] .action-glyph{font-size:26px}
+.synaxis-recording{padding:18px 16px 16px;border:1px solid #333;background:#101010;border-radius:10px;margin:15px 0}
+.synaxis-recording h3{font:400 23px/1.25 'GFS Didot',Georgia,serif;color:#fff;margin:0 0 10px}
+.synaxis-recording p{margin:7px 0;color:#ccc;font-size:14px;line-height:1.6}
+.synaxis-recording .recording-meta{color:#bdbdbd;font-size:13px}
+.synaxis-recording audio{display:block;width:100%;max-width:100%;margin-top:14px;accent-color:#fff}
+.synaxis-empty{border:1px solid #333;border-radius:10px;background:#101010;padding:19px 17px;font-size:15px;line-height:1.7;color:#ddd}
+.synaxis-events-calendar{border:1px solid #373737;padding:15px 12px 10px;border-radius:13px;background:#0d0d0d;margin:15px 0 20px}
+.events-month-controls{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:2px 0 21px}
+.events-month-controls>button{flex:0 0 44px;height:44px;display:grid;place-items:center;color:#fff;background:#171717;border:1px solid #515151;border-radius:9px;font:30px Georgia,serif;cursor:pointer}
+.events-month-controls>div{text-align:center;display:flex;flex-direction:column;gap:4px;min-width:0}
+.events-month-controls strong{font:400 clamp(25px,7vw,34px)/1.2 'GFS Didot',Georgia,serif;color:#fff}
+.events-month-controls span{font:14px Georgia,serif;color:#aaa}
+.events-weekdays,.events-day-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.events-weekdays{margin-bottom:5px}
+.events-weekdays span{text-align:center;font:13px Georgia,serif;color:#bbb;padding:3px 0 8px}
+.events-day-grid .event-day,.events-day-grid .event-day-empty{width:100%;aspect-ratio:1;min-height:35px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;position:relative;box-sizing:border-box}
+.events-day-grid .event-day{background:transparent;border:1px solid transparent;border-radius:8px;color:#eee;font:400 clamp(15px,4.5vw,21px)/1 Georgia,serif;padding:0;cursor:pointer}
+.events-day-grid .event-day span{line-height:1;font-variant-numeric:tabular-nums}
+.events-day-grid .event-day.is-today{border-color:#6c6c6c;background:#222}
+.events-day-grid .event-day.is-selected{border-color:#f4f4f4;background:#eaeaea;color:#101010}
+.events-day-grid .event-day i{position:absolute;bottom:3px;width:4px;height:4px;background:#fff;border-radius:50%}
+.events-day-grid .event-day.is-selected i{background:#111}
+.events-day-grid .event-day:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.events-calendar-actions{border-top:1px solid #333;margin:13px 0 0;padding-top:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.events-calendar-actions button{color:#fff;background:#171717;border:1px solid #555;padding:10px 13px;border-radius:8px;cursor:pointer}
+.events-calendar-actions label{font:12px/1.4 system-ui,sans-serif;color:#bbb;display:flex;align-items:center;gap:7px}
+.events-calendar-actions input{color-scheme:dark;max-width:155px;min-width:0;background:#171717;color:#fff;border:1px solid #555;padding:8px 7px;border-radius:8px;font:12px system-ui,sans-serif}
+.events-legend{display:flex;align-items:center;gap:9px;color:#aaa;font-size:12px;line-height:1.5;margin:12px 4px 0}
+.event-dot-legend{display:inline-block;width:6px;height:6px;background:#fff;border-radius:50%;flex-shrink:0}
+.synaxis-event-selected{margin:14px 0 28px}
+.event-selected-heading{font:400 25px/1.4 'GFS Didot',Georgia,serif;color:#fff;margin:0 0 15px;border-bottom:1px solid #444;padding-bottom:10px}
+.event-no-results{color:#aaa;font:15px/1.6 system-ui,sans-serif;padding:11px 0}
+.event-item{background:#131313;border:1px solid #424242;border-radius:11px;padding:17px 16px;margin:10px 0 14px}
+.event-item .event-kind{color:#aaa;font:11px/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.event-item h3{font:400 22px/1.3 'GFS Didot',Georgia,serif;color:#fff;margin:0 0 12px}
+.event-meta{display:flex;flex-wrap:wrap;gap:8px 20px;font:13px/1.4 system-ui,sans-serif;color:#ddd}
+.event-item p{font:14px/1.7 system-ui,sans-serif;color:#ddd}
+.event-item a{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.synaxis-upcoming{padding:18px 0 20px;border-top:1px solid #393939}
+.synaxis-upcoming h3{font:400 23px 'GFS Didot',Georgia,serif;color:#fff;margin:0 0 12px}
+.synaxis-upcoming>p{color:#aaa;line-height:1.65}
+.upcoming-item{display:flex;flex-direction:column;gap:5px;padding:12px 0;border-bottom:1px solid #333;color:#eee}
+.upcoming-item span{color:#aaa;font-size:13px}
+@media(max-width:360px){.events-calendar-actions label{flex-wrap:wrap}.synaxis-events-calendar{padding:12px 9px}}
+
+.synaxis-events-calendar[hidden]{display:none!important}
+
+/* v50 — three text-only home choices, no icons, symbols or decorative arrows. */
+.home-actions .action-card{justify-content:center;text-align:center;min-height:100px;padding:15px 10px}
+.home-actions .action-card .action-content{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-width:0;width:100%}
+.home-actions .action-card:nth-child(3){grid-column:auto;min-height:100px}
+.home-actions .action-card strong{overflow-wrap:break-word}
+
+/* v53 – role-restricted administration. Does not alter the home cards or footer. */
+.synaxis-account-section{border-top:1px solid #444;margin-top:20px;padding-top:15px;color:#eee}
+.synaxis-account-section h3{font:400 23px/1.2 'GFS Didot',Georgia,serif;margin:0 0 14px}
+.admin-settings-button,.admin-primary,.synaxis-add-button{background:#e9e9e9;color:#0b0b0b;border:1px solid #eee;border-radius:9px;padding:12px 15px;font:600 14px/1.35 system-ui,sans-serif;cursor:pointer;min-height:44px}
+.admin-settings-button{width:100%}
+.admin-note{font:12px/1.55 system-ui,sans-serif!important;color:#bcbcbc!important;margin:8px 0!important}
+.admin-error{color:#ffb8b8!important}
+.admin-signed-in{font:600 14px system-ui,sans-serif;color:#fff;margin:0}
+.admin-login-form{display:grid;gap:12px;margin-top:14px}
+.admin-login-form label,.synaxis-admin-form label{display:grid;gap:7px;color:#e7e7e7;font:13px/1.4 system-ui,sans-serif}
+.admin-login-form input,.synaxis-admin-form input,.synaxis-admin-form textarea,.synaxis-admin-form select{box-sizing:border-box;width:100%;background:#161616;color:#fff;border:1px solid #666;border-radius:7px;padding:12px 10px;font:16px/1.3 system-ui,sans-serif;min-height:43px;color-scheme:dark}
+.admin-login-form input:focus-visible,.synaxis-admin-form :is(input,textarea,select):focus-visible{outline:2px solid #e8e8e8;outline-offset:2px}
+.synaxis-admin-toolbar{margin:9px 0 19px}.synaxis-add-button{width:100%}
+.synaxis-year-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 17px}
+.synaxis-year-tabs button{min-height:50px;color:#e7e7e7;background:#161616;border:1px solid #555;border-radius:9px;font:500 16px system-ui,sans-serif;cursor:pointer}
+.synaxis-year-tabs button.selected{border-color:#f4f4f4;background:#343434;color:#fff}
+.synaxis-item-admin-tools{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.synaxis-item-admin-tools button{border:1px solid #777;background:#262626;color:#eee;border-radius:7px;padding:10px 12px;min-height:40px;font:13px system-ui,sans-serif;cursor:pointer}
+.synaxis-item-admin-tools button.admin-delete{border-color:#805555;color:#ffd0d0;background:#311c1c}
+.synaxis-draft{display:inline-block;border:1px solid #666;border-radius:5px;padding:4px 7px;color:#ddd!important;font:12px system-ui,sans-serif!important}
+.synaxis-admin-archive{padding:15px 0;border-top:1px solid #444;margin:12px 0 20px}
+.synaxis-admin-archive>h3{font:400 23px 'GFS Didot',Georgia,serif;margin:0 0 14px}
+.synaxis-archive-item{border:1px solid #383838;border-radius:8px;background:#111;padding:12px;margin:10px 0}
+.synaxis-archive-item>div:first-child{display:grid;gap:6px}
+.synaxis-archive-item strong{font:400 18px 'GFS Didot',Georgia,serif;color:#fff}
+.synaxis-archive-item small{color:#aaa;font-size:12px}
+.synaxis-admin-overlay{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.85);display:flex;justify-content:center;align-items:flex-start;overflow:auto;padding:25px 12px;box-sizing:border-box}
+.synaxis-modal-open{overflow:hidden}
+.synaxis-admin-dialog{box-sizing:border-box;width:min(100%,530px);background:#111;color:#fff;border:1px solid #888;border-radius:14px;padding:17px 16px 23px;box-shadow:0 12px 35px #000}
+.synaxis-admin-dialog-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.synaxis-admin-dialog-top h2{margin:0;font:400 23px/1.3 'GFS Didot',Georgia,serif;color:#fff}
+.synaxis-admin-dialog-top button{width:38px;height:38px;border:1px solid #666;border-radius:7px;background:#242424;color:#fff;font-size:18px;cursor:pointer}
+.synaxis-admin-form{display:grid;gap:16px}
+.synaxis-admin-form .admin-check{display:flex;align-items:center;gap:11px;font-size:14px}
+.synaxis-admin-form .admin-check input{width:20px;height:20px;min-height:0;flex:0 0 auto;accent-color:#ddd}
+.synaxis-admin-form input[type=file]{font-size:13px;min-height:0;max-width:100%}
+.synaxis-admin-form button:disabled{opacity:.55;cursor:wait}
+.admin-form-status{font:13px/1.5 system-ui,sans-serif;min-height:16px;margin:13px 0 0;color:#ddd}
+
+/* v54 — instant and readable audio file validation. */
+.synaxis-admin-dialog{max-height:calc(100dvh - 34px);overflow-y:auto;overflow-wrap:anywhere;overscroll-behavior:contain}
+.admin-form-status{margin:0 0 12px;overflow-wrap:anywhere;white-space:normal}
+.admin-form-status:empty{display:none}
+.synaxis-audio-feedback{box-sizing:border-box;margin:0;padding:12px 13px;border:1px solid #586e5a;border-radius:8px;background:#162219;color:#dbf1df;font:14px/1.55 system-ui,sans-serif;overflow-wrap:anywhere;white-space:normal}
+.synaxis-audio-feedback.admin-file-invalid{border-color:#a55c5c;background:#2d1717;color:#ffcece}
+.synaxis-audio-feedback[hidden],.synaxis-clear-audio[hidden]{display:none!important}
+.synaxis-admin-form input[type=file][aria-invalid=true]{border-color:#d37e7e;outline:1px solid #d37e7e}
+.synaxis-clear-audio{justify-self:start;background:transparent;color:#ddd;border:1px solid #666;padding:9px 12px;border-radius:7px;font:13px system-ui,sans-serif;cursor:pointer}
+.synaxis-admin-form button[type=submit]:disabled{opacity:.55;cursor:not-allowed}
+
+/* Keep modal ABOVE the app’s fixed header (1000) and bottom navigation (1001). */
+.synaxis-admin-overlay{z-index:2000}
+
+/* v55 — automatic, accessible audio-to-MP3 conversion progress */
+.synaxis-mp3-progress{width:100%;height:10px;accent-color:#bfbb9f;margin:-8px 0 0}
+.synaxis-mp3-progress[hidden]{display:none!important}
+
+
+/* v57 — status, upload progress and errors next to the Save button inside each admin form */
+.synaxis-save-state{box-sizing:border-box;border:1px solid #5f5f5f;border-radius:9px;background:#1d1d1d;padding:12px 14px;margin:0 0 -5px;min-width:0;overflow-wrap:anywhere;}
+.synaxis-save-state[hidden]{display:none!important}
+.synaxis-save-state.is-loading{border-color:#82765d;background:#262319;}
+.synaxis-save-state.is-error{border-color:#b36a6a;background:#311b1b;}
+.synaxis-save-state .admin-form-status{min-height:0;margin:0;padding:0;font:14px/1.55 system-ui,sans-serif;color:#eee;white-space:normal;}
+.synaxis-save-state.is-loading .admin-form-status:before{content:"";display:inline-block;width:13px;height:13px;border:2px solid #aa9e83;border-top-color:#fff;border-radius:50%;vertical-align:-3px;margin-right:8px;animation:synaxis-save-spin .85s linear infinite;}
+.synaxis-save-state .admin-form-status.admin-error{color:#ffd0d0}
+.synaxis-upload-progress{display:block;width:100%;height:10px;margin:10px 0 0;accent-color:#c5b38b;}
+.synaxis-upload-progress[hidden]{display:none!important}
+@keyframes synaxis-save-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.synaxis-save-state.is-loading .admin-form-status:before{animation:none}}
+
+/* v58: stable white vector cross (never an emoji on iOS). */
+.synaxis-heading .thin-symbol .synaxis-white-cross{display:block;flex:0 0 20px;width:20px;height:32px;color:#fff;fill:none}
+
+/* v58: compact, accessible accordion list of recorded gatherings. */
+.synaxis-recording{padding:0;overflow:hidden;margin:11px 0;background:#101010;border-color:#363636;border-radius:11px}
+.synaxis-recording-details{display:block}
+.synaxis-recording-toggle{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:66px;padding:17px 17px;cursor:pointer;touch-action:manipulation;color:#fff;-webkit-tap-highlight-color:transparent}
+.synaxis-recording-toggle::-webkit-details-marker{display:none}
+.synaxis-recording-toggle::marker{content:''}
+.synaxis-recording-toggle:focus-visible{outline:2px solid #eee;outline-offset:-3px;border-radius:10px}
+.synaxis-recording-title{font:400 clamp(18px,5.2vw,23px)/1.35 'GFS Didot',Georgia,serif;overflow-wrap:anywhere}
+.synaxis-recording-toggle .recording-chevron{flex:0 0 21px;width:21px;height:21px;fill:none;stroke:#d8d8d8;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s ease}
+.synaxis-recording-details[open] .recording-chevron{transform:rotate(180deg)}
+.synaxis-recording-details[open] .synaxis-recording-toggle{border-bottom:1px solid #303030}
+.synaxis-recording-content{padding:13px 17px 19px}
+.synaxis-recording-content audio{width:100%;max-width:100%;margin:15px 0 12px}
+.synaxis-recording-download{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:45px;padding:10px 15px;margin:0 0 6px;border:1px solid #6f6f6f;border-radius:9px;background:#1b1b1b;color:#fff!important;font:500 14px/1.3 system-ui,sans-serif;text-decoration:none;max-width:100%;box-sizing:border-box}
+.synaxis-recording-download:hover,.synaxis-recording-download:focus-visible{background:#2e2e2e;border-color:#aaa}
+.synaxis-recording-download svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){.synaxis-recording-toggle .recording-chevron{transition:none}}
+
+
+/* v59 — reverent printed-prayer appearance based on the supplied reference.
+   Only prayer and hymn content changes; navigation and Admin remain dark. */
+.prayer-text {
+  box-sizing:border-box;
+  background:#ffffff;
+  color:#171717!important;
+  padding:clamp(13px,3.4vw,22px);
+  border:1px solid #e9e9e9;
+  border-radius:4px;
+  font-family:var(--reader-font),Georgia,serif;
+  font-size:calc(17px * var(--scale,1));
+  font-weight:400;
+  line-height:1.5;
+  font-kerning:normal;
+  letter-spacing:0;
+  white-space:normal;
+  overflow-wrap:break-word;
+  hyphens:auto;
+  -webkit-hyphens:auto;
+  text-rendering:optimizeLegibility;
+}
+.prayer-text .liturgical-paragraph {
+  display:flow-root;
+  margin:0 0 .38em;
+  padding:0;
+  color:#171717!important;
+  text-align:justify;
+  text-align-last:left;
+  word-spacing:normal;
+}
+.prayer-text .liturgical-paragraph:last-child{margin-bottom:0}
+.prayer-text .liturgical-gap{height:.6em}
+/* v63 — color the first letter without a floating element. The complete
+   polytonic word remains contiguous and legible in Safari, Android and desktop. */
+.prayer-text .liturgical-paragraph.liturgical-ornate::first-letter{
+  color:#d00011!important;
+  font-size:1.42em;
+  font-weight:400;
+  line-height:1;
+}
+/* No float, so the rest of the word cannot slip behind the red initial. */
+.prayer-text .liturgical-paragraph{display:block}
+.prayer-text .liturgical-paragraph.liturgical-ornate{
+  text-indent:0;
+}
+.prayer-text .liturgical-response{
+  text-align:center;
+  text-align-last:center;
+  color:#d00011!important;
+  font-weight:400;
+  margin:.3em 0 .55em;
+}
+.prayer-text .liturgical-repetition{color:#d00011!important}
+/* Avoid extremely stretched spacing on very narrow screens or large user font. */
+@media(max-width:360px){
+  .prayer-text{padding:13px 12px;line-height:1.58}
+}
+
+
+/* v65 — Keep the home photograph stationary on load.
+   Gesture behavior is limited to the photo: vertical scrolling remains possible
+   and readers can still enlarge the text / use browser accessibility zoom. */
+.synaxis-hero,
+.synaxis-photo {
+  touch-action: pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.synaxis-enter .synaxis-photo {
+  animation: none !important;
+  transform: none !important;
+}
+
+
+/* v65.1 — Prevent page-level pinch/double-tap zoom on the whole app.
+   Vertical and horizontal one-finger panning remain available. */
+html, body, .app {
+  touch-action: pan-x pan-y;
+}
+
+/* Avoid iOS Safari's automatic focus zoom for controls smaller than 16px.
+   Only text-entry controls on touch devices are affected. */
+@media (pointer: coarse) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="color"]),
+  select, textarea {
+    font-size: max(16px, 1em) !important;
+  }
+}
+
+/* Compact Saints Calendar only. Do not target shared date-picker or Events selectors. */
+.compact-saints.subpage{padding-top:12px}
+.compact-saints .back{padding-bottom:8px;font-size:13px}
+.compact-saints.subpage>h2{font-size:22px;line-height:1.25;margin:8px 0 10px}
+.compact-saints>.rule{display:none}
+.compact-saints .compact-saints-date{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}
+.compact-saints [data-cal-selected-date]{font:400 16px/1.4 'GFS Didot',Georgia,serif}
+.compact-saints .calendar-choose-button{flex-shrink:0;min-height:36px;padding:6px 9px;gap:7px;font-size:13px}
+.compact-saints .calendar-choose-chevron{font-size:16px}
+.compact-saints .calendar-date-menu{padding:8px 0 10px;margin-bottom:12px}
+.compact-saints .cal-year-nav{gap:12px;margin:0 0 5px}
+.compact-saints .cal-year-nav strong{font-size:15px}
+.compact-saints .cal-month-nav{margin-bottom:6px}
+.compact-saints .cal-month-nav h3{font-size:18px}
+.compact-saints .cal-year-nav button,.compact-saints .cal-month-nav button{min-width:30px;min-height:30px;font-size:20px}
+.compact-saints .cal-weekdays,.compact-saints .cal-grid{grid-template-columns:repeat(7,minmax(0,34px));justify-content:center;gap:3px}
+.compact-saints .cal-weekdays{font-size:12px;margin-bottom:3px}
+.compact-saints .cal-weekdays span{padding:3px 0}
+.compact-saints .cal-grid{padding-bottom:8px}
+.compact-saints .cal-grid .cal-day,.compact-saints .cal-grid .cal-empty{width:100%;height:auto;min-height:0;aspect-ratio:1;max-width:34px}
+.compact-saints .cal-grid .cal-day{font-size:14px;border-radius:4px}
+.compact-saints .cal-tools{padding:8px 0 0;gap:7px}
+.compact-saints .cal-tools button{padding:6px 9px;font-size:13px}
+.compact-saints .cal-tools label{font-size:12px;gap:5px}
+.compact-saints .cal-tools input{max-width:142px}
+.compact-saints .compact-saints-list>h3{font:400 18px/1.35 'GFS Didot',Georgia,serif;margin:0 0 8px}
+.compact-saints .compact-saint-card{padding:10px 12px;margin:0 0 6px;border:1px solid #363636;border-radius:7px;background:#111}
+.compact-saints .compact-saint-card h4{font:400 17px/1.45 'GFS Didot',Georgia,serif;color:#eee;margin:0 0 5px;overflow-wrap:anywhere}
+.compact-saints .compact-saint-hymn,.compact-saints .compact-saint-hymns summary{display:inline-block;border:1px solid #555;border-radius:5px;background:#191919;color:#eee;padding:5px 10px;font:400 14px/1.4 'GFS Didot',Georgia,serif;cursor:pointer}
+.compact-saints .compact-saint-hymns summary{display:list-item;list-style-position:inside;width:fit-content}
+.compact-saints .compact-saint-hymns>div{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.compact-saints .compact-saint-unavailable{display:block;font:400 12px/1.5 'Noto Sans',Arial,sans-serif;color:#999}
+.compact-saints .compact-saints-sources{margin-top:10px;font:400 12px/1.55 'Noto Serif',Georgia,serif;color:#aaa}
+.compact-saints .compact-saints-sources summary{cursor:pointer;color:#bbb}
+.compact-saints .compact-saints-sources p{margin:8px 0;overflow-wrap:anywhere}
+.compact-saints .compact-saints-sources a{display:block;color:#bbb;overflow-wrap:anywhere;margin:5px 0}
+
+/* Corrected compact picker: responsive seven-column touch grid, no hymn dots. */
+.compact-saints .calendar-date-menu{max-width:320px;margin:0 auto 10px;padding:8px 0}
+.compact-saints .cal-year-nav{justify-content:space-between;gap:6px;margin:0 0 4px}
+.compact-saints .cal-month-nav{gap:6px;margin-bottom:4px}
+.compact-saints .cal-weekdays,.compact-saints .cal-grid{grid-template-columns:repeat(7,minmax(0,1fr));width:100%;gap:2px}
+.compact-saints .cal-grid .cal-day,.compact-saints .cal-grid .cal-empty{max-width:none;width:100%;min-height:0;aspect-ratio:1}
+.compact-saints .cal-grid .cal-day{border:1px solid #333;background:#121212}
+.compact-saints .cal-grid .cal-day::after{content:none;display:none}
+.compact-saints .cal-year-nav button,.compact-saints .cal-month-nav button{min-width:40px;min-height:40px}
+.compact-saints .compact-saints-date{flex-wrap:wrap;gap:6px}
+
+/* One Saints-only native date control; no custom calendar markup is rendered. */
+.compact-saints .saints-native-date{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:9px 12px;margin:0 0 12px;border:1px solid #444;border-radius:6px;background:#111;color:#eee;cursor:pointer;font:400 16px/1.4 'GFS Didot',Georgia,serif}
+.compact-saints .saints-native-date>span{min-width:0;overflow-wrap:anywhere}
+.compact-saints .saints-native-date>svg{width:18px;height:18px;flex:none}
+.compact-saints .saints-native-date>input{position:absolute;inset:0;width:100%;height:100%;min-width:0;opacity:0;cursor:pointer;box-sizing:border-box;color-scheme:dark;border:0;border-radius:6px;font:16px 'Noto Sans',Arial,sans-serif}
+.compact-saints .saints-native-date:focus-within{outline:2px solid #eee;outline-offset:3px}
+.compact-saints .saints-native-date>input:focus,.compact-saints .native-date-fallback>input{opacity:1;background:#111;color:#eee;padding:8px 12px}
+.compact-saints .native-date-fallback>span,.compact-saints .native-date-fallback>svg{visibility:hidden}

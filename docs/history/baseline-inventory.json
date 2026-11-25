@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "capturedDate": "2026-11-24",
+  "description": "Current local application before Phase 1, including latest manual typography and first-letter fixes.",
+  "files": [
+    {
+      "path": "README_V50.txt",
+      "bytes": 1639,
+      "sha256": "61feca3dbc5cb92a530938ed055af3a78bdbde188ac78ce89a1c1b50d5058474"
+    },
+    {
+      "path": "README_V54.txt",
+      "bytes": 1574,
+      "sha256": "bfb7ff744c51603d0ab7cb898f708f551e0fc8245673e8416833d0d307169dff"
+    },
+    {
+      "path": "README_V55.txt",
+      "bytes": 1618,
+      "sha256": "38a8e2fb23590434a750cbcb1e43f9ab976867aed9061cd1ebd12078be78fc7b"
+    },
+    {
+      "path": "README_V56.txt",
+      "bytes": 1040,
+      "sha256": "dff4079ab9da405d029147d6c2fd53552afbecce42463daf83a1a84be2602569"
+    },
+    {
+      "path": "README_V57.txt",
+      "bytes": 1051,
+      "sha256": "1b119bdc35219aabd3c4dbc07a4a79ad65b72d2769f891bd581d7172cb37495d"
+    },
+    {
+      "path": "README_V58.txt",
+      "bytes": 1435,
+      "sha256": "a0dc2a5709a89a21610299c01d40a875b06777c8ac0e1ebf530fd42f3cecf4c6"
+    },
+    {
+      "path": "README_V59.txt",
+      "bytes": 1107,
+      "sha256": "d945ea4f33c8cf9b452ac06dc5bcfa8167885423b44b3600c01523116c90d993"
+    },
+    {
+      "path": "README_V60.txt",
+      "bytes": 1821,
+      "sha256": "c4c8f78e51626e2c9f2e826ae8f1a2476b0300d2be0eb8995f13baec39a35cd5"
+    },
+    {
+      "path": "README_V61.txt",
+      "bytes": 1182,
+      "sha256": "9c0594d2c9ea1055afdf6da6b6a1eb1e002835067cdbeb9e30630ca2918d6e90"
+    },
+    {
+      "path": "README_V62.txt",
+      "bytes": 1815,
+      "sha256": "a7dfaa75fc21e0d0c57d0a2c0235d8899adcee3d9d07795cfe2f775944e9ff3a"
+    },
+    {
+      "path": "README_V63.txt",
+      "bytes": 811,
+      "sha256": "85c74790e8cfe18a63797f847b0c9e51742c1b7190f231e460835ff909f3818d"
+    },
+    {
+      "path": "README_V65.txt",
+      "bytes": 929,
+      "sha256": "8ad2511a430eb6d1522e4185820b46e50c6c9378466105073fd091b09b023c01"
+    },
+    {
+      "path": "README_V65_NO_ZOOM.txt",
+      "bytes": 1325,
+      "sha256": "f148b2101b7bf2f2706ddb544a167fa7e85ca87431a2223f1536b4d17aaf873e"
+    },
+    {
+      "path": "admin.js",
+      "bytes": 29438,
+      "sha256": "fad79800cb4083fd1b0e6b13f7d97f7d21b91618b36673222994ca8e3a920f51"
+    },
+    {
+      "path": "app.js",
+      "bytes": 64545,
+      "sha256": "bca6e10af9332706428d56a5eb603c4e688144573b3c529bdf79fb4bec6ed2d7"
+    },
+    {
+      "path": "content.js",
+      "bytes": 83929,
+      "sha256": "a9bf186ea50c1eaa42e29e5adc97e914cd18224bed5167028c853ef0601e2cdc"
+    },
+    {
+      "path": "events.js",
+      "bytes": 542,
+      "sha256": "a8d186e2068b159dee60ed75c50269b532402cb27c1bafb2bda8242e99918352"
+    },
+    {
+      "path": "icon-180.png",
+      "bytes": 22037,
+      "sha256": "f8e8ec1ca25d066dad86550e212dbcb95a07638401c448691909131787e124bb"
+    },
+    {
+      "path": "icon-192.png",
+      "bytes": 23905,
+      "sha256": "68a1a404405634e73aaed91fd20828928df3f2570e2bba01616ee61e13e3cfca"
+    },
+    {
+      "path": "icon-512.png",
+      "bytes": 109673,
+      "sha256": "63776d9148b7e8706e86e5b480864116b5e4ac086ebe864f3995692429ae2c91"
+    },
+    {
+      "path": "icon.svg",
+      "bytes": 243,
+      "sha256": "7557d27c9f3aa9ab1f910263fa15c016507248dcdcd17ad599f8e59bb5606021"
+    },
+    {
+      "path": "index.html",
+      "bytes": 10852,
+      "sha256": "fb453d3be648cfef0476cec3c21d084776daa7f9219e9a5ad7c3676868bb99af"
+    },
+    {
+      "path": "launch-1080x2340-v48.png",
+      "bytes": 7429,
+      "sha256": "08f3c7942836e0290df18ee6f31dfb88cdae1b7074eac8f43567ffb949c1aa24"
+    },
+    {
+      "path": "launch-1125x2436-v48.png",
+      "bytes": 8049,
+      "sha256": "efbf1f2a30a9d67ae98ba8323082453a54bf753d307af76edb3cd312c1d5f1ae"
+    },
+    {
+      "path": "launch-1170x2532-v48.png",
+      "bytes": 8706,
+      "sha256": "def9fe5b116706cb391fd003a164e43a4139c6e11492a76cc21610a51aeefd4a"
+    },
+    {
+      "path": "launch-1179x2556-v48.png",
+      "bytes": 8855,
+      "sha256": "bae4999e98e0297dfd024c19d01a65cd40e0c9f70db8334e9e2609fa0166a5fe"
+    },
+    {
+      "path": "launch-1206x2622-v48.png",
+      "bytes": 9287,
+      "sha256": "008f7b355765ae8140c2912a4065aff03ee511d12219eb3172adfdcb5dec1d2a"
+    },
+    {
+      "path": "launch-1236x2745-v48.png",
+      "bytes": 9958,
+      "sha256": "5de558c96cbc9b1b5242bef861b06531c12418367e5e52875f0d322c4fe897d7"
+    },
+    {
+      "path": "launch-1242x2208-v48.png",
+      "bytes": 8054,
+      "sha256": "96d79b7185da82cbb2f7bd967ffb319e46c7766909924a22155e7420d26e5a39"
+    },
+    {
+      "path": "launch-1242x2688-v48.png",
+      "bytes": 9800,
+      "sha256": "fe5a86b12fada6b5981b226e6ee264c00eee5198cbcb46b46e803f57c06455f4"
+    },
+    {
+      "path": "launch-1284x2778-v48.png",
+      "bytes": 10463,
+      "sha256": "773040890bd15d62318dc7755e5cc6eff25ab71004b9576d4091dc1f1edd3bfe"
+    },
+    {
+      "path": "launch-1290x2796-v48.png",
+      "bytes": 10580,
+      "sha256": "7d7723e2bdc69f733d2585a39f8fe08408edd6305de53858f059b61d586dac36"
+    },
+    {
+      "path": "launch-1320x2868-v48.png",
+      "bytes": 11100,
+      "sha256": "adfba77561be2275b8eb5bcf46f245066a0bd05a47f4e7f34033066dc303c2a3"
+    },
+    {
+      "path": "launch-640x1136-v48.png",
+      "bytes": 2194,
+      "sha256": "666e08aa074fbfd872f86f76d488c3c73f127bf647606ab0ef4a9316f9fcdea5"
+    },
+    {
+      "path": "launch-750x1334-v48.png",
+      "bytes": 2989,
+      "sha256": "575fc0fceb187e2226bed10388df0a1028416c1c9b95f21142f66eec2d7fd0f8"
+    },
+    {
+      "path": "launch-750x1624-v48.png",
+      "bytes": 3622,
+      "sha256": "ca899ee66450587c763fade0e44d6df617c862cc9e8d6c41377b62ac450c4977"
+    },
+    {
+      "path": "launch-828x1792-v48.png",
+      "bytes": 4395,
+      "sha256": "a5445764875969bea30e47be7af772cb7cfbddc370c666d10ab88a0d44aafec2"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 702,
+      "sha256": "3085849501bdb5b643080b3a5df41decf518145e1abd7ea6565447968717fe59"
+    },
+    {
+      "path": "mp3-worker.js",
+      "bytes": 1763,
+      "sha256": "35360f627fa870462628826d43591bf0990a508eb081b25a444bde9e8af351f5"
+    },
+    {
+      "path": "recordings.js",
+      "bytes": 508,
+      "sha256": "737af43123db8df9be20d040a6f426424f746d09a1cb5cc38db51b6a369030c5"
+    },
+    {
+      "path": "recordings/README.txt",
+      "bytes": 139,
+      "sha256": "50fd8cba093dfd31f53b0004e1e4ce8055d2ee4eee994347e477bdf720a9431c"
+    },
+    {
+      "path": "saints.js",
+      "bytes": 11573,
+      "sha256": "27cf01c8c64336825e5731cbeffe062e10fe426738e4d9c6c98dceb7ac858d54"
+    },
+    {
+      "path": "saints_additional.js",
+      "bytes": 10384,
+      "sha256": "2fee7b3f137a379844757f366427b12d7fdcea783b28188ef58199565311b546"
+    },
+    {
+      "path": "saints_bulk.js",
+      "bytes": 385578,
+      "sha256": "4835400ec7aaca45e5fc25426981b7f941626e0d70a6164a26d05024ea4a2648"
+    },
+    {
+      "path": "saints_rubrics.js",
+      "bytes": 252340,
+      "sha256": "e69ff26a8fa5e219b26530d445f18bea6702aa0c77bb72fe6c3348dc23ca7ecf"
+    },
+    {
+      "path": "style.css",
+      "bytes": 86963,
+      "sha256": "30e4fb0d9aa16c796f20033dee4dce827f62f76f2eeb7d103a4d4e79de763b9a"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 1023,
+      "sha256": "3680790599a9cb2f460c6a20143a881e907e02527ddc46a2dafca97b15ca0b6b"
+    },
+    {
+      "path": "synaxis-logo.png",
+      "bytes": 397321,
+      "sha256": "b397d8584c2d5f31762e6b795f0a46dfe9999103c06b9c2a7460410fffc36177"
+    },
+    {
+      "path": "synaxis-photo.webp",
+      "bytes": 568502,
+      "sha256": "b960dd2a40630a2d8d11a84737bc6cd75df43a5678f2a5c03ed5eba6ab0a5d5d"
+    }
+  ],
+  "loadedData": {
+    "PRAYER_DATA": "4935a292c5b6d594ec531ac562825b007199ef51ec8052b172553de72b2c2007",
+    "SAINTS_CALENDAR": "08d1af0c568169d8cb91c929760bc03a7dbc7e21db9f4c9a0b978b2a900b536c",
+    "MENAION_IMPORT_STATS": "33a15b6f2eccc81ac52a37ca2f7099e89c69286131f866ba3bcb099873d6de14",
+    "MENAION_RUBRICS_STATUS": "fc4b57840841872344e8e33833ef60e587f2bfe346ec2a2ddada8ee621c7b0a5",
+    "SYNAXIS_EVENTS": "f87d674188d7284e917eb5eec5504a2093079b03ca1dd4484c8c9e07a4586f72",
+    "SYNAXIS_RECORDINGS": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

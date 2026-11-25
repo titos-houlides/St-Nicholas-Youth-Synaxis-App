@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-25",
+  "approvedBaseline": "54a5a16",
+  "verifiedRuntimeCommit": "59251371f9b72d1796d4cc186ce4f54982c946e4",
+  "runtime": {
+    "directory": "assets/js/data/calendar",
+    "originalScripts": [
+      {
+        "file": "assets/js/data/calendar/saints.js",
+        "bytes": 11573,
+        "sha256": "27cf01c8c64336825e5731cbeffe062e10fe426738e4d9c6c98dceb7ac858d54",
+        "approvedSHA256": "27cf01c8c64336825e5731cbeffe062e10fe426738e4d9c6c98dceb7ac858d54",
+        "unchanged": true
+      },
+      {
+        "file": "assets/js/data/calendar/saints-additional.js",
+        "bytes": 10384,
+        "sha256": "2fee7b3f137a379844757f366427b12d7fdcea783b28188ef58199565311b546",
+        "approvedSHA256": "2fee7b3f137a379844757f366427b12d7fdcea783b28188ef58199565311b546",
+        "unchanged": true
+      },
+      {
+        "file": "assets/js/data/calendar/saints-bulk.js",
+        "bytes": 385578,
+        "sha256": "4835400ec7aaca45e5fc25426981b7f941626e0d70a6164a26d05024ea4a2648",
+        "approvedSHA256": "4835400ec7aaca45e5fc25426981b7f941626e0d70a6164a26d05024ea4a2648",
+        "unchanged": true
+      },
+      {
+        "file": "assets/js/data/calendar/saints-rubrics.js",
+        "bytes": 252340,
+        "sha256": "e69ff26a8fa5e219b26530d445f18bea6702aa0c77bb72fe6c3348dc23ca7ecf",
+        "approvedSHA256": "e69ff26a8fa5e219b26530d445f18bea6702aa0c77bb72fe6c3348dc23ca7ecf",
+        "unchanged": true
+      }
+    ],
+    "canonicalEditorialData": "assets/js/data/calendar/saints-editorial.js",
+    "reviewedDateMappings": 327,
+    "sourceScriptsLoadingOrderUnchanged": true,
+    "editorialLoadsAfterRubrics": true,
+    "sourceDatasetMutations": 0
+  },
+  "documentation": {
+    "directory": "docs/calendar",
+    "moves": {
+      "docs/editorial": "docs/calendar/editorial",
+      "docs/reviews/compact-saints-calendar": "docs/calendar/reviews"
+    },
+    "historicalEvidenceRetained": true,
+    "runtimeGeneratedFromDocumentation": false,
+    "localMarkdownLinksChecked": true
+  },
+  "validation": {
+    "automatedTestsPassed": 22,
+    "sourcePatternScanPassed": true,
+    "sourcePatternScanIsProofOfAllSecretsAbsent": false,
+    "all366PresentationModelsIdentical": true,
+    "originalLiturgicalDataIntegrityPassed": true,
+    "approvedNativePickerAndCardMarkupUnchanged": true,
+    "stylesheetBytesUnchanged": true,
+    "serviceWorkerChange": "Add only saints-editorial.js to existing precache; all lifecycle, cache-name and fetch behavior unchanged.",
+    "browser": {
+      "externalRequestsBlocked": true,
+      "productionWrites": false,
+      "comparisons": [
+        "home",
+        "small",
+        "akathist-0",
+        "akathist-1",
+        "akathist-2",
+        "akathist-3",
+        "akathist-4",
+        "prayer",
+        "events",
+        "recordings",
+        "favorites",
+        "hymn-page",
+        "events-closed",
+        "events-open",
+        "events-interaction"
+      ],
+      "errors": [],
+      "missingAssets": [],
+      "chromeVersion": "Chrome/158.0.8127.88",
+      "baselineRef": "54a5a16",
+      "auditedDateScreenshots": [
+        "audit-11-25",
+        "audit-11-26",
+        "audit-7-12",
+        "audit-2-29"
+      ],
+      "eventsScreenshotsPixelIdentical": true,
+      "saintsScreenshotsPixelIdentical": true,
+      "saintsScreenshotPairsCompared": 12,
+      "approvedNovember25ScreenshotsPixelIdentical": true,
+      "screenshotDirectory": "docs/calendar/reviews/project-organization",
+      "annualRenderedDates": 366,
+      "nativeDateControl": {
+        "viewports": [
+          390,
+          900
+        ],
+        "customGridAbsent": true,
+        "tabAndArrowKeys": true,
+        "enterCallsNativePicker": true,
+        "missingAndThrowingApiFallback": true,
+        "dateChangesWithoutScroll": true
+      },
+      "saintsInteractions": true,
+      "preferencePersistence": true,
+      "serviceWorker": {
+        "script": "http://127.0.0.1:52481/current/sw.js",
+        "scope": "http://127.0.0.1:52481/current/"
+      },
+      "warmedOfflineReloadAndAkathist": true
+    },
+    "mainOnlyClone": {
+      "localOnly": true,
+      "commit": "59251371f9b72d1796d4cc186ce4f54982c946e4",
+      "refs": [
+        "refs/heads/main"
+      ],
+      "tags": [],
+      "remotes": [],
+      "automatedTestsPassed": 22,
+      "progressValidationPassed": true,
+      "workingTreeClean": true
+    }
+  },
+  "ownershipReview": {
+    "rootEntries": [
+      "index.html",
+      "manifest.webmanifest",
+      "sw.js",
+      "README.md",
+      "CHANGELOG.md",
+      ".gitignore",
+      ".gitattributes"
+    ],
+    "runtimeDirectories": [
+      "assets/css",
+      "assets/js/data/calendar",
+      "assets/js/data",
+      "assets/js/admin",
+      "assets/js/workers",
+      "assets/images",
+      "assets/icons",
+      "assets/startup",
+      "recordings"
+    ],
+    "technicalDirectories": [
+      "scripts",
+      "tests",
+      "docs/history"
+    ],
+    "calendarDocumentation": "docs/calendar",
+    "trackedFilesReviewed": 411,
+    "generatedProfilesAndBundlesIgnored": true
+  },
+  "publication": {
+    "repository": "St-Nicholas-Youth-Synaxis-App",
+    "visibility": "PRIVATE",
+    "onlyRemoteBranch": "main",
+    "historicalBranchesOrTagsToPublish": [],
+    "githubCliAvailableOnPath": false,
+    "remoteConfigured": false,
+    "createdRepository": false,
+    "pushed": false,
+    "requiresOriginalPublicationApproval": true
+  },
+  "limitations": [
+    "The existing 122 unresolved editorial records remain unresolved; no saint, feast, hymn association or liturgical text was edited in this organizational task.",
+    "Browser checks use real Chrome with emulated 390/900 viewports and blocked external application requests; real mobile OS dialogs, other engines and live production authentication are not certified.",
+    "A main-only full clone passes integrity tests; shallow clones without historical commit objects cannot run those historical comparisons."
+  ]
+}

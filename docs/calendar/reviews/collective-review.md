@@ -1,0 +1,46 @@
+# Source collective records retained for review
+
+These are source-grouped entries, not a certification that every named pair must be treated collectively. No conjunction splitting is performed.
+
+- 10-26 - Ἅγιοι Ἀρτεμίδωρος καὶ Βασίλειος; source records 3; provenance https://saint.gr/10/26/index.aspx
+- 10-27 - Ἁγίες Καπετωλίνα καὶ Ἐρωτηΐδα; source records 2; provenance https://saint.gr/10/27/index.aspx
+- 10-28 - Ἅγιοι Τερέντιος καὶ Νεονίλλη καὶ τὰ τέκνα αὐτῶν; source records 2; provenance https://saint.gr/10/28/index.aspx
+- 10-28 - Ἅγιοι Ἀφρικανός, Μάξιμος, Πομπήιος, Τερέντιος καὶ οἱ σὺν αὐτοῖς Μάρτυρες; source records 3; provenance https://saint.gr/10/28/index.aspx
+- 10-28 - Ὅσιοι Φιρμιλιανὸς καὶ Μελχίων; source records 4; provenance https://saint.gr/10/28/index.aspx
+- 10-29 - Ἅγιοι Κύριλλος, Μίνης καὶ Μιναῖος; source records 3; provenance https://saint.gr/10/29/index.aspx
+- 11-01 - Ἅγιοι Κοσμᾶς καὶ Δαμιανὸς οἱ Ἀνάργυροι; source records 0; provenance https://saint.gr/11/01/index.aspx
+- 11-01 - Ἁγίες Κυριαίνα καὶ Ἰουλιανή; source records 3; provenance https://saint.gr/11/01/index.aspx
+- 11-02 - Ἅγιοι Ἀκίνδυνος, Ἀφθόνιος, Πηγάσιος, Ἐλπιδοφόρος καὶ Ἀνεμπόδιστος; source records 0, 4; provenance https://saint.gr/11/02/index.aspx; MHNAIO_OR8ROS/Nov/Nov_02.html
+- 11-02 - Ἅγιοι Συγκλητικοί; source records 1; provenance https://saint.gr/11/02/index.aspx
+- 11-02 - Ἁγίες Κυριακή, Δομνίνα καὶ Δόμνα; source records 2; provenance https://saint.gr/11/02/index.aspx
+- 06-29 - Οἱ Ἅγιοι Ἀπόστολοι Πέτρος καὶ Παῦλος; source records 0; provenance https://dcs.goarch.org/goa/dcs/h/s/2026/06/29/mo/gr-en/index.html
+- 01-04 - Σύναξις τῶν Ἁγίων Ἑβδομήκοντα Ἀποστόλων; source records 0; provenance MHNAIO_OR8ROS/Jan/Jan_04.html; https://www.oca.org/saints/troparia/2026/01/04
+- 01-13 - Ὅσιοι Πατέρες οἱ ἐν Σινᾷ καὶ Ῥαϊθῷ ἀναιρεθέντες; source records 0; provenance MHNAIO_OR8ROS/Jan/Jan_13.html; https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/01/13/ma8/gr-en/se.2026.hc.m01.ma8.gr-en.pdf
+- 01-30 - Οἱ Τρεῖς Ἱεράρχες; source records 0, 1; provenance MHNAIO_OR8ROS/Jan/Jan_30.html; MHNAIO_OR8ROS/Jan/Jan_30.html
+- 02-16 - Ἅγιος Μάρτυς Πάμφιλος καὶ οἱ σὺν αὐτῷ; source records 0; provenance MHNAIO_OR8ROS/Feb/Feb_16.html; https://www.oca.org/saints/troparia/2026/02/16
+- 03-06 - Ἅγιοι Τεσσαράκοντα Δύο Μάρτυρες Ἀμορίου; source records 0; provenance MHNAIO_OR8ROS/Mar/Mar_06.html; https://www.oca.org/saints/troparia/2026/03/06
+- 03-09 - Ἅγιοι Τεσσαράκοντα Μάρτυρες Σεβαστείας; source records 0; provenance MHNAIO_OR8ROS/Mar/Mar_09.html; https://www.oca.org/saints/troparia/2026/03/09
+- 03-10 - Ἅγιος Μάρτυς Κοδράτος Κορίνθου καὶ οἱ σὺν αὐτῷ; source records 0; provenance MHNAIO_OR8ROS/Mar/Mar_10.html; https://www.oca.org/saints/troparia/2026/03/10
+- 03-15 - Ἅγιος Μάρτυς Ἀγάπιος καὶ οἱ σὺν αὐτῷ; source records 0; provenance MHNAIO_OR8ROS/Mar/Mar_15.html; https://www.oca.org/saints/troparia/2026/03/15
+- 03-20 - Ὅσιοι Πατέρες οἱ ἐν τῇ Μονῇ τοῦ Ἁγίου Σάββα ἀναιρεθέντες; source records 0; provenance MHNAIO_OR8ROS/Mar/Mar_20.html; https://www.oca.org/saints/troparia/2026/03/20
+- 03-23 - Ἅγιος Ὁσιομάρτυς Νίκων καὶ οἱ ἑκατὸν ἐνενήκοντα ἐννέα Μαθηταὶ αὐτοῦ; source records 0; provenance MHNAIO_OR8ROS/Mar/Mar_23.html; https://www.oca.org/saints/lives/2026/03/23
+- 04-10 - Ἅγιος Μάρτυς Τερέντιος καὶ οἱ σὺν αὐτῷ; source records 0; provenance MHNAIO_OR8ROS/Apr/Apr_10.html; https://www.oca.org/saints/troparia/2026/04/10
+- 04-13 - Ἅγιος Μαρτῖνος Πάπας Ῥώμης καὶ οἱ σὺν αὐτῷ Ἐπίσκοποι; source records 0; provenance MHNAIO_OR8ROS/Apr/Apr_13.html; https://www.goarch.org/chapel/saints?contentid=17&language=en
+- 04-17 - Ἅγιος Ἱερομάρτυς Συμεὼν ὁ ἐν Περσίδι καὶ οἱ σὺν αὐτῷ; source records 0; provenance MHNAIO_OR8ROS/Apr/Apr_17.html; https://www.oca.org/saints/troparia/2026/04/17
+- 04-21 - Ἅγιος Ἱερομάρτυς Ἰανουάριος καὶ οἱ σὺν αὐτῷ; source records 0; provenance MHNAIO_OR8ROS/Apr/Apr_21.html; https://dcs.goarch.org/goa_2026/dcs/h/s/2026/04/21/ma/en/index.html
+- 04-28 - Ἅγιοι Ἐννέα Μάρτυρες Κυζίκου; source records 0; provenance MHNAIO_OR8ROS/Apr/Apr_28.html; https://dcs.goarch.org/goa_2026/dcs/h/s/2026/04/28/ma/en/index.html
+- 06-30 - Σύναξις τῶν Ἁγίων Δώδεκα Ἀποστόλων; source records 0, 1; provenance MHNAIO_OR8ROS/Jun/Jun_30.html; MHNAIO_OR8ROS/Jun/Jun_30.html; https://www.oca.org/saints/troparia/2026/06/30
+- 07-10 - Ἅγιοι Τεσσαράκοντα Πέντε Μάρτυρες Νικοπόλεως; source records 0; provenance MHNAIO_OR8ROS/Jul/Jul_10.html; https://www.oca.org/saints/troparia/2026/07/10
+- 08-01 - Ἅγιοι Ἑπτὰ Μακκαβαῖοι Μάρτυρες; source records 0; provenance MHNAIO_OR8ROS/Aug/Aug_01.html; https://www.oca.org/saints/troparia/2026/08/01
+- 08-04 - Ἅγιοι Ἑπτὰ Παῖδες Ἐφέσου; source records 0; provenance MHNAIO_OR8ROS/Aug/Aug_04.html; https://www.oca.org/saints/troparia/2026/08/04
+- 08-19 - Ἅγιος Ἀνδρέας ὁ Στρατηλάτης καὶ οἱ σὺν αὐτῷ Μάρτυρες; source records 0; provenance MHNAIO_OR8ROS/Aug/Aug_19.html; https://www.goarch.org/chapel/saints?contentid=170&language=en
+- 09-27 - Ἅγιος Μάρτυς Καλλίστρατος καὶ οἱ σὺν αὐτῷ; source records 0; provenance MHNAIO_OR8ROS/Sep/Sep_27.html; https://www.oca.org/saints/troparia/2026/09/27
+- 10-22 - Ἅγιοι Ἑπτὰ Παῖδες Ἐφέσου; source records 1; provenance MHNAIO_OR8ROS/Oct/Oct_22.html; https://www.oca.org/saints/troparia/2026/10/22
+- 10-24 - Ἅγιος Μεγαλομάρτυς Ἀρέθας καὶ οἱ σὺν αὐτῷ; source records 0; provenance MHNAIO_OR8ROS/Oct/Oct_24.html; https://www.oca.org/saints/troparia/2026/10/24
+- 11-07 - Ἅγιοι Τριάκοντα Τρεῖς Μάρτυρες Μελιτηνῆς; source records 0; provenance MHNAIO_OR8ROS/Nov/Nov_07.html; https://www.oca.org/saints/troparia/2026/11/07
+- 11-08 - Σύναξις τῶν Ἀρχιστρατήγων Μιχαὴλ καὶ Γαβριὴλ καὶ τῶν Λοιπῶν Ἀσωμάτων Δυνάμεων; source records 0; provenance MHNAIO_OR8ROS/Nov/Nov_08.html; https://www.oca.org/saints/troparia/2026/11/08
+- 12-14 - Οἱ σὺν τῷ Ἁγίῳ Ἀριανῷ Μάρτυρες; source records ; provenance https://digitalchantstand.goarch.org/goa/dcs/h/s/2026/12/14/ma/gr-en/index.html
+- 12-18 - Ἅγιος Σεβαστιανὸς καὶ οἱ σὺν αὐτῷ Μάρτυρες; source records 0; provenance MHNAIO_OR8ROS/Dec/Dec_18.html; https://www.goarch.org/chapel/saints?contentid=343
+- 12-23 - Οἱ Ἅγιοι Δέκα Μάρτυρες οἱ ἐν Κρήτῃ; source records 1; provenance MHNAIO_OR8ROS/Dec/Dec_23.html; https://dcs.goarch.org/goa/dcs/h/s/2026/12/23/ma/en/index.html
+- 12-28 - Οἱ Ἅγιοι Δισμύριοι Μάρτυρες οἱ ἐν Νικομηδείᾳ; source records 0; provenance MHNAIO_OR8ROS/Dec/Dec_28.html; https://www.oca.org/saints/troparia/2025/12/28
+- 12-29 - Οἱ Ἅγιοι Δεκατέσσαρες Χιλιάδες Νήπιοι; source records 0; provenance MHNAIO_OR8ROS/Dec/Dec_29.html; https://dcs.goarch.org/goa/dcs/h/s/2026/12/29/li2/gr-en/index.html

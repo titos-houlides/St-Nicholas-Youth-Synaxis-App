@@ -1,0 +1,1340 @@
+{
+  "id": "10-08-editorial",
+  "status": "source-reviewed",
+  "reviewedOn": "2026-11-24",
+  "validation": {
+    "focusedChecks": "Source fingerprints, guarded model and exactly-once accounting passed after this monthly batch.",
+    "annualRegression": {
+      "automatedTestsPassed": 18,
+      "results": "docs/calendar/editorial/annual-validation.txt",
+      "chromeResults": "docs/calendar/editorial/screenshots/annual-coverage/browser-results.json",
+      "renderedDates": 366,
+      "eventsScreenshotPairsPixelIdentical": 4,
+      "approvedNovember25ScreenshotPairsPixelIdentical": 2
+    }
+  },
+  "scope": "Individually reviewed 08 records; existing Greek text unchanged. Unverified local variants remain unlinked with specific reasons.",
+  "days": {
+    "08-10": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/10"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Personal subject separated from the Transfiguration feast.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+          "limitation": "Misfiled/copied hymn explicitly names Matthias, not Lawrence. Do not create an invented August 10 Matthias commemoration or lend his hymn to Lawrence."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Feast rubric belongs to Transfiguration afterfeast only.",
+          "correction": "Associate original row 1 only with Μεθέορτα τῆς Μεταμορφώσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Λαυρέντιος ὁ Ἀρχιδιάκονος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/10"
+        },
+        {
+          "label": "Μεθέορτα τῆς Μεταμορφώσεως",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/10"
+        }
+      ]
+    },
+    "08-11": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/11"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Personal subject separated from the Transfiguration feast.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+          "limitation": "OCA gives another holy-deacon Tone 4 text, not the local generic martyr formula."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Feast rubric belongs to Transfiguration afterfeast only.",
+          "correction": "Associate original row 1 only with Μεθέορτα τῆς Μεταμορφώσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Εὔπλος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/11"
+        },
+        {
+          "label": "Μεθέορτα τῆς Μεταμορφώσεως",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/11"
+        }
+      ]
+    },
+    "08-12": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/12"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Copied local hymn explicitly names Maximus, not Photius or Anicetus.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities: OCA separately identifies the named martyrs and matching Transfiguration afterfeast Tone 7 hymn.",
+          "limitation": "Wrong named subject: local Orthodox-guide Tone 8 text names Maximus. Keep original source row unlinked; no invented August 12 Maximus feast or cross-date reassignment without provenance reconciliation."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Transfiguration afterfeast belongs to its own card.",
+          "correction": "Associate original row 1 only with Μεθέορτα τῆς Μεταμορφώσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities: OCA separately identifies the named martyrs and matching Transfiguration afterfeast Tone 7 hymn.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Φώτιος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/12"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Ἀνίκητος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/12"
+        },
+        {
+          "label": "Μεθέορτα τῆς Μεταμορφώσεως",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/12"
+        }
+      ]
+    },
+    "08-13": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/13"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Preserve Maximus separately without borrowing the feast hymn; apodosis is not another afterfeast/duplicate main feast card.",
+          "correction": "Associate original row 0 only with Ἀπόδοσις τῆς Μεταμορφώσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA identifies the Transfiguration leavetaking with the corresponding Tone 7 hymn and separately commemorates Maximus.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Μάξιμος ὁ Ὁμολογητής",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/13"
+        },
+        {
+          "label": "Ἀπόδοσις τῆς Μεταμορφώσεως",
+          "kind": "apodosis",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/13"
+        }
+      ]
+    },
+    "08-14": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/14"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Dormition forefeast is distinct from Micah, whose personal hymn is absent locally.",
+          "correction": "Associate original row 0 only with Προεόρτια τῆς Κοιμήσεως τῆς Θεοτόκου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly identifies both and assigns the corresponding peoples/clap-hands hymn in Tone 4 to the forefeast.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Προεόρτια τῆς Κοιμήσεως τῆς Θεοτόκου",
+          "kind": "forefeast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/14"
+        },
+        {
+          "label": "Ἅγιος Προφήτης Μιχαίας",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/14"
+        }
+      ]
+    },
+    "08-16": {
+      "sources": [
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/08/16/ma/gr/se.m08.d16.ma.pdf"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Veneration-of-the-image hymn belongs to the Mandylion translation.",
+          "correction": "Associate original row 0 only with Ἀνακομιδὴ τῆς Ἀχειροποιήτου Εἰκόνος τοῦ Κυρίου, τοῦ Ἁγίου Μανδηλίου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High feast attribution: GOARCH Greek PDF explicitly labels the Mandylion Mode 2 and Dormition Mode 1 hymns; its Synaxarion identifies Diomedes.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Diomedes remains separate from both feasts.",
+          "correction": "Retain original row 1 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High feast attribution: GOARCH Greek PDF explicitly labels the Mandylion Mode 2 and Dormition Mode 1 hymns; its Synaxarion identifies Diomedes.",
+          "limitation": "Named healing-bodies Diomedes Tone 1 variant is not explicitly attested by the checked service excerpt; no borrowed feast hymn or imported personal text."
+        },
+        {
+          "index": 2,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Dormition afterfeast only.",
+          "correction": "Associate original row 2 only with Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High feast attribution: GOARCH Greek PDF explicitly labels the Mandylion Mode 2 and Dormition Mode 1 hymns; its Synaxarion identifies Diomedes.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἀνακομιδὴ τῆς Ἀχειροποιήτου Εἰκόνος τοῦ Κυρίου, τοῦ Ἁγίου Μανδηλίου",
+          "kind": "feast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/08/16/ma/gr/se.m08.d16.ma.pdf"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Διομήδης",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/08/16/ma/gr/se.m08.d16.ma.pdf"
+        },
+        {
+          "label": "Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου",
+          "kind": "afterfeast",
+          "records": [
+            2
+          ],
+          "hymns": [
+            2
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/08/16/ma/gr/se.m08.d16.ma.pdf"
+        }
+      ]
+    },
+    "08-17": {
+      "sources": [
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/08/17/ma/gr-en/se.m08.d17.ma.pdf",
+        "https://www.goarch.org/chapel/saints?contentid=2419"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Myron is an independent martyr.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities: GOARCH service establishes Myron on August 17 and GOARCH afterfeast page explicitly assigns the corresponding Dormition hymn in First Tone.",
+          "limitation": "Consulted Myron service excerpt confirms date/identity but does not explicitly attest this local generic martyr Tone 4 variant."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Dormition afterfeast hymn only.",
+          "correction": "Associate original row 1 only with Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities: GOARCH service establishes Myron on August 17 and GOARCH afterfeast page explicitly assigns the corresponding Dormition hymn in First Tone.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Μύρων",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/08/17/ma/gr-en/se.m08.d17.ma.pdf"
+        },
+        {
+          "label": "Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/08/17/ma/gr-en/se.m08.d17.ma.pdf"
+        }
+      ]
+    },
+    "08-18": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/18"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Separate Florus and Laurus.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities: OCA names both and the afterfeast; the corresponding Dormition hymn is Tone 1.",
+          "limitation": "OCA supplies a different radiant-pair Tone 4 composition, not the local generic plural martyr text; common-hymn variant attribution remains unverified."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Dormition afterfeast only.",
+          "correction": "Associate original row 1 only with Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities: OCA names both and the afterfeast; the corresponding Dormition hymn is Tone 1.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Φλῶρος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/18"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Λαῦρος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/18"
+        },
+        {
+          "label": "Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/18"
+        }
+      ]
+    },
+    "08-19": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=170&language=en",
+        "https://www.oca.org/saints/troparia/2026/08/20"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "legitimate-collective",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Preserve the legitimate numbered soldier/martyr cohort.",
+          "correction": "Associate original row 0 only with Ἅγιος Ἀνδρέας ὁ Στρατηλάτης καὶ οἱ σὺν αὐτῷ Μάρτυρες. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH explicitly identifies Andrew and 2,593 soldiers and assigns the corresponding plural martyr Fourth-Tone text; OCA adjacent afterfeast sources corroborate the unchanged Dormition Mode 1 formula.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Dormition afterfeast only, not another hymn of the martyr cohort.",
+          "correction": "Associate original row 1 only with Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH explicitly identifies Andrew and 2,593 soldiers and assigns the corresponding plural martyr Fourth-Tone text; OCA adjacent afterfeast sources corroborate the unchanged Dormition Mode 1 formula.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἀνδρέας ὁ Στρατηλάτης καὶ οἱ σὺν αὐτῷ Μάρτυρες",
+          "kind": "collective",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=170&language=en"
+        },
+        {
+          "label": "Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=170&language=en"
+        }
+      ]
+    },
+    "08-20": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/20"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Samuel is distinct from the Dormition afterfeast.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities and feast attribution: OCA identifies Samuel and the afterfeast with the corresponding Tone 1 Dormition text.",
+          "limitation": "OCA supplies different personal Samuel Tone 2/5 compositions; local short memorial formula Tone 2 needs explicit variant attestation."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Dormition afterfeast only.",
+          "correction": "Associate original row 1 only with Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities and feast attribution: OCA identifies Samuel and the afterfeast with the corresponding Tone 1 Dormition text.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Προφήτης Σαμουήλ",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/20"
+        },
+        {
+          "label": "Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/20"
+        }
+      ]
+    },
+    "08-21": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/21"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Separate Thaddeus and Bassa; neither borrows the feast hymn.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities: OCA names Thaddeus and Bassa separately and explicitly provides the corresponding Dormition hymn in Tone 1.",
+          "limitation": "OCA gives another witness-of-God Tone 4 apostolic text, not the local short apostolic Tone 3 variant. No local Bassa hymn is present."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Dormition afterfeast only.",
+          "correction": "Associate original row 1 only with Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities: OCA names Thaddeus and Bassa separately and explicitly provides the corresponding Dormition hymn in Tone 1.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἀπόστολος Θαδδαῖος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/21"
+        },
+        {
+          "label": "Ἁγία Μάρτυς Βάσσα",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/21"
+        },
+        {
+          "label": "Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/21"
+        }
+      ]
+    },
+    "08-22": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/22"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Agathonicus’s common martyr formula is attested for him and companions; no additional unnamed individuals invented.",
+          "correction": "Associate original row 0 only with Ἅγιος Μάρτυς Ἀγαθόνικος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly assigns the corresponding martyr formula in Tone 4 to Agathonicus/companions and the matching Dormition Tone 1 hymn to the afterfeast.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Dormition afterfeast only.",
+          "correction": "Associate original row 1 only with Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly assigns the corresponding martyr formula in Tone 4 to Agathonicus/companions and the matching Dormition Tone 1 hymn to the afterfeast.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Ἀγαθόνικος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/22"
+        },
+        {
+          "label": "Μεθέορτα τῆς Κοιμήσεως τῆς Θεοτόκου",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/22"
+        }
+      ]
+    },
+    "08-23": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/23"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Lupus remains an independent saint without a local personal hymn; Dormition leavetaking is specifically identified.",
+          "correction": "Associate original row 0 only with Ἀπόδοσις τῆς Κοιμήσεως τῆς Θεοτόκου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly names Lupus and gives the corresponding leavetaking hymn in Tone 1.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Λοῦππος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/23"
+        },
+        {
+          "label": "Ἀπόδοσις τῆς Κοιμήσεως τῆς Θεοτόκου",
+          "kind": "apodosis",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/23"
+        }
+      ]
+    },
+    "08-24": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/24"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific local commemoration without conflating saints or feasts.",
+          "correction": "Associate original row 0 only with Ἅγιος Ἱερομάρτυς Εὐτυχὴς, Μαθητὴς Ἰωάννου τοῦ Θεολόγου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official source corroborates identity/date. Corresponding hymn and mode support the existing local text.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἱερομάρτυς Εὐτυχὴς, Μαθητὴς Ἰωάννου τοῦ Θεολόγου",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/24"
+        }
+      ]
+    },
+    "08-25": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/25"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Separate Bartholomew’s relic-return feast from Titus; explicitly supported common hymn available from each.",
+          "correction": "Associate original row 0 only with Ἐπάνοδος Λειψάνου τοῦ Ἀποστόλου Βαρθολομαίου; Ἅγιος Ἀπόστολος Τίτος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA separately names the relic return and Titus and explicitly repeats the matching short apostolic Tone 3 hymn under both.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἐπάνοδος Λειψάνου τοῦ Ἀποστόλου Βαρθολομαίου",
+          "kind": "feast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/25"
+        },
+        {
+          "label": "Ἅγιος Ἀπόστολος Τίτος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/25"
+        }
+      ]
+    },
+    "08-26": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/26"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Separate Adrian and Natalia; the singular named Adrian hymn is not silently treated as Natalia’s personal hymn.",
+          "correction": "Associate original row 0 only with Ἅγιος Μάρτυς Ἀδριανός. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA identifies the pair and corresponding imperishable-treasure Tone 3 hymn; local text explicitly addresses Adrian. No local personal Natalia hymn imported.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Ἀδριανός",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/26"
+        },
+        {
+          "label": "Ἁγία Μάρτυς Ναταλία",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/26"
+        }
+      ]
+    },
+    "08-27": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/27"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific local commemoration without conflating saints or feasts.",
+          "correction": "Associate original row 0 only with Ὅσιος Ποιμὴν ὁ Μέγας. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official source corroborates identity/date. Corresponding hymn and mode support the existing local text.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Ποιμὴν ὁ Μέγας",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/27"
+        }
+      ]
+    },
+    "08-28": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/28"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific local commemoration without conflating saints or feasts.",
+          "correction": "Associate original row 0 only with Ὅσιος Μωσῆς ὁ Αἰθίοψ. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official source corroborates identity/date. Corresponding hymn and mode support the existing local text.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Μωσῆς ὁ Αἰθίοψ",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/28"
+        }
+      ]
+    },
+    "08-29": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/29"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific local commemoration without conflating saints or feasts.",
+          "correction": "Associate original row 0 only with Ἀποτομὴ τῆς Τιμίας Κεφαλῆς τοῦ Ἁγίου Ἰωάννου τοῦ Προδρόμου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official source corroborates identity/date. Corresponding hymn and mode support the existing local text.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἀποτομὴ τῆς Τιμίας Κεφαλῆς τοῦ Ἁγίου Ἰωάννου τοῦ Προδρόμου",
+          "kind": "feast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/29"
+        }
+      ]
+    },
+    "08-30": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/30"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "First hymn explicitly addresses the Forerunner, not any of the three patriarchs.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High: OCA has separately named sections for the three patriarchs, each with the corresponding common Fathers Tone 4 hymn.",
+          "limitation": "Copied Forerunner text from the preceding date under an unrelated patriarchal dedication. Exact source rubric/copy contamination must be reconciled; do not invent another Forerunner commemoration or lend this hymn to a patriarch."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Fathers hymn is explicitly assigned to each named patriarch; no duplicate group card.",
+          "correction": "Associate original row 1 only with Ἅγιος Ἀλέξανδρος Πατριάρχης Κωνσταντινουπόλεως; Ἅγιος Ἰωάννης Πατριάρχης Κωνσταντινουπόλεως; Ἅγιος Παῦλος ὁ Νέος Πατριάρχης Κωνσταντινουπόλεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA has separately named sections for the three patriarchs, each with the corresponding common Fathers Tone 4 hymn.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἀλέξανδρος Πατριάρχης Κωνσταντινουπόλεως",
+          "kind": "saint",
+          "records": [
+            0,
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/30"
+        },
+        {
+          "label": "Ἅγιος Ἰωάννης Πατριάρχης Κωνσταντινουπόλεως",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/30"
+        },
+        {
+          "label": "Ἅγιος Παῦλος ὁ Νέος Πατριάρχης Κωνσταντινουπόλεως",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/30"
+        }
+      ]
+    },
+    "08-31": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/31"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific local commemoration without conflating saints or feasts.",
+          "correction": "Associate original row 0 only with Κατάθεσις τῆς Τιμίας Ζώνης τῆς Θεοτόκου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official source corroborates identity/date. Corresponding hymn and mode support the existing local text.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Κατάθεσις τῆς Τιμίας Ζώνης τῆς Θεοτόκου",
+          "kind": "feast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/31"
+        }
+      ]
+    },
+    "08-01": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/01"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Retain the legitimate numbered brotherhood separately from their named teacher and mother.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities: OCA separately identifies all three Maccabee subjects and the Cross procession, explicitly assigning Save-Your-people in Tone 1 to the Cross.",
+          "limitation": "Local sufferings-of-saints Tone 1 text differs from OCA’s Maccabee Tone 7 composition; no explicit checked source assigns the local variant to the brothers, mother or teacher."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Cross-procession hymn belongs only to the specific Cross feast.",
+          "correction": "Associate original row 1 only with Πρόοδος τοῦ Τιμίου Σταυροῦ. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities: OCA separately identifies all three Maccabee subjects and the Cross procession, explicitly assigning Save-Your-people in Tone 1 to the Cross.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιοι Ἑπτὰ Μακκαβαῖοι Μάρτυρες",
+          "kind": "collective",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/01"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Ἐλεάζαρος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/01"
+        },
+        {
+          "label": "Ἁγία Μάρτυς Σολομονή",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/01"
+        },
+        {
+          "label": "Πρόοδος τοῦ Τιμίου Σταυροῦ",
+          "kind": "feast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/01"
+        }
+      ]
+    },
+    "08-02": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/02",
+        "https://www.goarch.org/chapel/saints?DT=08%2F02%2F2021&contentid=150"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Cross-month evidence reuse: GOARCH explicitly assigns the royal-diadem hymn in Fourth Tone to the August 2 translation of Stephen’s relics. The December 27 comparison is consistent but is not the sole basis of this feast attribution.",
+          "correction": "Associate original row 0 only with Ἀνακομιδὴ Λειψάνου τοῦ Ἁγίου Πρωτομάρτυρος Στεφάνου. Preserve original text, tone and provenance.",
+          "confidence": "High: explicit personal/feast attribution and corresponding composition/mode; no inference from a common formula alone.",
+          "limitation": "Attribution review only; original Greek edition and metadata remain unchanged. No new text imported or reproduction permission inferred."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἀνακομιδὴ Λειψάνου τοῦ Ἁγίου Πρωτομάρτυρος Στεφάνου",
+          "kind": "feast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?DT=08%2F02%2F2021&contentid=150"
+        }
+      ]
+    },
+    "08-03": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/03"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Three independent monastic identities; each can access the expressly assigned common hymn.",
+          "correction": "Associate original row 0 only with Ὅσιος Ἰσαάκιος; Ὅσιος Δαλμάτος; Ὅσιος Φαῦστος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA has separately named sections for all three and repeats the corresponding Fathers Tone 4 text under each.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Ἰσαάκιος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/03"
+        },
+        {
+          "label": "Ὅσιος Δαλμάτος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/03"
+        },
+        {
+          "label": "Ὅσιος Φαῦστος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/03"
+        }
+      ]
+    },
+    "08-04": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/04"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "legitimate-collective",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific local commemoration without conflating saints or feasts.",
+          "correction": "Associate original row 0 only with Ἅγιοι Ἑπτὰ Παῖδες Ἐφέσου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official source corroborates identity/date. Corresponding hymn and mode support the existing local text.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιοι Ἑπτὰ Παῖδες Ἐφέσου",
+          "kind": "collective",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/04"
+        }
+      ]
+    },
+    "08-05": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/05"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Forefeast is independent from Eusignius, who has no personal local hymn.",
+          "correction": "Associate original row 0 only with Προεόρτια τῆς Μεταμορφώσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly assigns the corresponding anticipatory hymn in Tone 4 to the forefeast and identifies Eusignius separately.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Προεόρτια τῆς Μεταμορφώσεως",
+          "kind": "forefeast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/05"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Εὐσίγνιος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/05"
+        }
+      ]
+    },
+    "08-07": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/07"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Personal subject separated from the Transfiguration feast.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+          "limitation": "OCA gives another prayer/fasting personal Tone 4 text, not the local generic martyr formula."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Feast rubric belongs to Transfiguration afterfeast only.",
+          "correction": "Associate original row 1 only with Μεθέορτα τῆς Μεταμορφώσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ὁσιομάρτυς Δομέτιος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/07"
+        },
+        {
+          "label": "Μεθέορτα τῆς Μεταμορφώσεως",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/07"
+        }
+      ]
+    },
+    "08-08": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/08"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Personal subject separated from the Transfiguration feast.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+          "limitation": "OCA gives another confession/exile Tone 3 hymn, not the local Orthodox-guide Tone 8 formula."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Feast rubric belongs to Transfiguration afterfeast only.",
+          "correction": "Associate original row 1 only with Μεθέορτα τῆς Μεταμορφώσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Αἰμιλιανὸς Ἐπίσκοπος Κυζίκου",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/08"
+        },
+        {
+          "label": "Μεθέορτα τῆς Μεταμορφώσεως",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/08"
+        }
+      ]
+    },
+    "08-09": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/09"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Personal subject separated from the Transfiguration feast.",
+          "correction": "Associate original row 0 only with Ἅγιος Ἀπόστολος Ματθίας. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Feast rubric belongs to Transfiguration afterfeast only.",
+          "correction": "Associate original row 1 only with Μεθέορτα τῆς Μεταμορφώσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἀπόστολος Ματθίας",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/09"
+        },
+        {
+          "label": "Μεθέορτα τῆς Μεταμορφώσεως",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/08/09"
+        }
+      ]
+    }
+  }
+}

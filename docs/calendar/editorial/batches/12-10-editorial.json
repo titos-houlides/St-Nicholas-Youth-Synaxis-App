@@ -1,0 +1,1203 @@
+{
+  "id": "12-10-editorial",
+  "status": "source-reviewed",
+  "reviewedOn": "2026-11-24",
+  "validation": {
+    "focusedChecks": "Source fingerprints, guarded model and exactly-once accounting passed after this monthly batch.",
+    "annualRegression": {
+      "automatedTestsPassed": 18,
+      "results": "docs/calendar/editorial/annual-validation.txt",
+      "chromeResults": "docs/calendar/editorial/screenshots/annual-coverage/browser-results.json",
+      "renderedDates": 366,
+      "eventsScreenshotPairsPixelIdentical": 4,
+      "approvedNovember25ScreenshotPairsPixelIdentical": 2
+    }
+  },
+  "scope": "Individually reviewed 10 records; existing Greek text unchanged. Unverified local variants remain unlinked with specific reasons.",
+  "days": {
+    "10-10": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/10"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Two independent siblings with an expressly attested common martyr hymn.",
+          "correction": "Associate original row 0 only with Ἅγιος Μάρτυς Εὐλάμπιος; Ἁγία Μάρτυς Εὐλαμπία. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA names both and assigns the corresponding plural martyr Tone 4 text to them.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Εὐλάμπιος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/10"
+        },
+        {
+          "label": "Ἁγία Μάρτυς Εὐλαμπία",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/10"
+        }
+      ]
+    },
+    "10-11": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=236&language=en",
+        "https://www.goarch.org/chapel/saints?contentid=237"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Philip the deacon is distinct from November’s apostle of the Twelve.",
+          "correction": "Associate original row 0 only with Ἅγιος Ἀπόστολος Φίλιππος ὁ Διάκονος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH’s distinct saint pages explicitly assign the matching Philip short apostolic Third-Tone and Theophanes Orthodox-guide Plagal Fourth hymns.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Theophanes of Nicaea is distinct from March’s Sigriane confessor.",
+          "correction": "Associate original row 1 only with Ὅσιος Θεοφάνης ὁ Γραπτός, Ἐπίσκοπος Νικαίας. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH’s distinct saint pages explicitly assign the matching Philip short apostolic Third-Tone and Theophanes Orthodox-guide Plagal Fourth hymns.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἀπόστολος Φίλιππος ὁ Διάκονος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=236&language=en"
+        },
+        {
+          "label": "Ὅσιος Θεοφάνης ὁ Γραπτός, Ἐπίσκοπος Νικαίας",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=236&language=en"
+        }
+      ]
+    },
+    "10-12": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/12/102941-martyrs-probus-tarachus-and-andronicus-at-tarsus-in-cilicia"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Three independent Tarsus martyrs, one supported common hymn and no duplicate group card.",
+          "correction": "Associate original row 0 only with Ἅγιος Μάρτυς Πρόβος; Ἅγιος Μάρτυς Τάραχος; Ἅγιος Μάρτυς Ἀνδρόνικος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA’s specific trio page explicitly assigns the corresponding heavenly-powers/achievements hymn in Tone 5 to all three.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Πρόβος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/12/102941-martyrs-probus-tarachus-and-andronicus-at-tarsus-in-cilicia"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Τάραχος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/12/102941-martyrs-probus-tarachus-and-andronicus-at-tarsus-in-cilicia"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Ἀνδρόνικος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/12/102941-martyrs-probus-tarachus-and-andronicus-at-tarsus-in-cilicia"
+        }
+      ]
+    },
+    "10-13": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/13"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Separate Carpus and Papylus; no duplicate pair card.",
+          "correction": "Associate original row 0 only with Ἅγιος Μάρτυς Κάρπος; Ἅγιος Μάρτυς Πάπυλος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly names the martyr cohort and assigns the corresponding common plural martyr Tone 4 hymn.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Κάρπος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/13"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Πάπυλος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/13"
+        }
+      ]
+    },
+    "10-14": {
+      "sources": [
+        "https://dcs.goarch.org/goa/dcs/h/s/2026/10/14/h91/gr-en/index.html",
+        "https://www.oca.org/saints/troparia/2026/10/14"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Four independent martyrs and Cosmas the poet, without a repeated collective or a martyr hymn lent to the monastic.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities: GOARCH DCS explicitly lists all five on October 14; OCA supplies a different named fourfold-company hymn.",
+          "limitation": "OCA’s named fourfold-company Tone 4 text differs from the local generic martyr formula; the common local variant needs direct rubric confirmation. Cosmas has no personal local hymn."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Ναζάριος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://dcs.goarch.org/goa/dcs/h/s/2026/10/14/h91/gr-en/index.html"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Γερβάσιος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://dcs.goarch.org/goa/dcs/h/s/2026/10/14/h91/gr-en/index.html"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Προτάσιος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://dcs.goarch.org/goa/dcs/h/s/2026/10/14/h91/gr-en/index.html"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Κέλσιος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://dcs.goarch.org/goa/dcs/h/s/2026/10/14/h91/gr-en/index.html"
+        },
+        {
+          "label": "Ὅσιος Κοσμᾶς ὁ Ποιητής",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://dcs.goarch.org/goa/dcs/h/s/2026/10/14/h91/gr-en/index.html"
+        }
+      ]
+    },
+    "10-15": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/15"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific subject and preserve original liturgical text and musical metadata.",
+          "correction": "Associate original row 0 only with Ἅγιος Ὁσιομάρτυς Λουκιανὸς Πρεσβύτερος Ἀντιοχείας. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official ecclesiastical source corroborates identity/date. Corresponding hymn and mode corroborate this local link.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ὁσιομάρτυς Λουκιανὸς Πρεσβύτερος Ἀντιοχείας",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/15"
+        }
+      ]
+    },
+    "10-16": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?PCode=4LTh&contentid=243&date=10%2F16%2F2025"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific subject and preserve original liturgical text and musical metadata.",
+          "correction": "Associate original row 0 only with Ἅγιος Μάρτυς Λογγῖνος ὁ Ἑκατόνταρχος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official ecclesiastical source corroborates identity/date. Corresponding hymn and mode corroborate this local link.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Λογγῖνος ὁ Ἑκατόνταρχος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?PCode=4LTh&contentid=243&date=10%2F16%2F2025"
+        }
+      ]
+    },
+    "10-17": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/17"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Prophet Hosea’s memorial formula is separate.",
+          "correction": "Associate original row 0 only with Ἅγιος Προφήτης Ὡσηέ. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly separates Hosea’s corresponding memorial Tone 2 from Andrew’s matching ascetic/mountain Tone 4 hymn.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Ascetic/mountain hymn belongs to Andrew the monk-martyr, not Andrew the Cretan archbishop.",
+          "correction": "Associate original row 1 only with Ἅγιος Ὁσιομάρτυς Ἀνδρέας ὁ ἐν Κρίσει. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly separates Hosea’s corresponding memorial Tone 2 from Andrew’s matching ascetic/mountain Tone 4 hymn.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Προφήτης Ὡσηέ",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/17"
+        },
+        {
+          "label": "Ἅγιος Ὁσιομάρτυς Ἀνδρέας ὁ ἐν Κρίσει",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/17"
+        }
+      ]
+    },
+    "10-18": {
+      "sources": [
+        "https://prod.goarch.org/en/web/greek-orthodox-archdiocese-of-america/-/feast-of-the-holy-apostle-and-evangelist-luke"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific subject and preserve original liturgical text and musical metadata.",
+          "correction": "Associate original row 0 only with Ἅγιος Ἀπόστολος καὶ Εὐαγγελιστὴς Λουκᾶς. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official ecclesiastical source corroborates identity/date. Corresponding hymn and mode corroborate this local link.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἀπόστολος καὶ Εὐαγγελιστὴς Λουκᾶς",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://prod.goarch.org/en/web/greek-orthodox-archdiocese-of-america/-/feast-of-the-holy-apostle-and-evangelist-luke"
+        }
+      ]
+    },
+    "10-19": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/19"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Joel’s named memorial formula belongs to him.",
+          "correction": "Associate original row 0 only with Ἅγιος Προφήτης Ἰωήλ. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities and Joel attribution: OCA explicitly gives Joel’s corresponding memorial Tone 2 hymn and separately identifies Uarus.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Uarus stays separate without borrowing a prophetic hymn.",
+          "correction": "Retain original row 1 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities and Joel attribution: OCA explicitly gives Joel’s corresponding memorial Tone 2 hymn and separately identifies Uarus.",
+          "limitation": "OCA supplies another host-of-passion-bearers Tone 4 composition for Uarus; local generic martyr variant remains unattested."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Προφήτης Ἰωήλ",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/19"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Οὔαρος",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/19"
+        }
+      ]
+    },
+    "10-20": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/20"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific subject and preserve original liturgical text and musical metadata.",
+          "correction": "Associate original row 0 only with Ἅγιος Μεγαλομάρτυς Ἀρτέμιος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official ecclesiastical source corroborates identity/date. Corresponding hymn and mode corroborate this local link.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μεγαλομάρτυς Ἀρτέμιος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/20"
+        }
+      ]
+    },
+    "10-21": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/21"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific subject and preserve original liturgical text and musical metadata.",
+          "correction": "Associate original row 0 only with Ὅσιος Ἱλαρίων ὁ Μέγας. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official ecclesiastical source corroborates identity/date. Corresponding hymn and mode corroborate this local link.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Ἱλαρίων ὁ Μέγας",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/21"
+        }
+      ]
+    },
+    "10-22": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/22"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Hierarch rule-of-faith hymn belongs to Abercius only.",
+          "correction": "Associate original row 0 only with Ἅγιος Ἰσαπόστολος Ἀβέρκιος Ἐπίσκοπος Ἱεραπόλεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA distinctly identifies both subjects and assigns the corresponding rule-of-faith and plural martyr hymns, both in Tone 4.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "legitimate-collective",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Numbered Seven Sleepers collective retains its explicitly attested martyr hymn.",
+          "correction": "Associate original row 1 only with Ἅγιοι Ἑπτὰ Παῖδες Ἐφέσου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA distinctly identifies both subjects and assigns the corresponding rule-of-faith and plural martyr hymns, both in Tone 4.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἰσαπόστολος Ἀβέρκιος Ἐπίσκοπος Ἱεραπόλεως",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/22"
+        },
+        {
+          "label": "Ἅγιοι Ἑπτὰ Παῖδες Ἐφέσου",
+          "kind": "collective",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/22"
+        }
+      ]
+    },
+    "10-24": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/24"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "legitimate-collective",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific subject and preserve original liturgical text and musical metadata.",
+          "correction": "Associate original row 0 only with Ἅγιος Μεγαλομάρτυς Ἀρέθας καὶ οἱ σὺν αὐτῷ. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official ecclesiastical source corroborates identity/date. Corresponding hymn and mode corroborate this local link.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μεγαλομάρτυς Ἀρέθας καὶ οἱ σὺν αὐτῷ",
+          "kind": "collective",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/24"
+        }
+      ]
+    },
+    "10-25": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/25"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Two distinct Constantinople notaries, no duplicate combined card.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities: OCA explicitly names both notaries but assigns another holy-zeal/Trinity Tone 3 composition.",
+          "limitation": "Local generic plural martyr Tone 4 hymn differs from the checked personal/common Tone 3 composition; direct variant attestation required."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Μαρκιανὸς ὁ Νοτάριος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/25"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Μαρτύριος ὁ Νοτάριος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/25"
+        }
+      ]
+    },
+    "10-30": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/30",
+        "https://www.goarch.org/chapel/saints?contentid=763",
+        "https://www.oca.org/saints/lives/2026/10/30/103116-martyr-eutropia-of-alexandria",
+        "https://www.saint.gr/10/30/index.aspx"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Named sibling hymn explicitly belongs to Zenobios and Zenobia; split identities without losing the existing link.",
+          "correction": "Associate original row 0 only with Ἅγιος Ἱερομάρτυς Ζηνόβιος; Ἁγία Μάρτυς Ζηνοβία. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly assigns the named sibling Tone 4 hymn to Zenobios/Zenobia and confirms Eutropia. GOARCH independently names Cleopas/Artemas on October 30; Saint.gr original-source list corroborates these identities.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Retain Eutropia separately without a local hymn.",
+          "correction": "Retain original row 1 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High: OCA explicitly assigns the named sibling Tone 4 hymn to Zenobios/Zenobia and confirms Eutropia. GOARCH independently names Cleopas/Artemas on October 30; Saint.gr original-source list corroborates these identities.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 2,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Retain Cleopas separately without borrowing the sibling hymn.",
+          "correction": "Retain original row 2 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High: OCA explicitly assigns the named sibling Tone 4 hymn to Zenobios/Zenobia and confirms Eutropia. GOARCH independently names Cleopas/Artemas on October 30; Saint.gr original-source list corroborates these identities.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 3,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Normalize display-only Artemios to the independently attested apostolic Artemas; original source name unchanged.",
+          "correction": "Retain original row 3 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High: OCA explicitly assigns the named sibling Tone 4 hymn to Zenobios/Zenobia and confirms Eutropia. GOARCH independently names Cleopas/Artemas on October 30; Saint.gr original-source list corroborates these identities.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 4,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Generic second sibling hymn retained in sources pending variant attestation.",
+          "correction": "Retain original row 4 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High: OCA explicitly assigns the named sibling Tone 4 hymn to Zenobios/Zenobia and confirms Eutropia. GOARCH independently names Cleopas/Artemas on October 30; Saint.gr original-source list corroborates these identities.",
+          "limitation": "OCA supplies the named-sibling hymn already preserved as row 0, not the local generic plural martyr alternative row 4. Direct assignment of this second composition still needs corroboration."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἱερομάρτυς Ζηνόβιος",
+          "kind": "saint",
+          "records": [
+            0,
+            4
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/30"
+        },
+        {
+          "label": "Ἁγία Μάρτυς Ζηνοβία",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/30"
+        },
+        {
+          "label": "Ἁγία Μάρτυς Εὐτροπία",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/30"
+        },
+        {
+          "label": "Ἅγιος Ἀπόστολος Κλεόπας",
+          "kind": "saint",
+          "records": [
+            2
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/30"
+        },
+        {
+          "label": "Ἅγιος Ἀπόστολος Ἀρτεμᾶς",
+          "kind": "saint",
+          "records": [
+            3
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/30"
+        }
+      ]
+    },
+    "10-31": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/31",
+        "https://www.goarch.org/chapel/saints?contentid=264&language=en",
+        "https://www.goarch.org/chapel?date=10%2F31%2F2026",
+        "https://www.saint.gr/10/31/index.aspx"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Six independent apostles with access to both supported common hymns; no duplicate sextet card.",
+          "correction": "Associate original row 0 only with Ἅγιος Ἀπόστολος Στάχυς; Ἅγιος Ἀπόστολος Ἀπελλῆς; Ἅγιος Ἀπόστολος Ἀμπλίας; Ἅγιος Ἀπόστολος Οὐρβανός; Ἅγιος Ἀπόστολος Νάρκισσος; Ἅγιος Ἀπόστολος Ἀριστόβουλος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly names all six in the corresponding six-stringed-harp Tone 5 hymn and assigns the martyr Tone 4 formula to Epimachus. GOARCH’s sextet page gives the short apostolic Third-Tone variant; its October 31 chapel independently confirms Nicholas of Chios.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Epimachus remains separate from the apostles.",
+          "correction": "Retain original row 1 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High: OCA explicitly names all six in the corresponding six-stringed-harp Tone 5 hymn and assigns the martyr Tone 4 formula to Epimachus. GOARCH’s sextet page gives the short apostolic Third-Tone variant; its October 31 chapel independently confirms Nicholas of Chios.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 2,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Nicholas of Chios retains his own card without a local hymn.",
+          "correction": "Retain original row 2 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High: OCA explicitly names all six in the corresponding six-stringed-harp Tone 5 hymn and assigns the martyr Tone 4 formula to Epimachus. GOARCH’s sextet page gives the short apostolic Third-Tone variant; its October 31 chapel independently confirms Nicholas of Chios.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 3,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Second short apostolic hymn belongs to the same six, not another identity.",
+          "correction": "Associate original row 3 only with Ἅγιος Ἀπόστολος Στάχυς; Ἅγιος Ἀπόστολος Ἀπελλῆς; Ἅγιος Ἀπόστολος Ἀμπλίας; Ἅγιος Ἀπόστολος Οὐρβανός; Ἅγιος Ἀπόστολος Νάρκισσος; Ἅγιος Ἀπόστολος Ἀριστόβουλος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly names all six in the corresponding six-stringed-harp Tone 5 hymn and assigns the martyr Tone 4 formula to Epimachus. GOARCH’s sextet page gives the short apostolic Third-Tone variant; its October 31 chapel independently confirms Nicholas of Chios.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 4,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Generic martyr hymn belongs only to Epimachus.",
+          "correction": "Associate original row 4 only with Ἅγιος Μάρτυς Ἐπίμαχος ὁ Αἰγύπτιος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly names all six in the corresponding six-stringed-harp Tone 5 hymn and assigns the martyr Tone 4 formula to Epimachus. GOARCH’s sextet page gives the short apostolic Third-Tone variant; its October 31 chapel independently confirms Nicholas of Chios.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἀπόστολος Στάχυς",
+          "kind": "saint",
+          "records": [
+            0,
+            3
+          ],
+          "hymns": [
+            0,
+            3
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/31"
+        },
+        {
+          "label": "Ἅγιος Ἀπόστολος Ἀπελλῆς",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0,
+            3
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/31"
+        },
+        {
+          "label": "Ἅγιος Ἀπόστολος Ἀμπλίας",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0,
+            3
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/31"
+        },
+        {
+          "label": "Ἅγιος Ἀπόστολος Οὐρβανός",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0,
+            3
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/31"
+        },
+        {
+          "label": "Ἅγιος Ἀπόστολος Νάρκισσος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0,
+            3
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/31"
+        },
+        {
+          "label": "Ἅγιος Ἀπόστολος Ἀριστόβουλος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0,
+            3
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/31"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Ἐπίμαχος ὁ Αἰγύπτιος",
+          "kind": "saint",
+          "records": [
+            1,
+            4
+          ],
+          "hymns": [
+            4
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/31"
+        },
+        {
+          "label": "Ἅγιος Νικόλαος ὁ Νεομάρτυς ἐκ Χίου",
+          "kind": "saint",
+          "records": [
+            2
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/31"
+        }
+      ]
+    },
+    "10-01": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/01",
+        "https://www.goarch.org/chapel/saints?contentid=225"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Short apostolic hymn belongs to Ananias.",
+          "correction": "Associate original row 0 only with Ἅγιος Ἀπόστολος Ἀνανίας. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly provides Ananias’s corresponding Tone 3 hymn; GOARCH explicitly assigns the corresponding Plagal Fourth image-preserved hymn to Romanos.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Image-preserved monastic hymn belongs to Romanos, not Ananias.",
+          "correction": "Associate original row 1 only with Ὅσιος Ῥωμανὸς ὁ Μελῳδός. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly provides Ananias’s corresponding Tone 3 hymn; GOARCH explicitly assigns the corresponding Plagal Fourth image-preserved hymn to Romanos.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἀπόστολος Ἀνανίας",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/01"
+        },
+        {
+          "label": "Ὅσιος Ῥωμανὸς ὁ Μελῳδός",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/01"
+        }
+      ]
+    },
+    "10-02": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/02"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Separate Cyprian and Justina; the apostolic-successor hieromartyr hymn belongs to Cyprian, not the virgin martyr.",
+          "correction": "Associate original row 0 only with Ἅγιος Ἱερομάρτυς Κυπριανός. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA identifies both and distinguishes the apostolic-successor Tone 4 and Justina lamb compositions. No new Justina text imported.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἱερομάρτυς Κυπριανός",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/02"
+        },
+        {
+          "label": "Ἁγία Μάρτυς Ἰουστίνη",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/02"
+        }
+      ]
+    },
+    "10-03": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/03"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific subject and preserve original liturgical text and musical metadata.",
+          "correction": "Associate original row 0 only with Ἅγιος Διονύσιος ὁ Ἀρεοπαγίτης. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official ecclesiastical source corroborates identity/date. Corresponding hymn and mode corroborate this local link.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Διονύσιος ὁ Ἀρεοπαγίτης",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/03"
+        }
+      ]
+    },
+    "10-04": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/04"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Identify the specific subject and preserve original liturgical text and musical metadata.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "Official ecclesiastical source corroborates identity/date. Variant limitation recorded per row.",
+          "limitation": "The local goodness/conscience hymn explicitly names Hierotheus but is Tone 8; OCA gives another Paul-disciple Tone 1 composition. Exact local variant/mode requires corroboration."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἱερόθεος Ἐπίσκοπος Ἀθηνῶν",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/04"
+        }
+      ]
+    },
+    "10-05": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=229"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific subject and preserve original liturgical text and musical metadata.",
+          "correction": "Associate original row 0 only with Ἁγία Μάρτυς Χαριτίνη. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official ecclesiastical source corroborates identity/date. Corresponding hymn and mode corroborate this local link.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἁγία Μάρτυς Χαριτίνη",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=229"
+        }
+      ]
+    },
+    "10-07": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/07"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Separate Sergius and Bacchus while retaining their explicitly attested common martyr hymn.",
+          "correction": "Associate original row 0 only with Ἅγιος Μάρτυς Σέργιος; Ἅγιος Μάρτυς Βάκχος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly names the two and assigns the corresponding plural martyr Tone 4 hymn.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Σέργιος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/07"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Βάκχος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/07"
+        }
+      ]
+    },
+    "10-08": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=232&type=saints"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Identify the specific subject and preserve original liturgical text and musical metadata.",
+          "correction": "Associate original row 0 only with Ὁσία Πελαγία. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "Official ecclesiastical source corroborates identity/date. Corresponding hymn and mode corroborate this local link.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὁσία Πελαγία",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=232&type=saints"
+        }
+      ]
+    },
+    "10-09": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/09"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "James son of Alphaeus is distinct from the monastic pair and other James commemorations.",
+          "correction": "Associate original row 0 only with Ἅγιος Ἀπόστολος Ἰάκωβος τοῦ Ἀλφαίου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High identities: OCA explicitly names James son of Alphaeus and the monastic spouses, assigning the matching short apostolic Tone 3 hymn to James.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Andronicus and Athanasia remain separate without borrowing an apostolic hymn.",
+          "correction": "Retain original row 1 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High identities: OCA explicitly names James son of Alphaeus and the monastic spouses, assigning the matching short apostolic Tone 3 hymn to James.",
+          "limitation": "OCA gives the tears/desert Tone 8 hymn for the spouses, not the local masculine desert-citizen Tone 1 composition. Its exact named attribution and mode require corroboration."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἀπόστολος Ἰάκωβος τοῦ Ἀλφαίου",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/09"
+        },
+        {
+          "label": "Ὅσιος Ἀνδρόνικος",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/09"
+        },
+        {
+          "label": "Ὁσία Ἀθανασία, Σύζυγος Ἀνδρονίκου",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/10/09"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "externalRequestsBlocked": true,
+  "productionWrites": false,
+  "comparisons": [
+    "home",
+    "small",
+    "akathist-0",
+    "akathist-1",
+    "akathist-2",
+    "akathist-3",
+    "akathist-4",
+    "prayer",
+    "events",
+    "recordings",
+    "favorites",
+    "hymn-page",
+    "events-closed",
+    "events-open",
+    "events-interaction"
+  ],
+  "errors": [],
+  "missingAssets": [],
+  "auditedDateScreenshots": [
+    "audit-1-8",
+    "audit-1-9",
+    "audit-1-10",
+    "audit-1-11",
+    "audit-1-12",
+    "audit-1-13",
+    "audit-1-14"
+  ],
+  "eventsScreenshotsPixelIdentical": true,
+  "screenshotDirectory": "docs/calendar/editorial/screenshots/02-january-08-14",
+  "annualRenderedDates": 366,
+  "nativeDateControl": {
+    "viewports": [
+      390,
+      900
+    ],
+    "customGridAbsent": true,
+    "tabAndArrowKeys": true,
+    "enterCallsNativePicker": true,
+    "missingAndThrowingApiFallback": true,
+    "dateChangesWithoutScroll": true
+  },
+  "saintsInteractions": true,
+  "preferencePersistence": true,
+  "serviceWorker": {
+    "script": "http://127.0.0.1:55711/current/sw.js",
+    "scope": "http://127.0.0.1:55711/current/"
+  },
+  "warmedOfflineReloadAndAkathist": true
+}

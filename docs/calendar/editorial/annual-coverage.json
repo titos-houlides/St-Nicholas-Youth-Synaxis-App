@@ -1,0 +1,1782 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-24",
+  "continuationBaseline": "1c1e98d",
+  "queueBaseline": "d731422",
+  "definition": "All frozen queue items have an individual classification. A classification or an identified card does not certify an unresolved hymn variant, a critical Greek edition, completeness of the Orthodox Synaxarion, or redistribution permission.",
+  "scope": {
+    "frozenSourceRows": 386,
+    "frozenHymnRows": 389,
+    "sourceQueueDates": 321,
+    "uniqueQueuedRows": 389,
+    "flaggedDates": 324,
+    "additionalReviewedRows": 22,
+    "totalIndividuallyReviewedRows": 411,
+    "rowsReviewedThisContinuation": 379
+  },
+  "queueCounts": {
+    "sourceQueue": {
+      "total": 386,
+      "pending": 0,
+      "resolved": 264,
+      "reviewedUnresolved": 122
+    },
+    "hymnQueue": {
+      "total": 389,
+      "pending": 0,
+      "resolved": 267,
+      "reviewedUnresolved": 122
+    },
+    "nextSourceRecord": null,
+    "reviewedOutsideInitialQueue": 22
+  },
+  "uniqueQueuedStatuses": {
+    "pending": 0,
+    "resolved": 250,
+    "legitimate-collective": 17,
+    "reviewed-unresolved": 122
+  },
+  "monthly": [
+    {
+      "month": "01",
+      "flaggedDatesReviewed": 26,
+      "uniqueQueuedRecords": 30,
+      "statuses": {
+        "pending": 0,
+        "resolved": 28,
+        "legitimate-collective": 2,
+        "reviewed-unresolved": 0
+      },
+      "linkedQueuedHymns": 30
+    },
+    {
+      "month": "02",
+      "flaggedDatesReviewed": 27,
+      "uniqueQueuedRecords": 32,
+      "statuses": {
+        "pending": 0,
+        "resolved": 22,
+        "legitimate-collective": 1,
+        "reviewed-unresolved": 9
+      },
+      "linkedQueuedHymns": 23
+    },
+    {
+      "month": "03",
+      "flaggedDatesReviewed": 30,
+      "uniqueQueuedRecords": 30,
+      "statuses": {
+        "pending": 0,
+        "resolved": 8,
+        "legitimate-collective": 1,
+        "reviewed-unresolved": 21
+      },
+      "linkedQueuedHymns": 9
+    },
+    {
+      "month": "04",
+      "flaggedDatesReviewed": 29,
+      "uniqueQueuedRecords": 30,
+      "statuses": {
+        "pending": 0,
+        "resolved": 10,
+        "legitimate-collective": 1,
+        "reviewed-unresolved": 19
+      },
+      "linkedQueuedHymns": 11
+    },
+    {
+      "month": "05",
+      "flaggedDatesReviewed": 28,
+      "uniqueQueuedRecords": 30,
+      "statuses": {
+        "pending": 0,
+        "resolved": 17,
+        "legitimate-collective": 0,
+        "reviewed-unresolved": 13
+      },
+      "linkedQueuedHymns": 17
+    },
+    {
+      "month": "06",
+      "flaggedDatesReviewed": 27,
+      "uniqueQueuedRecords": 29,
+      "statuses": {
+        "pending": 0,
+        "resolved": 14,
+        "legitimate-collective": 2,
+        "reviewed-unresolved": 13
+      },
+      "linkedQueuedHymns": 16
+    },
+    {
+      "month": "07",
+      "flaggedDatesReviewed": 25,
+      "uniqueQueuedRecords": 29,
+      "statuses": {
+        "pending": 0,
+        "resolved": 18,
+        "legitimate-collective": 1,
+        "reviewed-unresolved": 10
+      },
+      "linkedQueuedHymns": 19
+    },
+    {
+      "month": "08",
+      "flaggedDatesReviewed": 29,
+      "uniqueQueuedRecords": 43,
+      "statuses": {
+        "pending": 0,
+        "resolved": 29,
+        "legitimate-collective": 2,
+        "reviewed-unresolved": 12
+      },
+      "linkedQueuedHymns": 31
+    },
+    {
+      "month": "09",
+      "flaggedDatesReviewed": 26,
+      "uniqueQueuedRecords": 33,
+      "statuses": {
+        "pending": 0,
+        "resolved": 24,
+        "legitimate-collective": 0,
+        "reviewed-unresolved": 9
+      },
+      "linkedQueuedHymns": 24
+    },
+    {
+      "month": "10",
+      "flaggedDatesReviewed": 25,
+      "uniqueQueuedRecords": 31,
+      "statuses": {
+        "pending": 0,
+        "resolved": 23,
+        "legitimate-collective": 2,
+        "reviewed-unresolved": 6
+      },
+      "linkedQueuedHymns": 25
+    },
+    {
+      "month": "11",
+      "flaggedDatesReviewed": 23,
+      "uniqueQueuedRecords": 31,
+      "statuses": {
+        "pending": 0,
+        "resolved": 25,
+        "legitimate-collective": 2,
+        "reviewed-unresolved": 4
+      },
+      "linkedQueuedHymns": 27
+    },
+    {
+      "month": "12",
+      "flaggedDatesReviewed": 29,
+      "uniqueQueuedRecords": 41,
+      "statuses": {
+        "pending": 0,
+        "resolved": 32,
+        "legitimate-collective": 3,
+        "reviewed-unresolved": 6
+      },
+      "linkedQueuedHymns": 35
+    }
+  ],
+  "hymns": {
+    "originalRecords": 463,
+    "linkedOriginalRecords": 341,
+    "unlinkedOriginalRecords": 122,
+    "linkedFromFrozenHymnQueue": 267,
+    "awaitingVerificationFromFrozenHymnQueue": 122,
+    "independentCardsWithoutLocalHymn": 254,
+    "unlinkedRecordIds": [
+      "10-30:4",
+      "02-07:0",
+      "02-07:1",
+      "02-11:0",
+      "02-13:0",
+      "02-22:0",
+      "02-25:0",
+      "02-26:0",
+      "02-27:0",
+      "02-28:0",
+      "03-01:0",
+      "03-02:0",
+      "03-03:0",
+      "03-05:0",
+      "03-06:0",
+      "03-08:0",
+      "03-10:0",
+      "03-11:0",
+      "03-12:0",
+      "03-13:0",
+      "03-14:0",
+      "03-15:0",
+      "03-16:0",
+      "03-17:0",
+      "03-20:0",
+      "03-21:0",
+      "03-22:0",
+      "03-23:0",
+      "03-27:0",
+      "03-28:0",
+      "03-29:0",
+      "04-02:0",
+      "04-03:0",
+      "04-05:0",
+      "04-07:0",
+      "04-07:1",
+      "04-09:0",
+      "04-10:0",
+      "04-11:0",
+      "04-12:0",
+      "04-15:0",
+      "04-16:0",
+      "04-17:0",
+      "04-19:0",
+      "04-20:0",
+      "04-21:0",
+      "04-24:0",
+      "04-26:0",
+      "04-27:0",
+      "04-28:0",
+      "05-06:0",
+      "05-06:1",
+      "05-09:0",
+      "05-13:0",
+      "05-14:0",
+      "05-17:0",
+      "05-20:0",
+      "05-22:0",
+      "05-23:0",
+      "05-24:0",
+      "05-29:0",
+      "05-30:0",
+      "05-31:0",
+      "06-01:0",
+      "06-02:0",
+      "06-03:0",
+      "06-04:0",
+      "06-06:0",
+      "06-12:0",
+      "06-14:1",
+      "06-16:0",
+      "06-17:0",
+      "06-18:0",
+      "06-19:0",
+      "06-20:0",
+      "06-21:0",
+      "07-03:0",
+      "07-04:0",
+      "07-14:0",
+      "07-18:0",
+      "07-19:1",
+      "07-21:0",
+      "07-24:0",
+      "07-26:0",
+      "07-28:0",
+      "07-29:0",
+      "08-01:0",
+      "08-07:0",
+      "08-08:0",
+      "08-10:0",
+      "08-11:0",
+      "08-12:0",
+      "08-16:1",
+      "08-17:0",
+      "08-18:0",
+      "08-20:0",
+      "08-21:0",
+      "08-30:0",
+      "09-02:0",
+      "09-03:1",
+      "09-04:0",
+      "09-04:1",
+      "09-15:0",
+      "09-22:0",
+      "09-24:0",
+      "09-25:0",
+      "09-27:0",
+      "10-04:0",
+      "10-09:1",
+      "10-14:0",
+      "10-19:1",
+      "10-25:0",
+      "11-03:0",
+      "11-14:1",
+      "11-20:0",
+      "11-27:0",
+      "12-04:0",
+      "12-04:1",
+      "12-04:2",
+      "12-13:1",
+      "12-21:1",
+      "12-28:0"
+    ],
+    "meaning": "Count distinct original hymn rows, not buttons: an explicitly shared hymn can be accessed from several independent saint cards. Cards without a local hymn are a different count from unlinked source hymns. No new hymn was imported."
+  },
+  "presentation": {
+    "datesChecked": 366,
+    "identifiedCards": 671,
+    "unresolvedPresentationEntities": 0,
+    "collectiveCards": 42,
+    "warning": "An identified card can still have unresolved attribution, identity specificity or source-edition limitations recorded below. No automatic conjunction splitting or source deletion."
+  },
+  "unresolved": [
+    {
+      "id": "02-07:0",
+      "status": "reviewed-unresolved",
+      "decision": "Hierarch rubric identifies Parthenius; generic Fathers hymn variant requires direct service verification.",
+      "confidence": "High identities: GOARCH DCS names Parthenius and Luke on February 7; GOARCH Luke page establishes Steiris. Hymn variants not treated as interchangeable.",
+      "limitation": "Local generic Fathers hymn is Tone 4; checked Luke source assigns that formula differently. Direct Parthenius rubric/mode attestation is still needed.",
+      "sources": [
+        "https://dcs.goarch.org/goa_2026/dcs/h/s/2026/02/07/ma/gr-en/index.html",
+        "https://www.goarch.org/chapel/saints?contentid=418&language=en",
+        "https://www.oca.org/saints/troparia/2026/02/05"
+      ],
+      "sourceSHA256": "bb12419e66fe03b2efd7ba917f3772abc8bf0789393e78c17a859f090ed02f5b"
+    },
+    {
+      "id": "02-07:1",
+      "status": "reviewed-unresolved",
+      "decision": "Luke’s named Steiris hymn differs from the source’s generic Fathers variant.",
+      "confidence": "High identities: GOARCH DCS names Parthenius and Luke on February 7; GOARCH Luke page establishes Steiris. Hymn variants not treated as interchangeable.",
+      "limitation": "GOARCH Luke page supplies another hymn rather than the local Steiris-specific Tone 1 hymn; exact local variant attribution/mode needs Greek service corroboration.",
+      "sources": [
+        "https://dcs.goarch.org/goa_2026/dcs/h/s/2026/02/07/ma/gr-en/index.html",
+        "https://www.goarch.org/chapel/saints?contentid=418&language=en",
+        "https://www.oca.org/saints/troparia/2026/02/05"
+      ],
+      "sourceSHA256": "923fffa09999f6003ebd85c1cd4b59a69d2c3de9358ce5bdfa2fba488c7862e2"
+    },
+    {
+      "id": "02-11:0",
+      "status": "reviewed-unresolved",
+      "decision": "Blaise identified, but the local mode conflicts with the comparison source.",
+      "confidence": "High identity; unresolved mode: OCA assigns the apostolic-successor formula in Tone 4, whereas the original local row says Plagal Fourth.",
+      "limitation": "Local Tone 8 conflicts with OCA Tone 4 for the corresponding text. Preserve metadata; no button until the local mode/edition is independently attested.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/02/11"
+      ],
+      "sourceSHA256": "ea0ad05c96130d32cc828fda9d5d0e9b5e0d0b00edd145bb09feae2cc1f31c3d"
+    },
+    {
+      "id": "02-13:0",
+      "status": "reviewed-unresolved",
+      "decision": "Martinian identified by dedication and matching temptation/fire/sea narrative; mode differs.",
+      "confidence": "High identity, unresolved mode: OCA gives the corresponding text in Tone 8, local row Tone 4.",
+      "limitation": "Tone 4 local versus Tone 8 OCA; no independently checked Greek variant authorizes the local mode. Keep unlinked without rewriting either text or tone.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/02/13"
+      ],
+      "sourceSHA256": "1efe87936a3c12447ca5c8364ea8d980c7e7c205eef549a2c03ab9386f084be5"
+    },
+    {
+      "id": "02-22:0",
+      "status": "reviewed-unresolved",
+      "decision": "Legitimate collective relic-finding observance; no names invented from a generic plural hymn.",
+      "confidence": "High feast identity: OCA independently identifies the Eugenius relic finding, but gives a different Tone 1 troparion.",
+      "limitation": "Local generic plural martyr hymn in Tone 4 differs from OCA’s relic-finding Tone 1 text. Direct attestation of this local variant remains needed.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/02/22"
+      ],
+      "sourceSHA256": "15a7c640bc4c005ba86cafcd443a25337619511f06b06cd2a9bc50eb851fadd5"
+    },
+    {
+      "id": "02-25:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identity established by explicit local dedication and official fixed-date comparison; local hymn variant not guessed.",
+      "confidence": "High identity, limited hymn evidence: official source identifies this saint/date but does not corroborate the local formula.",
+      "limitation": "OCA gives a different personal Tone 3 text; the local generic rule-of-faith Tone 4 variant needs direct Greek attestation.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/02/25"
+      ],
+      "sourceSHA256": "7b22b619fafae88c473b02c3ef19e4a0992039e9c1487ce486c9b2218d7215a9"
+    },
+    {
+      "id": "02-26:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identity established by explicit local dedication and official fixed-date comparison; local hymn variant not guessed.",
+      "confidence": "High identity, limited hymn evidence: official source identifies this saint/date but does not corroborate the local formula.",
+      "limitation": "OCA gives two different Tone 4 personal texts; no checked source explicitly assigns this local generic rule-of-faith variant.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/02/26"
+      ],
+      "sourceSHA256": "8b589442ade162273c6db384cd3230eed76f575d3e13cade1290b531220bda8d"
+    },
+    {
+      "id": "02-27:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identity established by explicit local dedication and official fixed-date comparison; local hymn variant not guessed.",
+      "confidence": "High identity, limited hymn evidence: official source identifies this saint/date but does not corroborate the local formula.",
+      "limitation": "OCA gives another personal Tone 1 text; local generic tears/desert Tone 8 variant needs direct attribution evidence.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/02/27"
+      ],
+      "sourceSHA256": "cd32690ecaaa4c728df3e978bc660d7ed750d5b548ef805efe4c38d5af8bc5c6"
+    },
+    {
+      "id": "02-28:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identity established by explicit local dedication and official fixed-date comparison; local hymn variant not guessed.",
+      "confidence": "High identity, limited hymn evidence: official source identifies this saint/date but does not corroborate the local formula.",
+      "limitation": "OCA identifies Basil companion of Procopius but supplies another Tone 1 hymn; local image-preserved Tone 8 variant remains unattested by the comparison.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/02/28"
+      ],
+      "sourceSHA256": "dd76649ab7d2556e9459a2ff606cc63bb1421247d82d55f55ae3b4598d7afd35"
+    },
+    {
+      "id": "03-01:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "OCA gives another personal Tone 8 hymn; local lamb formula Tone 4 requires direct variant attestation.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/01"
+      ],
+      "sourceSHA256": "1948bdd6e120bb4740f4f3f3884fc497ccd09624cedb45099d4304f78379c9ba"
+    },
+    {
+      "id": "03-02:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "GOARCH identifies Hesychios, but the generic singular martyr Tone 4 assignment was not explicitly corroborated by the consulted service excerpt.",
+      "sources": [
+        "https://dcs.goarch.org/goa_2026/dcs/h/s/2026/03/02/ma/en/index.html"
+      ],
+      "sourceSHA256": "bedaa7b8cc5dcd8b6544de1e2eaa7ef2235b0b2c95fabcb925651f8df2350f74"
+    },
+    {
+      "id": "03-03:0",
+      "status": "reviewed-unresolved",
+      "decision": "Three independently named martyrs; do not merge their identities or silently substitute their hymn.",
+      "confidence": "High identities: OCA explicitly names the three, but its supplied Tone 4 troparion is a different composition.",
+      "limitation": "Local generic plural martyr formula differs from the checked named-trio hymn; common-hymn variant attribution needs direct confirmation.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2045/03/03/100642-martyrs-eutropius-cleonicus-and-basiliscus-of-amasea"
+      ],
+      "sourceSHA256": "1155dc81dc7cac91cde6adb5dcf660beda057c9c6f84564e7ed0c22b0ef7e9d0"
+    },
+    {
+      "id": "03-05:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "Local named angelic-vision troparion is Tone 4; OCA gives a different Tone 5 composition. Preserve rather than invent variant equivalence.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/05"
+      ],
+      "sourceSHA256": "b1160a3143ddce1d3b938c04c5a75a6f72d4a7ee35bf376ce4da7fd31dc7d891"
+    },
+    {
+      "id": "03-06:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "Legitimate numbered martyr collective established; local achievements/heavenly-powers Tone 5 hymn differs from OCA’s plural-martyr Tone 4 text.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/06"
+      ],
+      "sourceSHA256": "7aa937a55eb9e1ff7f5f4ef143e471b4ba93b5cdc676c855aa102fad574a76d4"
+    },
+    {
+      "id": "03-08:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "OCA gives a different Tone 3 personal troparion; local hidden-life text in Tone 6 needs specific Greek variant corroboration.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/08"
+      ],
+      "sourceSHA256": "321ef5690bc869a865aa8ad91b3865983187a09a8199f323502411306bd2259d"
+    },
+    {
+      "id": "03-10:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "OCA distinguishes Corinth’s Tone 1 composition from Nicomedia’s generic Tone 4 formula. Do not borrow the Nicomedia assignment for the local Corinth collective.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/10"
+      ],
+      "sourceSHA256": "ae85e20c8d10961e3998adf701315f7eb653aa514dff0fbfd54152c7787b64b3"
+    },
+    {
+      "id": "03-11:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "OCA gives another Tone 5 hymn for Jerusalem; the local generic rule-of-faith Tone 4 text must not be justified using the different same-day Sophronius of Vratcha.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/11"
+      ],
+      "sourceSHA256": "7202472636e7a92b1639bdda12b649201b5dede96ca74738511252bae05dccc9"
+    },
+    {
+      "id": "03-12:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "OCA gives a tears/desert Tone 8 text and Antioch an image-preserved Tone 8 variant. The local Orthodox-guide formula resembles an October namesake’s hymn; no supported reassignment across identities.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/12",
+        "https://www.antiochpatriarchate.org/en/page/theophanes-the-confessor/371/"
+      ],
+      "sourceSHA256": "05d13527fd33bbf72192f409e207da27a33c1efd80ca3caf2131acc4e50429bf"
+    },
+    {
+      "id": "03-13:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "OCA’s relic-translation hymn is another Tone 3 text; local rule-of-faith Tone 4 variant needs explicit corroboration.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/13"
+      ],
+      "sourceSHA256": "c18f21953b4b3649b899dfa9b0217284acec693cb35067c2235f7a054b46428a"
+    },
+    {
+      "id": "03-14:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "OCA supplies another personal Tone 1 hymn; local image-preserved Tone 8 variant not directly attested by that comparison.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/14"
+      ],
+      "sourceSHA256": "f0d87364f39301590fd5077d7078a4b9fbe823a15e1c556cbbd2aec06e2f6976"
+    },
+    {
+      "id": "03-15:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "Legitimate source-grouped martyr cohort identified. OCA gives a different named Agapius Tone 4 text, not the local intercessory martyr hymn.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/15"
+      ],
+      "sourceSHA256": "02be71c53f08cedd7afb127d6229d1de9e04822e08f4fc5ada6fcb2708048893"
+    },
+    {
+      "id": "03-16:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "Corresponding generic martyr formula is Tone 1 in OCA’s March 16 entry and Tone 3 on March 13; local Tone 4 remains unverified.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/16"
+      ],
+      "sourceSHA256": "5d540d3a418165101bd6a6b11f4bca088f95471bcd030d1b417da095e5096d43"
+    },
+    {
+      "id": "03-17:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "The corresponding root/royal-city hymn is Tone 4 in OCA but Tone 2 locally; no silent tone correction or unsupported button.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/17"
+      ],
+      "sourceSHA256": "5deda6ba79bc4f1001af3d88170fd69d8cf61e017450dbaf0c5ef60639821af7"
+    },
+    {
+      "id": "03-20:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "Monastic martyr collective is source-supported; OCA gives another Tone 4 text instead of the local blood/sanctified-dwellings Tone 2 hymn.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/20"
+      ],
+      "sourceSHA256": "296ab2ec316d0742155a1ef68d20ba8a1be4efff180f0fe7375835679c8f4876"
+    },
+    {
+      "id": "03-21:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "Identity is confirmed, but the generic plural Fathers hymn requires explicit assignment; avoid adding a contested see absent from the original dedication.",
+      "sources": [
+        "https://www.oca.org/saints/all-lives/2032/03/21"
+      ],
+      "sourceSHA256": "ce1f8e8d34e92256217f97ed7aad2386f91b3ad2e36b21ff6d866041b3f5debb"
+    },
+    {
+      "id": "03-22:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "OCA assigns a different anointing/priesthood composition in Tone 3, not the local apostolic-successor Tone 4 hymn.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/22"
+      ],
+      "sourceSHA256": "a2f1a9afd6695f510f59c86a1c9b5c357ddc4a90006bc40a377cf650dfe4b8f9"
+    },
+    {
+      "id": "03-23:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "Named teacher with an explicitly numbered disciple collective retained. The generic Fathers Tone 4 assignment needs a directly checked liturgical rubric.",
+      "sources": [
+        "https://www.oca.org/saints/lives/2026/03/23"
+      ],
+      "sourceSHA256": "a93c417fb92315d6ac7d6af2eb7a26b7246c20adbf0804bb689749cf9b9a94a5"
+    },
+    {
+      "id": "03-27:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "OCA supplies another Tone 3 personal troparion; local lamb formula Tone 4 needs explicit variant evidence.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/27"
+      ],
+      "sourceSHA256": "6505b6f6329bae24fbd4158ae724ebb6ecbf3be3cd0ab6fb09a7311f6d39bba9"
+    },
+    {
+      "id": "03-28:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local dedication; preserve its original hymn and metadata without cross-attribution.",
+      "confidence": "Official fixed-date ecclesiastical source corroborates identity. Local hymn verification is limited as recorded.",
+      "limitation": "OCA distinguishes Pelekete’s Tone 5 composition from a same-day Pskov namesake; local generic image-preserved Tone 8 remains unverified.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/28"
+      ],
+      "sourceSHA256": "fa58645e8cc47b639d17d5c263e875ffc9965db6148f043d57f900a5278ec4f3"
+    },
+    {
+      "id": "03-29:0",
+      "status": "reviewed-unresolved",
+      "decision": "Separate the four named identities in the two source commemorations; do not use a Marian Crucifixion lament as any saint’s apolytikion.",
+      "confidence": "High identities: OCA March 29 distinguishes Mark and Cyril; March 28 names Jonah and Barachisius, demonstrating a local date-tradition difference. The local hymn addresses Christ through the Virgin’s lament, unlike those martyr troparia.",
+      "limitation": "Apparent staurotheotokion contamination: local text is a Crucifixion lament, not a supported personal apolytikion. Exact original service rubric and Jonah/Barachisius date-tradition reconciliation remain required. No source text deleted.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/03/29",
+        "https://www.oca.org/saints/troparia/2026/03/28"
+      ],
+      "sourceSHA256": "f324136e6697ab51260d9521b6867b43b5915b4855b7c13a6ee3177d5a5b7533"
+    },
+    {
+      "id": "04-02:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "OCA identifies Titus but gives two different Tone 4 compositions; local image-preserved Tone 8 variant requires direct attestation.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/02"
+      ],
+      "sourceSHA256": "726d1e44f2d2b58b1f14f54a5f41871c3b66eb652a6b5e5fe2c02ce0823a86a4"
+    },
+    {
+      "id": "04-03:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "OCA gives another firm-pillar Tone 4 composition; local Orthodox-guide Tone 8 variant not corroborated.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/03"
+      ],
+      "sourceSHA256": "193cf0e171f44422bc21bda23ac350b3ae898cc59f1ed15dba093a12098d0811"
+    },
+    {
+      "id": "04-05:0",
+      "status": "reviewed-unresolved",
+      "decision": "Seven named martyrs have independent cards; no duplicate group or borrowing from unrelated OCA April 5 martyrs.",
+      "confidence": "High identities: GOARCH Greek-service Synaxarion explicitly lists these seven on April 5, whereas OCA uses another date for this group.",
+      "limitation": "Consulted GOARCH excerpt establishes identities/date but does not explicitly attest the local generic plural martyr Tone 4 apolytikion. Keep unlinked pending direct rubric evidence.",
+      "sources": [
+        "https://dcs.goarch.org/goa_2026/dcs/h/s/2026/04/05/h91/en/index.html"
+      ],
+      "sourceSHA256": "045a74e9066ccc2c8fbb1d52d7db71e18def1be09724d15ee98ff6c17d367a8e"
+    },
+    {
+      "id": "04-07:0",
+      "status": "reviewed-unresolved",
+      "decision": "Calliopius belongs to martyr row 0, not the episcopal row.",
+      "confidence": "High identities: OCA separately identifies both saints; the local modes/formulae differ from that comparison.",
+      "limitation": "Matching martyr formula is Tone 3 in OCA, local Tone 4; local mode not corroborated.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/07"
+      ],
+      "sourceSHA256": "f85e7d7cf5bfdbb327220ca6f226767442d01e057c8c0b739d0cc0c9aa291e56"
+    },
+    {
+      "id": "04-07:1",
+      "status": "reviewed-unresolved",
+      "decision": "George of Mytilene belongs to episcopal row 1, not the martyr row.",
+      "confidence": "High identities: OCA separately identifies both saints; the local modes/formulae differ from that comparison.",
+      "limitation": "OCA gives a meadow/planted-by-God Tone 3 text, not the local rule-of-faith Tone 4 variant.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/07"
+      ],
+      "sourceSHA256": "5f3a1299c088eee601102dc90582a6f7377e501e2b35e4e05b4864dd252762fe"
+    },
+    {
+      "id": "04-09:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "OCA supplies a different steadfast-heart Tone 3 troparion, not the local generic martyr Tone 4 formula.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/09"
+      ],
+      "sourceSHA256": "1fa0c216c935258a9c62659543d28a67475cd759dc745241852a7eeb16af8896"
+    },
+    {
+      "id": "04-10:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "OCA confirms the Terence cohort but gives another chosen-army Tone 4 text; local achievements/heavenly-powers Tone 5 variant remains unattested.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/10"
+      ],
+      "sourceSHA256": "d23dd7310f7faa47a04f76b2f5ebf81cce442ba52003cf3878466360098edb73"
+    },
+    {
+      "id": "04-11:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "OCA gives an apostolic-successor Tone 4 hymn, not the local named myrrh-streaming Tone 1 composition.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/11"
+      ],
+      "sourceSHA256": "739eba3bfc55c3dc92624621d0a686b34bbecad077ab68f596d6e068036783e8"
+    },
+    {
+      "id": "04-12:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "OCA supplies another glory/priest-confessor Tone 4 text; local rule-of-faith variant not directly corroborated.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/12"
+      ],
+      "sourceSHA256": "51dfb14af34410d80d2949568485cb14835a849cf55327cb263ccbb8f87479d7"
+    },
+    {
+      "id": "04-15:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "OCA lists Crescens of Myra on April 13 with this formula in Tone 3; local April 15/Tone 4 variant and date need independent Greek corroboration.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/13"
+      ],
+      "sourceSHA256": "998987931e6b1ec2372e26a82bce3c577e2cbe922907ed115073cf522c3ae27d"
+    },
+    {
+      "id": "04-16:0",
+      "status": "reviewed-unresolved",
+      "decision": "Three independently named martyr sisters; do not duplicate them as a group or borrow a generic hymn without attestation.",
+      "confidence": "High identities: OCA explicitly names the three sisters and gives other Tone 1/4 compositions.",
+      "limitation": "Local miracle/rampart Tone 5 composition differs from both OCA troparia; no checked source attributes this variant to the sisters.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/16"
+      ],
+      "sourceSHA256": "42dea7f79798634081bf6d85067dd4fab04a4fec6f881f0428c3f42911181999"
+    },
+    {
+      "id": "04-17:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "OCA confirms Simeon’s martyr collective but supplies another doctrinal-instructor Tone 4 text, not local achievements/heavenly-powers Tone 5.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/17"
+      ],
+      "sourceSHA256": "db2673dc22d0a8e4b4b201aa29615f6766327a5381b3d03774be216b87981a2c"
+    },
+    {
+      "id": "04-19:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "OCA identifies Paphnutius of Jerusalem but supplies another sacrifice/priest Tone 4 composition; local apostolic-successor variant not confirmed.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/19"
+      ],
+      "sourceSHA256": "61be5895cdee9359d7af74b789335732f01da54ec9e3ad2f98e3348542c2598f"
+    },
+    {
+      "id": "04-20:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "OCA gives another abstinence/temple Tone 3 composition, not the local image-preserved Tone 8 variant.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/20"
+      ],
+      "sourceSHA256": "bf2602f51d92433738cf83fc82b7468982c13115d3dfc1dc7f7a87827e5c71ef"
+    },
+    {
+      "id": "04-21:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "GOARCH explicitly identifies Januarius and companions, but the checked service excerpt uses feast hymns; direct local apostolic-successor Tone 4 assignment remains needed.",
+      "sources": [
+        "https://dcs.goarch.org/goa_2026/dcs/h/s/2026/04/21/ma/en/index.html"
+      ],
+      "sourceSHA256": "138da0de0d9f2da53a148569108f5abcc203a366ec41efae9e63c7f5f5802700"
+    },
+    {
+      "id": "04-24:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "GOARCH Greek saint page establishes identity/date and Patriarchate snippet corroborates the image-preserved formula, but complete mode/variant evidence has not been inspected.",
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=30&language=el"
+      ],
+      "sourceSHA256": "86e438ba0289d2fd87e1eb2e5706e0c2f844f1410203025433128199a25ab48d"
+    },
+    {
+      "id": "04-26:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "OCA gives a different minister-of-glory Tone 4 personal hymn; local apostolic-successor variant remains unverified.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/04/26"
+      ],
+      "sourceSHA256": "0aecc19211812cdb507197bcba07d6e99ad6d092050b53fee63f94e8e911548d"
+    },
+    {
+      "id": "04-27:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "GOARCH identifies the kinsman bishop on April 27; local named Tone 1 hymn needs an explicitly checked apolytikion/mode rubric.",
+      "sources": [
+        "https://dcs.goarch.org/goa_2026/dcs/h/s/2026/04/27/ma/en/index.html"
+      ],
+      "sourceSHA256": "0b654fd4fe817a1131ebc122a6c1575c184b67c4fe21a7de90476d04cde4920f"
+    },
+    {
+      "id": "04-28:0",
+      "status": "reviewed-unresolved",
+      "decision": "Specific local identity retained separately; do not substitute another same-day saint or silently change a hymn.",
+      "confidence": "Official fixed-date source corroborates the identity. Comparison limitation recorded per row.",
+      "limitation": "GOARCH confirms Greek April 28 observance; OCA April 29 gives another Tone 8 text, leaving the local generic plural martyr Tone 4 variant unverified.",
+      "sources": [
+        "https://dcs.goarch.org/goa_2026/dcs/h/s/2026/04/28/ma/en/index.html",
+        "https://www.oca.org/saints/troparia/2026/04/29"
+      ],
+      "sourceSHA256": "96453980f40d166975585cad03e16a232647f4ae66eb8dab22cded3baab4ca6c"
+    },
+    {
+      "id": "05-06:0",
+      "status": "reviewed-unresolved",
+      "decision": "First local Job hymn is a memorial formula, distinct from OCA’s personal composition.",
+      "confidence": "High Job identity: OCA and Patriarchate identify the righteous Job on May 6, but neither consulted source attests these two local variants.",
+      "limitation": "Local memorial formula in Tone 2 differs from the checked personal Tone 1 hymn; exact variant attribution/mode unverified.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/05/06",
+        "https://www.antiochpatriarchate.org/en/page/job-the-prophet/1076/"
+      ],
+      "sourceSHA256": "488355bc9637a884ca7e378032f2fc44ca7a6da17aed2ed4573573cf624e1236"
+    },
+    {
+      "id": "05-06:1",
+      "status": "reviewed-unresolved",
+      "decision": "Second local Job hymn mentions the astonished angelic choir; not the checked OCA/Antioch text.",
+      "confidence": "High Job identity: OCA and Patriarchate identify the righteous Job on May 6, but neither consulted source attests these two local variants.",
+      "limitation": "Local angelic-choir composition in Tone 4 is not attested by the checked personal Tone 1 text. Both original hymns retained without unsupported buttons.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/05/06",
+        "https://www.antiochpatriarchate.org/en/page/job-the-prophet/1076/"
+      ],
+      "sourceSHA256": "2bcc3dc16f1de08a9bc4103dc1929e45f4031b1f8f05959a6f61fa18e5036c2a"
+    },
+    {
+      "id": "05-09:0",
+      "status": "reviewed-unresolved",
+      "decision": "Isaiah’s short memorial formula names him; mode still needs corroboration.",
+      "confidence": "High identities: OCA names both and explicitly assigns the corresponding Christopher hymn in Tone 4. Antioch supplies Isaiah’s memorial formula but the retrieved excerpt did not establish its tone.",
+      "limitation": "Formula/identity corroborated by Antioch; Tone 2 has not been verified from the retrieved source. OCA instead lists another Tone 4 composition.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/05/09",
+        "https://www.antiochpatriarchate.org/en/page/the-holy-prophet-esaias-isaiah/517/"
+      ],
+      "sourceSHA256": "f02520eb259381c12e77f8147736c4d35679ea5453241676798738e4d5b65254"
+    },
+    {
+      "id": "05-13:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the local subject specifically and retain the exact original hymn and metadata.",
+      "confidence": "Official date source corroborates identity. Local hymn limitation recorded per row.",
+      "limitation": "OCA distinguishes Heraclea’s martyr from a Novgorod virgin and provides another Tone 3 text; local named temple/festal Tone 5 variant is unverified.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/05/13"
+      ],
+      "sourceSHA256": "2a165bf522e43ef2856ecd1b1439782534fd3873f1034c0d403ec0168723e46d"
+    },
+    {
+      "id": "05-14:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the local subject specifically and retain the exact original hymn and metadata.",
+      "confidence": "Official date source corroborates identity. Local hymn limitation recorded per row.",
+      "limitation": "OCA gives another enlistment/King Tone 4 hymn; local governor/navigator composition must not be inferred from matching name and tone alone.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/05/14"
+      ],
+      "sourceSHA256": "600fb46a8bc45818f258e2d6df46b4634aa6363a36c8f2cee54c5be6162d1124"
+    },
+    {
+      "id": "05-17:0",
+      "status": "reviewed-unresolved",
+      "decision": "Three independently attested subjects. Do not lend an apostolic hymn to the bishop or silently convert a singular source hymn into a plural assignment.",
+      "confidence": "High identities: OCA names Andronicus and Junia; GOARCH separately establishes Athanasius of Christianopolis on May 17.",
+      "limitation": "OCA’s checked short hymn addresses Andronicus singularly; the local plural apostolic variant’s application to both needs explicit confirmation. Athanasius has no personal local hymn.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/05/17",
+        "https://www.goarch.org/chapel/saints?contentid=2106&language=en"
+      ],
+      "sourceSHA256": "e595469352b2e7b376b906a852c7a2627eba5e93c5c99bcc1b09296c7eb881e1"
+    },
+    {
+      "id": "05-20:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the local subject specifically and retain the exact original hymn and metadata.",
+      "confidence": "Official date source corroborates identity. Local hymn limitation recorded per row.",
+      "limitation": "OCA gives another healer/prize-winner Tone 3 text; local generic martyr Tone 4 variant needs explicit corroboration.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/05/20"
+      ],
+      "sourceSHA256": "9183f840fc6463cb46485327351b316a1d402f51298727e82d66e78abb1b46a5"
+    },
+    {
+      "id": "05-22:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the local subject specifically and retain the exact original hymn and metadata.",
+      "confidence": "Official date source corroborates identity. Local hymn limitation recorded per row.",
+      "limitation": "GOARCH confirms Basiliscus on May 22; checked service excerpt uses Ascension hymns and does not explicitly establish the local generic martyr Tone 4 variant.",
+      "sources": [
+        "https://dcs.goarch.org/goa_2026/dcs/h/s/2026/05/22/ma/en/index.html"
+      ],
+      "sourceSHA256": "b08ee8ab3630e040f28d8c921d9dea66fa34494d1bac19d12a7d510f42172488"
+    },
+    {
+      "id": "05-23:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the local subject specifically and retain the exact original hymn and metadata.",
+      "confidence": "Official date source corroborates identity. Local hymn limitation recorded per row.",
+      "limitation": "OCA gives another youth/shepherd Tone 4 hymn; local Orthodox-guide Tone 8 variant not attested by that comparison.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/05/23"
+      ],
+      "sourceSHA256": "e8688e0f1505a1224ce88f2f99c65176768216d410dfb3dbe6c9edda197d723b"
+    },
+    {
+      "id": "05-24:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the local subject specifically and retain the exact original hymn and metadata.",
+      "confidence": "Official date source corroborates identity. Local hymn limitation recorded per row.",
+      "limitation": "OCA gives a desert-citizen Tone 1 hymn; local pillar-of-patience text resembles the September elder Simeon’s hymn and requires explicit assignment to the younger saint.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/05/24"
+      ],
+      "sourceSHA256": "5a94946ac4c1dd3d07d726c5bfd8bf75d7183eb711d3945266b3ff75bb2d21be"
+    },
+    {
+      "id": "05-29:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the local subject specifically and retain the exact original hymn and metadata.",
+      "confidence": "Official date source corroborates identity. Local hymn limitation recorded per row.",
+      "limitation": "The local dedication supplies no see/monastic identifier. OCA commemorates both Theodosia of Tyre and the nun of Constantinople on May 29 with different hymns; a generic lamb formula alone is insufficient to disambiguate the local identity.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/05/29"
+      ],
+      "sourceSHA256": "ee48800868fe1b464896721da29c76b7200910c8a8aba1d4c4f7e78991a89813"
+    },
+    {
+      "id": "05-30:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the local subject specifically and retain the exact original hymn and metadata.",
+      "confidence": "Official date source corroborates identity. Local hymn limitation recorded per row.",
+      "limitation": "OCA gives another abstinence/support Tone 3 composition; local tears/desert Tone 8 variant needs explicit attestation.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/05/30"
+      ],
+      "sourceSHA256": "22192ea44245f011111b7fff58b8908c38ca827165dd1fb2b343dca3d957ad13"
+    },
+    {
+      "id": "05-31:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the local subject specifically and retain the exact original hymn and metadata.",
+      "confidence": "Official date source corroborates identity. Local hymn limitation recorded per row.",
+      "limitation": "Matching generic martyr formula is Tone 3 in OCA, but Tone 4 locally; mode discrepancy remains unverified.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/05/31"
+      ],
+      "sourceSHA256": "f1227bb62a2dbdc9cfaccc6601673bc25875a70a0f3a7e3a000ecdd557d51fb6"
+    },
+    {
+      "id": "06-01:0",
+      "status": "reviewed-unresolved",
+      "decision": "Preserve the original distinction between Justin the Philosopher and another Justin; do not merge solely on the shared name.",
+      "confidence": "OCA and GOARCH identify the philosopher and his cohort. The local dedication explicitly distinguishes a second Justin, but further distinguishing identity is not established.",
+      "limitation": "Second Justin’s independent identity remains insufficiently corroborated; retain the source’s minimal label without invented epithet. OCA gives different personal Tone 5/4 texts, not the local generic plural martyr formula.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/06/01"
+      ],
+      "sourceSHA256": "7856ea402b0fc8c49347d8139cf2bf7572c90db1e3302ec30e0aaff5400a8ec6"
+    },
+    {
+      "id": "06-02:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local subject without conflating namesakes; original text and source metadata retained.",
+      "confidence": "Official source corroborates identity/date. Hymn evidence is limited as individually recorded.",
+      "limitation": "OCA gives another confession/victory Tone 3 hymn; local rule-of-faith Tone 4 variant needs direct attestation.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/06/02"
+      ],
+      "sourceSHA256": "35c9f2a0fc10bf987ade941ffcae614f993aa8af13675e8db893daa647496c30"
+    },
+    {
+      "id": "06-03:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local subject without conflating namesakes; original text and source metadata retained.",
+      "confidence": "Official source corroborates identity/date. Hymn evidence is limited as individually recorded.",
+      "limitation": "OCA assigns a faith/star Tone 1 text, not the local intercessory plural martyr Tone 1 composition. Matching tone is insufficient.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/06/03"
+      ],
+      "sourceSHA256": "f742a61814f5d25a11bb1a3484ace8e04af3be5d578c7b3a51d245e2907cbbf7"
+    },
+    {
+      "id": "06-04:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local subject without conflating namesakes; original text and source metadata retained.",
+      "confidence": "Official source corroborates identity/date. Hymn evidence is limited as individually recorded.",
+      "limitation": "Corresponding Trinity/mystery hymn is Tone 1 in OCA but Tone 5 locally; no silent mode correction.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/06/04"
+      ],
+      "sourceSHA256": "3574994c3a4f91eddc12b7df0c5c221a3e51cc0272dd79ee1dc07daa1d0b230f"
+    },
+    {
+      "id": "06-06:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local subject without conflating namesakes; original text and source metadata retained.",
+      "confidence": "Official source corroborates identity/date. Hymn evidence is limited as individually recorded.",
+      "limitation": "OCA gives the Fathers Tone 4 formula, not the local image-preserved Tone 8 text; do not confuse with March’s Hilarion of Pelekete.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/06/06"
+      ],
+      "sourceSHA256": "d3de2922e66b794b5fcce037625536436d0fa2641a5bd7b1ed1bd51a6b39ec1e"
+    },
+    {
+      "id": "06-12:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local subject without conflating namesakes; original text and source metadata retained.",
+      "confidence": "Official source corroborates identity/date. Hymn evidence is limited as individually recorded.",
+      "limitation": "OCA gives another flesh/angel-life Tone 1 common hymn for Onuphrius and Peter; local named desert-citizen variant not explicitly attested by that comparison.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/06/12"
+      ],
+      "sourceSHA256": "9a4e775f90d7f7d0dbcd3ffce09c4456c9fb43557a7bddf619783124803baebb"
+    },
+    {
+      "id": "06-14:1",
+      "status": "reviewed-unresolved",
+      "decision": "Methodius remains separate; local Orthodox-guide variant not replaced.",
+      "confidence": "High identities: OCA explicitly assigns the corresponding incarnate-angel/Elisha hymn in Tone 4 to Prophet Elisha, separately from Methodius.",
+      "limitation": "OCA supplies the rule-of-faith Tone 4 formula for Methodius, not the local Orthodox-guide Tone 8 hymn; that variant needs direct Greek corroboration.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/06/14"
+      ],
+      "sourceSHA256": "c3f333502b2a847657a1f9148f433ecdc554e04090f8e8a56a1ba0e646d847fd"
+    },
+    {
+      "id": "06-16:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local subject without conflating namesakes; original text and source metadata retained.",
+      "confidence": "Official source corroborates identity/date. Hymn evidence is limited as individually recorded.",
+      "limitation": "GOARCH confirms Tychon of Amathus; the consulted service header does not establish the local named desert-citizen Tone 1 variant.",
+      "sources": [
+        "https://dcs.goarch.org/goa_2026/dcs/h/s/2026/06/16/h91/gr-en/index.html"
+      ],
+      "sourceSHA256": "f9e01351aff21a147ac2f14c044e357feb82df96e97bd1f4743f27f694278657"
+    },
+    {
+      "id": "06-17:0",
+      "status": "reviewed-unresolved",
+      "decision": "Nine independently named martyrs across the two original cohorts; no duplicate group cards or guessed sharing across cohorts.",
+      "confidence": "High identities: GOARCH Vespers explicitly names both groups. OCA’s Manuel/Sabel/Ishmael troparion is a different named-trio composition.",
+      "limitation": "Combined dedication covers two different martyr groups; consulted excerpts do not specify whether this local generic plural Tone 4 apolytikion is assigned to one or both. Keep unlinked instead of lending it to all nine.",
+      "sources": [
+        "https://dcs.goarch.org/goa_2026/dcs/h/s/2026/06/16/ve/gr-en/index.html",
+        "https://www.oca.org/saints/troparia/2026/06/17"
+      ],
+      "sourceSHA256": "c3cefd91d5732c580876a38aa20e84fc213516e07777a94aa4464843fac910e3"
+    },
+    {
+      "id": "06-18:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local subject without conflating namesakes; original text and source metadata retained.",
+      "confidence": "Official source corroborates identity/date. Hymn evidence is limited as individually recorded.",
+      "limitation": "GOARCH establishes Leontios’s identity/date; checked excerpt does not explicitly attest this local generic martyr Tone 4 variant.",
+      "sources": [
+        "https://dcs.goarch.org/goa_2026/dcs/h/s/2026/06/18/ma/en/index.html"
+      ],
+      "sourceSHA256": "af9889ee90cb69176fd8184bc8648fe49de2538089825c3f430f245fe6fab1b5"
+    },
+    {
+      "id": "06-19:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local subject without conflating namesakes; original text and source metadata retained.",
+      "confidence": "Official source corroborates identity/date. Hymn evidence is limited as individually recorded.",
+      "limitation": "OCA gives a different divine-witness Tone 1 composition; the local short apostolic Tone 3 formula requires explicit assignment.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/06/19"
+      ],
+      "sourceSHA256": "3a864b9d84d0f5184ac8eaf93a08fc985de53a0a8d8724818bbbc772105457ea"
+    },
+    {
+      "id": "06-20:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local subject without conflating namesakes; original text and source metadata retained.",
+      "confidence": "Official source corroborates identity/date. Hymn evidence is limited as individually recorded.",
+      "limitation": "OCA gives another blood/Abel Tone 1 text; local apostolic-successor Tone 4 variant remains unverified.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/06/20"
+      ],
+      "sourceSHA256": "9368d61fd357c2283e4c7fa4931ab9f96b87705f42da82b86cd38b157ea6e143"
+    },
+    {
+      "id": "06-21:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local subject without conflating namesakes; original text and source metadata retained.",
+      "confidence": "Official source corroborates identity/date. Hymn evidence is limited as individually recorded.",
+      "limitation": "OCA gives another mother/soldier Tone 5 hymn; local generic martyr Tone 4 variant requires explicit attestation.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/06/21"
+      ],
+      "sourceSHA256": "01d218b1d4da954fec694910a7bb1c7cbc40b62e65ebdc22846eb288627a2f50"
+    },
+    {
+      "id": "07-03:0",
+      "status": "reviewed-unresolved",
+      "decision": "Keep the specific local identity and preserve all original text and provenance.",
+      "confidence": "Official source corroborates identity/date. Attribution or mode limitation recorded individually.",
+      "limitation": "OCA gives another fragrant-hyacinth Tone 4 text; local generic martyr formula needs explicit corroboration.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/07/03"
+      ],
+      "sourceSHA256": "0e270ce0122757cc1f522efa8e645172049dfca7c7f7921dd6238a82b20df716"
+    },
+    {
+      "id": "07-04:0",
+      "status": "reviewed-unresolved",
+      "decision": "Keep the specific local identity and preserve all original text and provenance.",
+      "confidence": "Official source corroborates identity/date. Attribution or mode limitation recorded individually.",
+      "limitation": "OCA gives a David/new-song Tone 5 text and GOARCH a rule-of-faith Tone 4 variant; neither attests the local Orthodox-guide Tone 8 hymn.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/07/04",
+        "https://www.goarch.org/chapel/saints?contentid=109"
+      ],
+      "sourceSHA256": "79e7c489c93e5ff32baccc749b18ab6fa219bbffd8d8540831cabceb86bad00a"
+    },
+    {
+      "id": "07-14:0",
+      "status": "reviewed-unresolved",
+      "decision": "Keep the specific local identity and preserve all original text and provenance.",
+      "confidence": "Official source corroborates identity/date. Attribution or mode limitation recorded individually.",
+      "limitation": "OCA gives another disciple/Paul Tone 1 hymn; local short apostolic Tone 3 formula needs explicit corroboration.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/07/14"
+      ],
+      "sourceSHA256": "c8f56bcfc48e459ed939e41b6e78be830839bac6579a1e7b5e9618269d89ad6f"
+    },
+    {
+      "id": "07-18:0",
+      "status": "reviewed-unresolved",
+      "decision": "Keep the specific local identity and preserve all original text and provenance.",
+      "confidence": "Official source corroborates identity/date. Attribution or mode limitation recorded individually.",
+      "limitation": "OCA gives a Church-defender personal Tone 4 text, not the local generic martyr formula.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/07/18"
+      ],
+      "sourceSHA256": "2c5b3f38ae92a7030649791606236232d1250d4c7166ae3eb360307f5e822d0f"
+    },
+    {
+      "id": "07-19:1",
+      "status": "reviewed-unresolved",
+      "decision": "Dius is distinct; local image-preserved variant not silently equated to a different composition.",
+      "confidence": "High identities and Macrina attribution: OCA names both and assigns the corresponding image-preserved Tone 8 hymn to Macrina.",
+      "limitation": "OCA supplies a tears/desert Tone 8 hymn for Dius, not the local image-preserved formula; this variant requires direct attestation.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/07/19"
+      ],
+      "sourceSHA256": "9e9ab43f7ceda8b6e638d06a9e3d67b88c97c00604d0b8b5342edae953ebe37e"
+    },
+    {
+      "id": "07-21:0",
+      "status": "reviewed-unresolved",
+      "decision": "Separate the two monastic companions, without a duplicate pair card.",
+      "confidence": "High identities: OCA explicitly identifies Simeon of Emessa and fellow ascetic John, but assigns another fool-for-Christ Tone 1 composition.",
+      "limitation": "Local generic plural Fathers Tone 4 hymn is not the checked personal/common Tone 1 composition; exact two-saint attribution and variant require direct confirmation.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/07/21"
+      ],
+      "sourceSHA256": "a4421ca07a41eddee24e646ae3f9e9e2791c1782884ad4ba55cc04a53f8e97cc"
+    },
+    {
+      "id": "07-24:0",
+      "status": "reviewed-unresolved",
+      "decision": "Keep the specific local identity and preserve all original text and provenance.",
+      "confidence": "Official source corroborates identity/date. Attribution or mode limitation recorded individually.",
+      "limitation": "OCA gives another father/error Tone 5 composition; local lamb formula Tone 4 needs explicit Greek variant attestation.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/07/24"
+      ],
+      "sourceSHA256": "19047b5bcd8bddf59fb63578367b8073093f735318cbd41df329897c01792e1b"
+    },
+    {
+      "id": "07-26:0",
+      "status": "reviewed-unresolved",
+      "decision": "Three independently named martyr companions; generic plural row not lent to Paraskevi.",
+      "confidence": "High identities: OCA explicitly names the three men and Paraskevi, assigning the corresponding named Paraskevi text in Tone 1.",
+      "limitation": "OCA assigns the Fathers Tone 4 formula to Hermolaus/Hermippus/Hermocrates, not the local plural martyr formula. Shared variant not verified; keep all three visible without borrowing Paraskevi’s hymn.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/07/26"
+      ],
+      "sourceSHA256": "3b353b8bba4cd68055310a64fd1d282474367c132e5be9bc6b874e10d201120c"
+    },
+    {
+      "id": "07-28:0",
+      "status": "reviewed-unresolved",
+      "decision": "Four independently named apostolic deacons, no duplicate collective card.",
+      "confidence": "High identities: OCA names all four, but its short apostolic troparion is Tone 3.",
+      "limitation": "Local short apostolic hymn says Tone 4, whereas comparison source specifies Tone 3. Preserve the discrepancy without a verified hymn button.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/07/28"
+      ],
+      "sourceSHA256": "9805a53689b0cf702ffc99f0fa4df23cb7f259a89780b19d0d93a0d363619a1b"
+    },
+    {
+      "id": "07-29:0",
+      "status": "reviewed-unresolved",
+      "decision": "Separate Callinicus and Theodota rather than treating two distinct martyr commemorations as one identity.",
+      "confidence": "High identities: OCA gives separate Callinicus and Theodota entries with different singular/personal formulations.",
+      "limitation": "Combined local dedication and generic plural hymn do not specify whether both saints are intended. OCA’s singular martyr and lamb texts do not establish this common plural assignment.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/07/29"
+      ],
+      "sourceSHA256": "ad9585445d0435954f5704a3c4db6ea494c1415e532d50d6a896fa7507554c26"
+    },
+    {
+      "id": "08-01:0",
+      "status": "reviewed-unresolved",
+      "decision": "Retain the legitimate numbered brotherhood separately from their named teacher and mother.",
+      "confidence": "High identities: OCA separately identifies all three Maccabee subjects and the Cross procession, explicitly assigning Save-Your-people in Tone 1 to the Cross.",
+      "limitation": "Local sufferings-of-saints Tone 1 text differs from OCA’s Maccabee Tone 7 composition; no explicit checked source assigns the local variant to the brothers, mother or teacher.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/01"
+      ],
+      "sourceSHA256": "ce57e64fd8f52fe60aa8b2e9d9e58718298d8693989a2f9375dd49ae591807ce"
+    },
+    {
+      "id": "08-07:0",
+      "status": "reviewed-unresolved",
+      "decision": "Personal subject separated from the Transfiguration feast.",
+      "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+      "limitation": "OCA gives another prayer/fasting personal Tone 4 text, not the local generic martyr formula.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/07"
+      ],
+      "sourceSHA256": "474daa1e11bedb779c73fc282d4d51caf9b0acf84db43efbe68ffc671f4e1eba"
+    },
+    {
+      "id": "08-08:0",
+      "status": "reviewed-unresolved",
+      "decision": "Personal subject separated from the Transfiguration feast.",
+      "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+      "limitation": "OCA gives another confession/exile Tone 3 hymn, not the local Orthodox-guide Tone 8 formula.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/08"
+      ],
+      "sourceSHA256": "564db095efbb5a3252f60b165a7728428146655a7e9abb1f763e89d704f6d301"
+    },
+    {
+      "id": "08-10:0",
+      "status": "reviewed-unresolved",
+      "decision": "Personal subject separated from the Transfiguration feast.",
+      "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+      "limitation": "Misfiled/copied hymn explicitly names Matthias, not Lawrence. Do not create an invented August 10 Matthias commemoration or lend his hymn to Lawrence.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/10"
+      ],
+      "sourceSHA256": "c5a57aff8c2c6d26f977248f715beb002a6800da8c3aced4907b710e5cc020fa"
+    },
+    {
+      "id": "08-11:0",
+      "status": "reviewed-unresolved",
+      "decision": "Personal subject separated from the Transfiguration feast.",
+      "confidence": "High identities and feast attribution: OCA separately names the saint and the corresponding Transfiguration Tone 7 afterfeast hymn.",
+      "limitation": "OCA gives another holy-deacon Tone 4 text, not the local generic martyr formula.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/11"
+      ],
+      "sourceSHA256": "346b33c71aabb6fdc80c11630bc572f7069e3c91e744186ae2d62dd831ceefdc"
+    },
+    {
+      "id": "08-12:0",
+      "status": "reviewed-unresolved",
+      "decision": "Copied local hymn explicitly names Maximus, not Photius or Anicetus.",
+      "confidence": "High identities: OCA separately identifies the named martyrs and matching Transfiguration afterfeast Tone 7 hymn.",
+      "limitation": "Wrong named subject: local Orthodox-guide Tone 8 text names Maximus. Keep original source row unlinked; no invented August 12 Maximus feast or cross-date reassignment without provenance reconciliation.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/12"
+      ],
+      "sourceSHA256": "fae89c01ac62752398a96a590f07e99d4c735af52ca2a5dabdda7d2840343f30"
+    },
+    {
+      "id": "08-16:1",
+      "status": "reviewed-unresolved",
+      "decision": "Diomedes remains separate from both feasts.",
+      "confidence": "High feast attribution: GOARCH Greek PDF explicitly labels the Mandylion Mode 2 and Dormition Mode 1 hymns; its Synaxarion identifies Diomedes.",
+      "limitation": "Named healing-bodies Diomedes Tone 1 variant is not explicitly attested by the checked service excerpt; no borrowed feast hymn or imported personal text.",
+      "sources": [
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/08/16/ma/gr/se.m08.d16.ma.pdf"
+      ],
+      "sourceSHA256": "a29556bd1952b5fe4d0076c67053b16462fcbf1a1ec39917bc0774d77dad89c8"
+    },
+    {
+      "id": "08-17:0",
+      "status": "reviewed-unresolved",
+      "decision": "Myron is an independent martyr.",
+      "confidence": "High identities: GOARCH service establishes Myron on August 17 and GOARCH afterfeast page explicitly assigns the corresponding Dormition hymn in First Tone.",
+      "limitation": "Consulted Myron service excerpt confirms date/identity but does not explicitly attest this local generic martyr Tone 4 variant.",
+      "sources": [
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/08/17/ma/gr-en/se.m08.d17.ma.pdf",
+        "https://www.goarch.org/chapel/saints?contentid=2419"
+      ],
+      "sourceSHA256": "6a91f34026a831bd2873f681d575152349233998ff0185171d8a2b7d096d0a25"
+    },
+    {
+      "id": "08-18:0",
+      "status": "reviewed-unresolved",
+      "decision": "Separate Florus and Laurus.",
+      "confidence": "High identities: OCA names both and the afterfeast; the corresponding Dormition hymn is Tone 1.",
+      "limitation": "OCA supplies a different radiant-pair Tone 4 composition, not the local generic plural martyr text; common-hymn variant attribution remains unverified.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/18"
+      ],
+      "sourceSHA256": "6997ec7510e9f560ab1a717fa51ec878fd6947c8963ba87bd1d11531399b43b2"
+    },
+    {
+      "id": "08-20:0",
+      "status": "reviewed-unresolved",
+      "decision": "Samuel is distinct from the Dormition afterfeast.",
+      "confidence": "High identities and feast attribution: OCA identifies Samuel and the afterfeast with the corresponding Tone 1 Dormition text.",
+      "limitation": "OCA supplies different personal Samuel Tone 2/5 compositions; local short memorial formula Tone 2 needs explicit variant attestation.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/20"
+      ],
+      "sourceSHA256": "9e1b50545f3928b0f89c020b745aaf136042d29c3ab38cd572cb0faddafd3ca8"
+    },
+    {
+      "id": "08-21:0",
+      "status": "reviewed-unresolved",
+      "decision": "Separate Thaddeus and Bassa; neither borrows the feast hymn.",
+      "confidence": "High identities: OCA names Thaddeus and Bassa separately and explicitly provides the corresponding Dormition hymn in Tone 1.",
+      "limitation": "OCA gives another witness-of-God Tone 4 apostolic text, not the local short apostolic Tone 3 variant. No local Bassa hymn is present.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/21"
+      ],
+      "sourceSHA256": "65c10c3db4a30d0b76bac880ee1aa5fb51ec728966705407b6d40fa3f8495f2a"
+    },
+    {
+      "id": "08-30:0",
+      "status": "reviewed-unresolved",
+      "decision": "First hymn explicitly addresses the Forerunner, not any of the three patriarchs.",
+      "confidence": "High: OCA has separately named sections for the three patriarchs, each with the corresponding common Fathers Tone 4 hymn.",
+      "limitation": "Copied Forerunner text from the preceding date under an unrelated patriarchal dedication. Exact source rubric/copy contamination must be reconciled; do not invent another Forerunner commemoration or lend this hymn to a patriarch.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/08/30"
+      ],
+      "sourceSHA256": "2bb8c17ce3d83eb10bea349ef96bc3158682d345e100f52d670192a508b2e6b6"
+    },
+    {
+      "id": "09-02:0",
+      "status": "reviewed-unresolved",
+      "decision": "Mamas is distinct from John; do not borrow the hierarch hymn.",
+      "confidence": "High identities: OCA explicitly identifies both and assigns the corresponding rule-of-faith Tone 4 hymn to John.",
+      "limitation": "OCA gives another offspring-of-martyrs Tone 3 text for Mamas, not the local generic martyr Tone 4 formula.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/09/02"
+      ],
+      "sourceSHA256": "0f5a53d78a84d254327051b010fe9e101bdb367bee8a0680f0292b2163188b80"
+    },
+    {
+      "id": "09-03:1",
+      "status": "reviewed-unresolved",
+      "decision": "Theoctistus is independently identified; local monastic variant retained unlinked.",
+      "confidence": "High identities: OCA separately names both; matching flock/blood Anthimus troparion is explicitly Tone 1.",
+      "limitation": "OCA supplies a dedicated-priest Tone 4 text, not the local tears/desert Tone 8 formula for Theoctistus.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/09/03"
+      ],
+      "sourceSHA256": "6afbdb99cdc07224e4cd6bc28b9a2fb8d48afcb8deb28c286da716cdc4c8a8b3"
+    },
+    {
+      "id": "09-04:0",
+      "status": "reviewed-unresolved",
+      "decision": "Babylas and Moses are separate, with separate role rubrics.",
+      "confidence": "High identities: GOARCH explicitly names the two; OCA provides other personal/common compositions.",
+      "limitation": "OCA’s Babylas text is a plural martyr Tone 4 formula, not the local apostolic-successor variant; direct variant assignment needed.",
+      "sources": [
+        "https://dcs.goarch.org/goa_2026/dcs/h/s/2026/09/04/ma/gr-en/index.html",
+        "https://www.oca.org/saints/troparia/2025/09/04"
+      ],
+      "sourceSHA256": "2d06a5902bd9ac6e70ceede7fd24ff7dc1f883d01038776402eb00b327c2afce"
+    },
+    {
+      "id": "09-04:1",
+      "status": "reviewed-unresolved",
+      "decision": "Moses’s named memorial formula is not borrowed for Babylas.",
+      "confidence": "High identities: GOARCH explicitly names the two; OCA provides other personal/common compositions.",
+      "limitation": "OCA gives a virtues/vision personal Tone 2 text, not the local short memorial formula; matching name/mode alone does not establish this variant.",
+      "sources": [
+        "https://dcs.goarch.org/goa_2026/dcs/h/s/2026/09/04/ma/gr-en/index.html",
+        "https://www.oca.org/saints/troparia/2025/09/04"
+      ],
+      "sourceSHA256": "eab1bc27e54f023d428d5b1bfa64dd6d518603bd24c311b85f5aab1e457503fa"
+    },
+    {
+      "id": "09-15:0",
+      "status": "reviewed-unresolved",
+      "decision": "Niketas is independent from the Cross feast.",
+      "confidence": "High identities and feast attribution: OCA separates Niketas from the corresponding Cross Tone 1 afterfeast hymn.",
+      "limitation": "OCA gives another Cross/arms personal Tone 4 hymn for Niketas, not the local generic martyr formula.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/09/15"
+      ],
+      "sourceSHA256": "edb484ce5592d59ceb75cce61886eb22cb9fdf1f660cd1fcb826e355501cfb62"
+    },
+    {
+      "id": "09-22:0",
+      "status": "reviewed-unresolved",
+      "decision": "Copied apostolic hymn explicitly names Quadratus, not Phocas.",
+      "confidence": "High Phocas attribution: OCA explicitly identifies Phocas of Sinope and the corresponding apostolic-successor Tone 4 hymn.",
+      "limitation": "Wrong named subject: Quadratus’s short apostolic text is filed under Phocas. Preserve row unlinked, without inventing a second September 22 commemoration or silently moving source data.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/09/22"
+      ],
+      "sourceSHA256": "981f8274d1d741972c830efc9a5fcf3482cf14765bc03ec7849af1ea0bbcbc2f"
+    },
+    {
+      "id": "09-24:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local subject, preserving text, mode and provenance.",
+      "confidence": "Official date source corroborates identity. Hymn limitation recorded individually.",
+      "limitation": "OCA gives another Paul/faith personal Tone 4 composition; local lamb formula needs direct Greek variant corroboration.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/09/24"
+      ],
+      "sourceSHA256": "1449ff96e7048fb5771063c1295cd327a0d4146a0695ed4c3d1e9558255db567"
+    },
+    {
+      "id": "09-25:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local subject, preserving text, mode and provenance.",
+      "confidence": "Official date source corroborates identity. Hymn limitation recorded individually.",
+      "limitation": "Local dedication lacks a place identifier; OCA distinguishes Alexandria and Suzdal with other Tone 1/4 compositions. Local generic image-preserved Tone 8 text cannot alone disambiguate the saint or verify that variant.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/09/25"
+      ],
+      "sourceSHA256": "8c2300d81c71e502847472b731c4ed81f1e639befb82697317718c140ffbcc0d"
+    },
+    {
+      "id": "09-27:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific local subject, preserving text, mode and provenance.",
+      "confidence": "Official date source corroborates identity. Hymn limitation recorded individually.",
+      "limitation": "OCA identifies the 49 companions but supplies another contest/Spirit Tone 3 hymn, not local generic plural martyr Tone 4.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/09/27"
+      ],
+      "sourceSHA256": "46d6875470880634d91da145633691a80b6fb73094f2706d9316623b90e8725c"
+    },
+    {
+      "id": "10-04:0",
+      "status": "reviewed-unresolved",
+      "decision": "Identify the specific subject and preserve original liturgical text and musical metadata.",
+      "confidence": "Official ecclesiastical source corroborates identity/date. Variant limitation recorded per row.",
+      "limitation": "The local goodness/conscience hymn explicitly names Hierotheus but is Tone 8; OCA gives another Paul-disciple Tone 1 composition. Exact local variant/mode requires corroboration.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/04"
+      ],
+      "sourceSHA256": "3ffa48a397166b097cc951443cdccbab0933c8f9825e482f49ee49a5a54a4989"
+    },
+    {
+      "id": "10-09:1",
+      "status": "reviewed-unresolved",
+      "decision": "Andronicus and Athanasia remain separate without borrowing an apostolic hymn.",
+      "confidence": "High identities: OCA explicitly names James son of Alphaeus and the monastic spouses, assigning the matching short apostolic Tone 3 hymn to James.",
+      "limitation": "OCA gives the tears/desert Tone 8 hymn for the spouses, not the local masculine desert-citizen Tone 1 composition. Its exact named attribution and mode require corroboration.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/09"
+      ],
+      "sourceSHA256": "0b01bb6adf1da33bb0ffc5a75f735b982424e4ac53dbf266d9c767d4183e6f26"
+    },
+    {
+      "id": "10-14:0",
+      "status": "reviewed-unresolved",
+      "decision": "Four independent martyrs and Cosmas the poet, without a repeated collective or a martyr hymn lent to the monastic.",
+      "confidence": "High identities: GOARCH DCS explicitly lists all five on October 14; OCA supplies a different named fourfold-company hymn.",
+      "limitation": "OCA’s named fourfold-company Tone 4 text differs from the local generic martyr formula; the common local variant needs direct rubric confirmation. Cosmas has no personal local hymn.",
+      "sources": [
+        "https://dcs.goarch.org/goa/dcs/h/s/2026/10/14/h91/gr-en/index.html",
+        "https://www.oca.org/saints/troparia/2026/10/14"
+      ],
+      "sourceSHA256": "2e35fdb5cae232a45d3b5a6de9c445a312562ab5bd42c586245830d1afd95a5d"
+    },
+    {
+      "id": "10-19:1",
+      "status": "reviewed-unresolved",
+      "decision": "Uarus stays separate without borrowing a prophetic hymn.",
+      "confidence": "High identities and Joel attribution: OCA explicitly gives Joel’s corresponding memorial Tone 2 hymn and separately identifies Uarus.",
+      "limitation": "OCA supplies another host-of-passion-bearers Tone 4 composition for Uarus; local generic martyr variant remains unattested.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/19"
+      ],
+      "sourceSHA256": "8b2f63f269afe5a690f7aec36f3a954eb68bdd70c68460e32e237be80aa5a2ed"
+    },
+    {
+      "id": "10-25:0",
+      "status": "reviewed-unresolved",
+      "decision": "Two distinct Constantinople notaries, no duplicate combined card.",
+      "confidence": "High identities: OCA explicitly names both notaries but assigns another holy-zeal/Trinity Tone 3 composition.",
+      "limitation": "Local generic plural martyr Tone 4 hymn differs from the checked personal/common Tone 3 composition; direct variant attestation required.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/25"
+      ],
+      "sourceSHA256": "711f148fe6d56044122cdd3856ed3dbb6749dc74578a4eb3555eb75d736fe7a9"
+    },
+    {
+      "id": "10-30:4",
+      "status": "reviewed-unresolved",
+      "decision": "Generic second sibling hymn retained in sources pending variant attestation.",
+      "confidence": "High: OCA explicitly assigns the named sibling Tone 4 hymn to Zenobios/Zenobia and confirms Eutropia. GOARCH independently names Cleopas/Artemas on October 30; Saint.gr original-source list corroborates these identities.",
+      "limitation": "OCA supplies the named-sibling hymn already preserved as row 0, not the local generic plural martyr alternative row 4. Direct assignment of this second composition still needs corroboration.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/10/30",
+        "https://www.goarch.org/chapel/saints?contentid=763",
+        "https://www.oca.org/saints/lives/2026/10/30/103116-martyr-eutropia-of-alexandria",
+        "https://www.saint.gr/10/30/index.aspx"
+      ],
+      "sourceSHA256": "bc1331b60cb9eab242321b7d1447b68e3fb870252f1008f3894d8c2627232607"
+    },
+    {
+      "id": "11-03:0",
+      "status": "reviewed-unresolved",
+      "decision": "Three separate Persian hieromartyrs.",
+      "confidence": "High: OCA explicitly names the three and assigns George’s matching Tone 4 text to the Lydda consecration.",
+      "limitation": "OCA supplies a pillars-of-Church Tone 3 composition for the Persian trio, not the local generic plural martyr Tone 4 formula.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/11/03"
+      ],
+      "sourceSHA256": "88f9c13102d7c2e5586d3f31ba2759ea5bc9692886b15db965b021ee1b911bba"
+    },
+    {
+      "id": "11-14:1",
+      "status": "reviewed-unresolved",
+      "decision": "Hydra/Rhodes Constantine is independent; named local variant requires its own attestation.",
+      "confidence": "High identities: GOARCH service explicitly provides Philip’s short apostolic hymn; GOARCH independently identifies Constantine of Hydra but gives a different mode/composition.",
+      "limitation": "Local bright-offspring-of-Hydra Tone 1 hymn differs from GOARCH’s Plagal First composition and OCA’s generic Tone 4 text; exact named variant and mode remain unverified.",
+      "sources": [
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/11/13/ve/en/se.m11.d14.ve.pdf",
+        "https://www.goarch.org/chapel/saints?contentid=292&language=en"
+      ],
+      "sourceSHA256": "abc308e28a49525164d8ed8dcfd601412f7ccc9ec4ef3c8a710dd61e0bee5755"
+    },
+    {
+      "id": "11-20:0",
+      "status": "reviewed-unresolved",
+      "decision": "Separate two saints and the independently attested Entrance forefeast; none receives a borrowed hymn.",
+      "confidence": "High identities: OCA explicitly names Gregory, Proclus and the forefeast separately.",
+      "limitation": "Local generic Fathers Tone 4 text is not the checked OCA named double-lamp composition. Explicit assignment to one or both saints requires direct variant evidence; the local forefeast hymn is absent.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/11/20"
+      ],
+      "sourceSHA256": "5d8b283470fb5e6aa04e16ba621fa069e6697327571fdf2275a3c0b0f10ecded"
+    },
+    {
+      "id": "11-27:0",
+      "status": "reviewed-unresolved",
+      "decision": "Keep the specifically identified subject and original text without duplicate commemorations.",
+      "confidence": "Official source corroborates identity/date. Variant limitation documented individually.",
+      "limitation": "OCA supplies another torture/endurance Tone 4 composition; local generic martyr formula requires direct variant attestation.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/11/27"
+      ],
+      "sourceSHA256": "f8bb5934b642d713db5ac00a43dd510af42079746a0cab7cb4bbcad6be96e06a"
+    },
+    {
+      "id": "12-04:0",
+      "status": "reviewed-unresolved",
+      "decision": "Two Barbara variants belong to one identified saint; do not duplicate her card.",
+      "confidence": "High for the two identities and date; insufficient corroboration for all three local variants. OCA and GOARCH corroborate different compositions or modes; no original text or mode corrected.",
+      "limitation": "Local bird/snares Barbara hymn is labelled Tone 4; OCA and GOARCH explicitly give that composition in Tone 8. The local mode cannot be silently corrected.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/04",
+        "https://www.goarch.org/chapel/saints?contentid=322",
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/12/04/li3/gr-en/se.m12.d04.li3.pdf"
+      ],
+      "sourceSHA256": "ae83d7e93c65b194912d2052f87e2724201cb349d5bbd338c3993042579acfb3"
+    },
+    {
+      "id": "12-04:1",
+      "status": "reviewed-unresolved",
+      "decision": "Preserve the second local Barbara variant without assuming every female martyr formula is personally attested.",
+      "confidence": "High for the two identities and date; insufficient corroboration for all three local variants. OCA and GOARCH corroborate different compositions or modes; no original text or mode corrected.",
+      "limitation": "Local generic lamb hymn is not the distinct Barbara-specific Tone 4 composition supplied by OCA; no independent personal attribution for this variant established.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/04",
+        "https://www.goarch.org/chapel/saints?contentid=322",
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/12/04/li3/gr-en/se.m12.d04.li3.pdf"
+      ],
+      "sourceSHA256": "10efd8cba3ce0353a3f0c06ba727310d115905dded5fd65ad26f515c72fb8ca4"
+    },
+    {
+      "id": "12-04:2",
+      "status": "reviewed-unresolved",
+      "decision": "Separate John of Damascus; preserve the original nightingale hymn without substituting another composition.",
+      "confidence": "High for the two identities and date; insufficient corroboration for all three local variants. OCA and GOARCH corroborate different compositions or modes; no original text or mode corrected.",
+      "limitation": "Local John nightingale hymn is Tone 3; consulted official sources supply Orthodox-guide/hymn-writer variants in Tone 8. This exact composition and mode remain unverified.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/04",
+        "https://www.goarch.org/chapel/saints?contentid=322",
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/12/04/li3/gr-en/se.m12.d04.li3.pdf"
+      ],
+      "sourceSHA256": "7849c6cb924c7e2c167ec8d8af85847dd540427f3332646a6b7045ff0a4ed046"
+    },
+    {
+      "id": "12-13:1",
+      "status": "reviewed-unresolved",
+      "decision": "Lucy remains a separate card; do not borrow the five martyrs’ hymn.",
+      "confidence": "High: GOARCH explicitly assigns the local plural martyr formula in Fourth Tone to the named five. OCA independently identifies Lucy, but supplies a different composition and Tone 5.",
+      "limitation": "Lucy is identified as the virgin martyr of Syracuse, but the local generic lamb Tone 4 variant is not corroborated by the consulted official source, which gives a distinct Tone 5 hymn.",
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=335",
+        "https://www.oca.org/saints/troparia/2025/12/13"
+      ],
+      "sourceSHA256": "8975b52a50003d4226c1228372ce5df7887f6f01bf49e1a27cad901ef102ce3f"
+    },
+    {
+      "id": "12-21:1",
+      "status": "reviewed-unresolved",
+      "decision": "Keep Juliana distinct; retain her local variant unlinked pending personal corroboration.",
+      "confidence": "High for identity/date and forefeast attribution. OCA identifies Juliana but supplies a distinct all-blameless-bride hymn in Tone 4.",
+      "limitation": "The local generic lamb hymn is not the distinct bridal composition assigned by the consulted official source. Personal attribution of this variant to Juliana of Nicomedia remains unverified.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/21"
+      ],
+      "sourceSHA256": "5bce7e56d5884a68d9733b450827c441ec85293944ae9d10f6031f56083f2ecd"
+    },
+    {
+      "id": "12-28:0",
+      "status": "reviewed-unresolved",
+      "decision": "Retain the canonical numbered martyr collective.",
+      "confidence": "High for collective identity/date and afterfeast attribution. Both OCA and GOARCH give the earth/blood martyr hymn in Second Tone, unlike the local mode.",
+      "limitation": "Local earth/blood hymn is labelled Tone 4, whereas both OCA and GOARCH explicitly assign the same composition in Tone 2. Do not rewrite the original mode or enable an unverified variant.",
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/28",
+        "https://www.goarch.org/chapel/saints?contentid=357"
+      ],
+      "sourceSHA256": "edeb093d7ab2b4935c10f8422586de781730cba383400adb291515b528bd48ae"
+    }
+  ],
+  "limitations": [
+    "Official translations corroborate identity, composition and mode, but are not critical editions of the existing polytonic Greek. Original source files, tones, rubrics, flags and provenance are preserved.",
+    "Some checked jurisdictions publish different compositions or tones. An uncorroborated local variant stays unlinked; a different published variant alone is not proof that the local text is wrong.",
+    "December 9 sources attest the generic consecration commemoration and its hymn, without establishing a particular church. No church or location has been invented.",
+    "Melania’s December 30 anticipated service and December 31 calendar commemoration are source-supported calendar/service distinctions; no duplicate card occurs within either date.",
+    "OCA, GOARCH and other sources may reserve reproduction rights. Research used factual identity/attribution only. No newly discovered hymn, translation, image or musical score was copied. Rights in the original supplied dataset were not independently cleared.",
+    "Chrome checks use blocked external requests, fallback fonts and emulated viewports. They do not verify other browser engines, real mobile OS picker dialogs, live Supabase authentication or database writes."
+  ],
+  "validation": {
+    "sourceFingerprintsChecked": 411,
+    "automatedResultsFile": "docs/calendar/editorial/annual-validation.txt",
+    "browserResultsFile": "docs/calendar/editorial/screenshots/annual-coverage/browser-results.json",
+    "browser": {
+      "externalRequestsBlocked": true,
+      "productionWrites": false,
+      "comparisons": [
+        "home",
+        "small",
+        "akathist-0",
+        "akathist-1",
+        "akathist-2",
+        "akathist-3",
+        "akathist-4",
+        "prayer",
+        "events",
+        "recordings",
+        "favorites",
+        "hymn-page",
+        "events-closed",
+        "events-open",
+        "events-interaction"
+      ],
+      "errors": [],
+      "missingAssets": [],
+      "chromeVersion": "Chrome/158.0.8127.88",
+      "baselineRef": "1c1e98d",
+      "auditedDateScreenshots": [
+        "audit-2-3",
+        "audit-7-12",
+        "audit-8-6",
+        "audit-8-15",
+        "audit-8-30",
+        "audit-9-17",
+        "audit-11-9",
+        "audit-11-21",
+        "audit-11-24",
+        "audit-11-25",
+        "audit-12-25",
+        "audit-12-31"
+      ],
+      "eventsScreenshotsPixelIdentical": true,
+      "approvedNovember25ScreenshotsPixelIdentical": true,
+      "screenshotDirectory": "docs/calendar/editorial/screenshots/annual-coverage",
+      "annualRenderedDates": 366,
+      "nativeDateControl": {
+        "viewports": [
+          390,
+          900
+        ],
+        "customGridAbsent": true,
+        "tabAndArrowKeys": true,
+        "enterCallsNativePicker": true,
+        "missingAndThrowingApiFallback": true,
+        "dateChangesWithoutScroll": true
+      },
+      "saintsInteractions": true,
+      "preferencePersistence": true,
+      "serviceWorker": {
+        "script": "http://127.0.0.1:54268/current/sw.js",
+        "scope": "http://127.0.0.1:54268/current/"
+      },
+      "warmedOfflineReloadAndAkathist": true
+    }
+  },
+  "permissions": {
+    "newLiturgicalTextsImported": 0,
+    "sourceRedistributionRightsCleared": false,
+    "originalDatasetRights": "Not independently audited or expanded by this editorial review."
+  },
+  "completion": {
+    "pendingQueuedRows": 0,
+    "unresolvedRows": 122,
+    "annualEditorialFullyResolved": false
+  }
+}

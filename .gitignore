@@ -1,0 +1,36 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+.aws/
+.codex/
+.agents/
+# Dependencies and generated output
+node_modules/
+coverage/
+.netlify/
+dist/
+.local-test/
+# Archives, backups, logs and temporary files
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.bak
+*.backup
+*.tmp
+*.temp
+*.log
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

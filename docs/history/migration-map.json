@@ -1,0 +1,266 @@
+{
+  "baselineRef": "baseline/pre-structure",
+  "mapping": {
+    "README_V50.txt": "docs/history/README_V50.txt",
+    "README_V54.txt": "docs/history/README_V54.txt",
+    "README_V55.txt": "docs/history/README_V55.txt",
+    "README_V56.txt": "docs/history/README_V56.txt",
+    "README_V57.txt": "docs/history/README_V57.txt",
+    "README_V58.txt": "docs/history/README_V58.txt",
+    "README_V59.txt": "docs/history/README_V59.txt",
+    "README_V60.txt": "docs/history/README_V60.txt",
+    "README_V61.txt": "docs/history/README_V61.txt",
+    "README_V62.txt": "docs/history/README_V62.txt",
+    "README_V63.txt": "docs/history/README_V63.txt",
+    "README_V65.txt": "docs/history/README_V65.txt",
+    "README_V65_NO_ZOOM.txt": "docs/history/README_V65_NO_ZOOM.txt",
+    "admin.js": "assets/js/admin/admin.js",
+    "app.js": "assets/js/app.js",
+    "content.js": "assets/js/data/prayers.js",
+    "events.js": "assets/js/data/events.js",
+    "icon-180.png": "assets/icons/icon-180.png",
+    "icon-192.png": "assets/icons/icon-192.png",
+    "icon-512.png": "assets/icons/icon-512.png",
+    "icon.svg": "assets/icons/icon.svg",
+    "index.html": "index.html",
+    "launch-1080x2340-v48.png": "assets/startup/launch-1080x2340-v48.png",
+    "launch-1125x2436-v48.png": "assets/startup/launch-1125x2436-v48.png",
+    "launch-1170x2532-v48.png": "assets/startup/launch-1170x2532-v48.png",
+    "launch-1179x2556-v48.png": "assets/startup/launch-1179x2556-v48.png",
+    "launch-1206x2622-v48.png": "assets/startup/launch-1206x2622-v48.png",
+    "launch-1236x2745-v48.png": "assets/startup/launch-1236x2745-v48.png",
+    "launch-1242x2208-v48.png": "assets/startup/launch-1242x2208-v48.png",
+    "launch-1242x2688-v48.png": "assets/startup/launch-1242x2688-v48.png",
+    "launch-1284x2778-v48.png": "assets/startup/launch-1284x2778-v48.png",
+    "launch-1290x2796-v48.png": "assets/startup/launch-1290x2796-v48.png",
+    "launch-1320x2868-v48.png": "assets/startup/launch-1320x2868-v48.png",
+    "launch-640x1136-v48.png": "assets/startup/launch-640x1136-v48.png",
+    "launch-750x1334-v48.png": "assets/startup/launch-750x1334-v48.png",
+    "launch-750x1624-v48.png": "assets/startup/launch-750x1624-v48.png",
+    "launch-828x1792-v48.png": "assets/startup/launch-828x1792-v48.png",
+    "manifest.webmanifest": "manifest.webmanifest",
+    "mp3-worker.js": "assets/js/workers/mp3-worker.js",
+    "recordings.js": "assets/js/data/recordings.js",
+    "recordings/README.txt": "recordings/README.txt",
+    "saints.js": "assets/js/data/calendar/saints.js",
+    "saints_additional.js": "assets/js/data/calendar/saints-additional.js",
+    "saints_bulk.js": "assets/js/data/calendar/saints-bulk.js",
+    "saints_rubrics.js": "assets/js/data/calendar/saints-rubrics.js",
+    "style.css": "assets/css/style.css",
+    "sw.js": "sw.js",
+    "synaxis-logo.png": "assets/images/synaxis-logo.png",
+    "synaxis-photo.webp": "assets/images/synaxis-photo.webp"
+  },
+  "referenceEdits": {
+    "index.html": [
+      [
+        "=\"admin.js",
+        "=\"assets/js/admin/admin.js"
+      ],
+      [
+        "=\"app.js",
+        "=\"assets/js/app.js"
+      ],
+      [
+        "=\"content.js",
+        "=\"assets/js/data/prayers.js"
+      ],
+      [
+        "=\"events.js",
+        "=\"assets/js/data/events.js"
+      ],
+      [
+        "=\"icon-180.png",
+        "=\"assets/icons/icon-180.png"
+      ],
+      [
+        "=\"icon.svg",
+        "=\"assets/icons/icon.svg"
+      ],
+      [
+        "=\"launch-1080x2340-v48.png",
+        "=\"assets/startup/launch-1080x2340-v48.png"
+      ],
+      [
+        "=\"launch-1125x2436-v48.png",
+        "=\"assets/startup/launch-1125x2436-v48.png"
+      ],
+      [
+        "=\"launch-1170x2532-v48.png",
+        "=\"assets/startup/launch-1170x2532-v48.png"
+      ],
+      [
+        "=\"launch-1179x2556-v48.png",
+        "=\"assets/startup/launch-1179x2556-v48.png"
+      ],
+      [
+        "=\"launch-1206x2622-v48.png",
+        "=\"assets/startup/launch-1206x2622-v48.png"
+      ],
+      [
+        "=\"launch-1236x2745-v48.png",
+        "=\"assets/startup/launch-1236x2745-v48.png"
+      ],
+      [
+        "=\"launch-1242x2208-v48.png",
+        "=\"assets/startup/launch-1242x2208-v48.png"
+      ],
+      [
+        "=\"launch-1242x2688-v48.png",
+        "=\"assets/startup/launch-1242x2688-v48.png"
+      ],
+      [
+        "=\"launch-1284x2778-v48.png",
+        "=\"assets/startup/launch-1284x2778-v48.png"
+      ],
+      [
+        "=\"launch-1290x2796-v48.png",
+        "=\"assets/startup/launch-1290x2796-v48.png"
+      ],
+      [
+        "=\"launch-1320x2868-v48.png",
+        "=\"assets/startup/launch-1320x2868-v48.png"
+      ],
+      [
+        "=\"launch-640x1136-v48.png",
+        "=\"assets/startup/launch-640x1136-v48.png"
+      ],
+      [
+        "=\"launch-750x1334-v48.png",
+        "=\"assets/startup/launch-750x1334-v48.png"
+      ],
+      [
+        "=\"launch-750x1624-v48.png",
+        "=\"assets/startup/launch-750x1624-v48.png"
+      ],
+      [
+        "=\"launch-828x1792-v48.png",
+        "=\"assets/startup/launch-828x1792-v48.png"
+      ],
+      [
+        "=\"recordings.js",
+        "=\"assets/js/data/recordings.js"
+      ],
+      [
+        "=\"saints.js",
+        "=\"assets/js/data/calendar/saints.js"
+      ],
+      [
+        "=\"saints_additional.js",
+        "=\"assets/js/data/calendar/saints-additional.js"
+      ],
+      [
+        "=\"saints_bulk.js",
+        "=\"assets/js/data/calendar/saints-bulk.js"
+      ],
+      [
+        "=\"saints_rubrics.js",
+        "=\"assets/js/data/calendar/saints-rubrics.js"
+      ],
+      [
+        "=\"style.css",
+        "=\"assets/css/style.css"
+      ],
+      [
+        "=\"synaxis-logo.png",
+        "=\"assets/images/synaxis-logo.png"
+      ]
+    ],
+    "manifest.webmanifest": [
+      [
+        "\"icon-192.png\"",
+        "\"assets/icons/icon-192.png\""
+      ],
+      [
+        "\"icon-512.png\"",
+        "\"assets/icons/icon-512.png\""
+      ]
+    ],
+    "sw.js": [
+      [
+        "'./admin.js'",
+        "'./assets/js/admin/admin.js'"
+      ],
+      [
+        "'./app.js'",
+        "'./assets/js/app.js'"
+      ],
+      [
+        "'./content.js'",
+        "'./assets/js/data/prayers.js'"
+      ],
+      [
+        "'./events.js'",
+        "'./assets/js/data/events.js'"
+      ],
+      [
+        "'./icon-180.png'",
+        "'./assets/icons/icon-180.png'"
+      ],
+      [
+        "'./icon-192.png'",
+        "'./assets/icons/icon-192.png'"
+      ],
+      [
+        "'./icon-512.png'",
+        "'./assets/icons/icon-512.png'"
+      ],
+      [
+        "'./icon.svg'",
+        "'./assets/icons/icon.svg'"
+      ],
+      [
+        "'./mp3-worker.js'",
+        "'./assets/js/workers/mp3-worker.js'"
+      ],
+      [
+        "'./recordings.js'",
+        "'./assets/js/data/recordings.js'"
+      ],
+      [
+        "'./saints.js'",
+        "'./assets/js/data/calendar/saints.js'"
+      ],
+      [
+        "'./saints_additional.js'",
+        "'./assets/js/data/calendar/saints-additional.js'"
+      ],
+      [
+        "'./saints_bulk.js'",
+        "'./assets/js/data/calendar/saints-bulk.js'"
+      ],
+      [
+        "'./saints_rubrics.js'",
+        "'./assets/js/data/calendar/saints-rubrics.js'"
+      ],
+      [
+        "'./style.css'",
+        "'./assets/css/style.css'"
+      ],
+      [
+        "'./synaxis-logo.png'",
+        "'./assets/images/synaxis-logo.png'"
+      ],
+      [
+        "'./synaxis-photo.webp'",
+        "'./assets/images/synaxis-photo.webp'"
+      ],
+      [
+        "synaxis-pwa-v65-1-no-page-zoom",
+        "synaxis-pwa-v65-1-no-page-zoom-structure-1"
+      ]
+    ],
+    "assets/js/app.js": [
+      [
+        "src=\"synaxis-photo.webp\"",
+        "src=\"assets/images/synaxis-photo.webp\""
+      ]
+    ],
+    "assets/js/admin/admin.js": [
+      [
+        "new Worker('mp3-worker.js?v=55')",
+        "new Worker('assets/js/workers/mp3-worker.js?v=55')"
+      ]
+    ]
+  }
+}

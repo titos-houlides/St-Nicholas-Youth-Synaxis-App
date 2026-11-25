@@ -1,0 +1,1374 @@
+{
+  "id": "14-12-editorial",
+  "status": "source-reviewed",
+  "reviewedOn": "2026-11-24",
+  "validation": {
+    "focusedChecks": "Source fingerprints, guarded model and exactly-once accounting passed after this monthly batch.",
+    "annualRegression": {
+      "automatedTestsPassed": 18,
+      "results": "docs/calendar/editorial/annual-validation.txt",
+      "chromeResults": "docs/calendar/editorial/screenshots/annual-coverage/browser-results.json",
+      "renderedDates": 366,
+      "eventsScreenshotPairsPixelIdentical": 4,
+      "approvedNovember25ScreenshotPairsPixelIdentical": 2
+    }
+  },
+  "scope": "Individually reviewed 12 records; existing Greek text unchanged. Unverified local variants remain unlinked with specific reasons.",
+  "days": {
+    "12-10": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=330"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Three independently named Alexandrian martyrs retain access to their explicitly shared hymn.",
+          "correction": "Associate original row 0 only with Ἅγιος Μάρτυς Μηνᾶς ὁ Καλλικέλαδος; Ἅγιος Μάρτυς Ἑρμογένης; Ἅγιος Μάρτυς Εὔγραφος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH names all three and explicitly assigns the matching abstinence/passion hymn in Plagal Fourth Tone.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Μηνᾶς ὁ Καλλικέλαδος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=330"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Ἑρμογένης",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=330"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Εὔγραφος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=330"
+        }
+      ]
+    },
+    "12-11": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/11"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Retain one identified subject and its supported original hymn.",
+          "correction": "Associate original row 0 only with Ὅσιος Δανιὴλ ὁ Στυλίτης. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA assigns the corresponding pillar-of-patience hymn in Tone 1 to Daniel the Stylite.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Δανιὴλ ὁ Στυλίτης",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/11"
+        }
+      ]
+    },
+    "12-12": {
+      "sources": [
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/12/12/ma/gr-en/se.m12.d12.ma.pdf"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Retain one identified subject and its supported original hymn.",
+          "correction": "Associate original row 0 only with Ἅγιος Σπυρίδων Ἐπίσκοπος Τριμυθοῦντος ὁ Θαυματουργός. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH explicitly names Spyridon in the First Council champion hymn in Mode 1.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Σπυρίδων Ἐπίσκοπος Τριμυθοῦντος ὁ Θαυματουργός",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/12/12/ma/gr-en/se.m12.d12.ma.pdf"
+        }
+      ]
+    },
+    "12-13": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=335",
+        "https://www.oca.org/saints/troparia/2025/12/13"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Five independently named martyrs share the explicitly supported plural hymn.",
+          "correction": "Associate original row 0 only with Ἅγιος Μάρτυς Εὐστράτιος; Ἅγιος Μάρτυς Αὐξέντιος; Ἅγιος Μάρτυς Εὐγένιος; Ἅγιος Μάρτυς Μαρδάριος; Ἅγιος Μάρτυς Ὀρέστης. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH explicitly assigns the local plural martyr formula in Fourth Tone to the named five. OCA independently identifies Lucy, but supplies a different composition and Tone 5.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Lucy remains a separate card; do not borrow the five martyrs’ hymn.",
+          "correction": "Retain original row 1 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High: GOARCH explicitly assigns the local plural martyr formula in Fourth Tone to the named five. OCA independently identifies Lucy, but supplies a different composition and Tone 5.",
+          "limitation": "Lucy is identified as the virgin martyr of Syracuse, but the local generic lamb Tone 4 variant is not corroborated by the consulted official source, which gives a distinct Tone 5 hymn."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Εὐστράτιος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=335"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Αὐξέντιος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=335"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Εὐγένιος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=335"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Μαρδάριος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=335"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Ὀρέστης",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=335"
+        },
+        {
+          "label": "Ἁγία Μάρτυς Λουκία ἡ Παρθένος",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=335"
+        }
+      ]
+    },
+    "12-14": {
+      "sources": [
+        "https://digitalchantstand.goarch.org/goa/dcs/h/s/2026/12/14/ma/gr-en/index.html",
+        "https://www.oca.org/saints/troparia/2025/12/14"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Separate the six explicitly named saints; preserve their unnamed companions as a legitimate residual collective, without repeating the named six.",
+          "correction": "Associate original row 0 only with Ἅγιος Μάρτυς Θύρσος; Ἅγιος Μάρτυς Λεύκιος; Ἅγιος Μάρτυς Καλλίνικος; Ἅγιος Μάρτυς Φιλήμων; Ἅγιος Μάρτυς Ἀπολλώνιος; Ἅγιος Μάρτυς Ἀριανός; Οἱ σὺν τῷ Ἁγίῳ Ἀριανῷ Μάρτυρες. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH service title names the six and Arianus’s companions and explicitly assigns their plural martyr apolytikion in Mode 4. OCA’s alternate Tone 3 hymn does not invalidate this Greek variant.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Θύρσος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/h/s/2026/12/14/ma/gr-en/index.html"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Λεύκιος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/h/s/2026/12/14/ma/gr-en/index.html"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Καλλίνικος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/h/s/2026/12/14/ma/gr-en/index.html"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Φιλήμων",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/h/s/2026/12/14/ma/gr-en/index.html"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Ἀπολλώνιος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/h/s/2026/12/14/ma/gr-en/index.html"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Ἀριανός",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/h/s/2026/12/14/ma/gr-en/index.html"
+        },
+        {
+          "label": "Οἱ σὺν τῷ Ἁγίῳ Ἀριανῷ Μάρτυρες",
+          "kind": "collective",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/h/s/2026/12/14/ma/gr-en/index.html"
+        }
+      ]
+    },
+    "12-15": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=337"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Retain one identified subject and its supported original hymn.",
+          "correction": "Associate original row 0 only with Ἅγιος Ἱερομάρτυς Ἐλευθέριος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH explicitly assigns the priestly-vesture hymn to Eleutherios in Plagal First Tone.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἱερομάρτυς Ἐλευθέριος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=337"
+        }
+      ]
+    },
+    "12-16": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=338"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Retain one identified subject and its supported original hymn.",
+          "correction": "Associate original row 0 only with Ἅγιος Προφήτης Ἀγγαῖος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH explicitly assigns the prophetic memorial formula in Second Tone to Haggai.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Προφήτης Ἀγγαῖος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=338"
+        }
+      ]
+    },
+    "12-17": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/17"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Daniel and the three named youths are independently identified; the same local hymn explicitly mentions both.",
+          "correction": "Associate original row 0 only with Ἅγιος Προφήτης Δανιήλ; Ἅγιος Παῖς Ἀνανίας; Ἅγιος Παῖς Ἀζαρίας; Ἅγιος Παῖς Μισαήλ. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA names the three youths and explicitly assigns the same corresponding Tone 2 hymn under Daniel and the youths; Dionysios’s Zakynthos/Aegina hymn is separately assigned in Tone 1.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Dionysios has his own personally named hymn, independent of the Old Testament saints.",
+          "correction": "Associate original row 1 only with Ἅγιος Διονύσιος Ἐπίσκοπος Αἰγίνης ὁ ἐκ Ζακύνθου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA names the three youths and explicitly assigns the same corresponding Tone 2 hymn under Daniel and the youths; Dionysios’s Zakynthos/Aegina hymn is separately assigned in Tone 1.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Προφήτης Δανιήλ",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/17"
+        },
+        {
+          "label": "Ἅγιος Παῖς Ἀνανίας",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/17"
+        },
+        {
+          "label": "Ἅγιος Παῖς Ἀζαρίας",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/17"
+        },
+        {
+          "label": "Ἅγιος Παῖς Μισαήλ",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/17"
+        },
+        {
+          "label": "Ἅγιος Διονύσιος Ἐπίσκοπος Αἰγίνης ὁ ἐκ Ζακύνθου",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/17"
+        }
+      ]
+    },
+    "12-18": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=343"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "legitimate-collective",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Preserve the legitimate Sebastian-and-companions martyr cohort rather than inventing individual source rows for an unnamed local group.",
+          "correction": "Associate original row 0 only with Ἅγιος Σεβαστιανὸς καὶ οἱ σὺν αὐτῷ Μάρτυρες. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH explicitly identifies this cohort on December 18 and assigns the matching plural martyr formula in Fourth Tone.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Σεβαστιανὸς καὶ οἱ σὺν αὐτῷ Μάρτυρες",
+          "kind": "collective",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=343"
+        }
+      ]
+    },
+    "12-19": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=344"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Retain one identified subject and its supported original hymn.",
+          "correction": "Associate original row 0 only with Ἅγιος Μάρτυς Βονιφάτιος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH identifies the Tarsus martyr and explicitly assigns the local singular martyr formula in Fourth Tone; do not confuse him with the bishop of Ferentino.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Βονιφάτιος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=344"
+        }
+      ]
+    },
+    "12-20": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/12/20"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Keep the Nativity forefeast independent of Ignatius.",
+          "correction": "Associate original row 0 only with Προεόρτια τῆς Χριστοῦ Γεννήσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly assigns the corresponding Bethlehem and Ignatius compositions, both in Tone 4.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "The personally named apostolic-successor hymn belongs to Ignatius only.",
+          "correction": "Associate original row 1 only with Ἅγιος Ἱερομάρτυς Ἰγνάτιος ὁ Θεοφόρος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly assigns the corresponding Bethlehem and Ignatius compositions, both in Tone 4.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Προεόρτια τῆς Χριστοῦ Γεννήσεως",
+          "kind": "forefeast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/12/20"
+        },
+        {
+          "label": "Ἅγιος Ἱερομάρτυς Ἰγνάτιος ὁ Θεοφόρος",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/12/20"
+        }
+      ]
+    },
+    "12-21": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/21"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Nativity forefeast hymn is not a martyr hymn.",
+          "correction": "Associate original row 0 only with Προεόρτια τῆς Χριστοῦ Γεννήσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High for identity/date and forefeast attribution. OCA identifies Juliana but supplies a distinct all-blameless-bride hymn in Tone 4.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Keep Juliana distinct; retain her local variant unlinked pending personal corroboration.",
+          "correction": "Retain original row 1 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High for identity/date and forefeast attribution. OCA identifies Juliana but supplies a distinct all-blameless-bride hymn in Tone 4.",
+          "limitation": "The local generic lamb hymn is not the distinct bridal composition assigned by the consulted official source. Personal attribution of this variant to Juliana of Nicomedia remains unverified."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Προεόρτια τῆς Χριστοῦ Γεννήσεως",
+          "kind": "forefeast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/21"
+        },
+        {
+          "label": "Ἁγία Μάρτυς Ἰουλιανὴ ἡ ἐν Νικομηδείᾳ",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/21"
+        }
+      ]
+    },
+    "12-22": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/22",
+        "https://www.goarch.org/chapel/saints?contentid=348"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Nativity forefeast is independent of Anastasia.",
+          "correction": "Associate original row 0 only with Προεόρτια τῆς Χριστοῦ Γεννήσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA corroborates the Bethlehem forefeast; GOARCH explicitly assigns Anastasia’s local lamb hymn in Fourth Tone, despite OCA’s alternate Tone 5 composition.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "The locally recorded lamb hymn is supported for Anastasia personally.",
+          "correction": "Associate original row 1 only with Ἁγία Μεγαλομάρτυς Ἀναστασία ἡ Φαρμακολύτρια. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA corroborates the Bethlehem forefeast; GOARCH explicitly assigns Anastasia’s local lamb hymn in Fourth Tone, despite OCA’s alternate Tone 5 composition.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Προεόρτια τῆς Χριστοῦ Γεννήσεως",
+          "kind": "forefeast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/22"
+        },
+        {
+          "label": "Ἁγία Μεγαλομάρτυς Ἀναστασία ἡ Φαρμακολύτρια",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/22"
+        }
+      ]
+    },
+    "12-23": {
+      "sources": [
+        "https://dcs.goarch.org/goa/dcs/h/s/2026/12/23/ma/en/index.html",
+        "https://www.goarch.org/chapel/saints?contentid=349"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Keep the Nativity forefeast separate.",
+          "correction": "Associate original row 0 only with Προεόρτια τῆς Χριστοῦ Γεννήσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH December 23 service explicitly assigns the matching forefeast Mode 4 and Crete Mode 3 hymns to the two distinct subjects.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "legitimate-collective",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Retain the legitimate liturgical collective of the Ten Martyrs of Crete.",
+          "correction": "Associate original row 1 only with Οἱ Ἅγιοι Δέκα Μάρτυρες οἱ ἐν Κρήτῃ. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH December 23 service explicitly assigns the matching forefeast Mode 4 and Crete Mode 3 hymns to the two distinct subjects.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Προεόρτια τῆς Χριστοῦ Γεννήσεως",
+          "kind": "forefeast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://dcs.goarch.org/goa/dcs/h/s/2026/12/23/ma/en/index.html"
+        },
+        {
+          "label": "Οἱ Ἅγιοι Δέκα Μάρτυρες οἱ ἐν Κρήτῃ",
+          "kind": "collective",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://dcs.goarch.org/goa/dcs/h/s/2026/12/23/ma/en/index.html"
+        }
+      ]
+    },
+    "12-24": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/24"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Eugenia is independently identified; the registration/Bethlehem hymn belongs to Nativity Eve, not to her.",
+          "correction": "Associate original row 0 only with Παραμονὴ τῆς Χριστοῦ Γεννήσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA identifies both subjects and explicitly assigns the corresponding registration hymn to Nativity Eve in Tone 4. No personal Eugenia hymn is present locally.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἁγία Ὁσιομάρτυς Εὐγενία",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/24"
+        },
+        {
+          "label": "Παραμονὴ τῆς Χριστοῦ Γεννήσεως",
+          "kind": "forefeast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/24"
+        }
+      ]
+    },
+    "12-26": {
+      "sources": [
+        "https://dcs.goarch.org/goa/dcs/h/s/2026/12/25/ve/en/index.html"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "One Synaxis feast card with its source-supported Nativity hymn; do not invent a second redundant feast card.",
+          "correction": "Associate original row 0 only with Σύναξις τῆς Ὑπεραγίας Θεοτόκου. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH December 26 Synaxis service explicitly uses the Nativity apolytikion in Mode 4. Preserve the local repetition instruction unchanged.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Σύναξις τῆς Ὑπεραγίας Θεοτόκου",
+          "kind": "feast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://dcs.goarch.org/goa/dcs/h/s/2026/12/25/ve/en/index.html"
+        }
+      ]
+    },
+    "12-27": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/27"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Royal-diadem hymn belongs to Stephen.",
+          "correction": "Associate original row 0 only with Ἅγιος Πρωτομάρτυς καὶ Ἀρχιδιάκονος Στέφανος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly assigns the corresponding Stephen Tone 4, Theodore Tone 8, and Nativity Tone 4 hymns separately. Theophanes is a kinship reference, not a second December 27 commemoration.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Orthodox-guide hymn belongs to Theodore the Branded, not his merely mentioned brother Theophanes.",
+          "correction": "Associate original row 1 only with Ὅσιος Θεόδωρος ὁ Γραπτὸς ὁ Ὁμολογητής. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly assigns the corresponding Stephen Tone 4, Theodore Tone 8, and Nativity Tone 4 hymns separately. Theophanes is a kinship reference, not a second December 27 commemoration.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 2,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Nativity afterfeast hymn is a separate feast record.",
+          "correction": "Associate original row 2 only with Μεθέορτα τῆς Χριστοῦ Γεννήσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly assigns the corresponding Stephen Tone 4, Theodore Tone 8, and Nativity Tone 4 hymns separately. Theophanes is a kinship reference, not a second December 27 commemoration.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Πρωτομάρτυς καὶ Ἀρχιδιάκονος Στέφανος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/27"
+        },
+        {
+          "label": "Ὅσιος Θεόδωρος ὁ Γραπτὸς ὁ Ὁμολογητής",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/27"
+        },
+        {
+          "label": "Μεθέορτα τῆς Χριστοῦ Γεννήσεως",
+          "kind": "afterfeast",
+          "records": [
+            2
+          ],
+          "hymns": [
+            2
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/27"
+        }
+      ]
+    },
+    "12-28": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/28",
+        "https://www.goarch.org/chapel/saints?contentid=357"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Retain the canonical numbered martyr collective.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High for collective identity/date and afterfeast attribution. Both OCA and GOARCH give the earth/blood martyr hymn in Second Tone, unlike the local mode.",
+          "limitation": "Local earth/blood hymn is labelled Tone 4, whereas both OCA and GOARCH explicitly assign the same composition in Tone 2. Do not rewrite the original mode or enable an unverified variant."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Keep the independently attributed Nativity afterfeast hymn.",
+          "correction": "Associate original row 1 only with Μεθέορτα τῆς Χριστοῦ Γεννήσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High for collective identity/date and afterfeast attribution. Both OCA and GOARCH give the earth/blood martyr hymn in Second Tone, unlike the local mode.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Οἱ Ἅγιοι Δισμύριοι Μάρτυρες οἱ ἐν Νικομηδείᾳ",
+          "kind": "collective",
+          "records": [
+            0
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/28"
+        },
+        {
+          "label": "Μεθέορτα τῆς Χριστοῦ Γεννήσεως",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/28"
+        }
+      ]
+    },
+    "12-29": {
+      "sources": [
+        "https://dcs.goarch.org/goa/dcs/h/s/2026/12/29/li2/gr-en/index.html"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "legitimate-collective",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Preserve the legitimate Holy Innocents collective.",
+          "correction": "Associate original row 0 only with Οἱ Ἅγιοι Δεκατέσσαρες Χιλιάδες Νήπιοι. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH December 29 service explicitly labels the matching Innocents Mode 1, Marcellus image-preserved Mode pl. 4, and Nativity Mode 4 hymns separately.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Marcellus is an independent monastic saint.",
+          "correction": "Associate original row 1 only with Ὅσιος Μάρκελλος Ἡγούμενος τῶν Ἀκοιμήτων. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH December 29 service explicitly labels the matching Innocents Mode 1, Marcellus image-preserved Mode pl. 4, and Nativity Mode 4 hymns separately.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 2,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Nativity afterfeast is independent of both.",
+          "correction": "Associate original row 2 only with Μεθέορτα τῆς Χριστοῦ Γεννήσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH December 29 service explicitly labels the matching Innocents Mode 1, Marcellus image-preserved Mode pl. 4, and Nativity Mode 4 hymns separately.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Οἱ Ἅγιοι Δεκατέσσαρες Χιλιάδες Νήπιοι",
+          "kind": "collective",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://dcs.goarch.org/goa/dcs/h/s/2026/12/29/li2/gr-en/index.html"
+        },
+        {
+          "label": "Ὅσιος Μάρκελλος Ἡγούμενος τῶν Ἀκοιμήτων",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://dcs.goarch.org/goa/dcs/h/s/2026/12/29/li2/gr-en/index.html"
+        },
+        {
+          "label": "Μεθέορτα τῆς Χριστοῦ Γεννήσεως",
+          "kind": "afterfeast",
+          "records": [
+            2
+          ],
+          "hymns": [
+            2
+          ],
+          "evidence": "https://dcs.goarch.org/goa/dcs/h/s/2026/12/29/li2/gr-en/index.html"
+        }
+      ]
+    },
+    "12-30": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/30",
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/12/30/ma/en/se.m12.d30.ma.pdf",
+        "https://www.oca.org/files/PDF/Music/December/12.30-31%20AnysiaMelania.kont.serb.yy.pdf"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Anysia and the locally anticipated service of Melania are distinct saints, neither is the authorial subject of the Nativity hymn.",
+          "correction": "Associate original row 0 only with Μεθέορτα τῆς Χριστοῦ Γεννήσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA December 30 identifies Anysia and the afterfeast; GOARCH service title explicitly includes Melania, while OCA’s Dec 30/31 service rubric corroborates anticipation because of the December 31 apodosis. No personal local hymns exist.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἁγία Μάρτυς Ἀνυσία",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/30"
+        },
+        {
+          "label": "Ὁσία Μελάνη ἡ Ῥωμαία",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/30"
+        },
+        {
+          "label": "Μεθέορτα τῆς Χριστοῦ Γεννήσεως",
+          "kind": "afterfeast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/30"
+        }
+      ]
+    },
+    "12-31": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/31"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Melania’s calendar commemoration is retained independently of the Nativity apodosis; her anticipated service on December 30 is explicitly documented, not a duplicate within either date.",
+          "correction": "Associate original row 0 only with Ἀπόδοσις τῆς Χριστοῦ Γεννήσεως. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly identifies Melania the Younger of Rome and the Nativity leavetaking, assigning the local Nativity hymn to the latter in Tone 4. No personal Melania hymn is present in this local row.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὁσία Μελάνη ἡ Ῥωμαία",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/31"
+        },
+        {
+          "label": "Ἀπόδοσις τῆς Χριστοῦ Γεννήσεως",
+          "kind": "apodosis",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/31"
+        }
+      ]
+    },
+    "12-01": {
+      "sources": [
+        "https://www.antiochpatriarchate.org/en/page/nahum-the-prophet/895/"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Retain one identified subject and its supported original hymn.",
+          "correction": "Associate original row 0 only with Ἅγιος Προφήτης Ναούμ. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: Patriarchate of Antioch explicitly assigns the memorial formula in Second Tone to Nahum. OCA’s Fourth Tone variant is not used to rewrite the local Greek metadata.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Προφήτης Ναούμ",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.antiochpatriarchate.org/en/page/nahum-the-prophet/895/"
+        }
+      ]
+    },
+    "12-02": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/02"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Retain one identified subject and its supported original hymn.",
+          "correction": "Associate original row 0 only with Ἅγιος Προφήτης Ἀββακούμ. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly assigns the corresponding prophetic memorial formula in Tone 2 to Habakkuk.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Προφήτης Ἀββακούμ",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/02"
+        }
+      ]
+    },
+    "12-03": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/12/03"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Retain one identified subject and its supported original hymn.",
+          "correction": "Associate original row 0 only with Ἅγιος Προφήτης Σοφονίας. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: OCA explicitly identifies Zephaniah and the corresponding memorial formula in Tone 2.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Προφήτης Σοφονίας",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/12/03"
+        }
+      ]
+    },
+    "12-04": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2025/12/04",
+        "https://www.goarch.org/chapel/saints?contentid=322",
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/12/04/li3/gr-en/se.m12.d04.li3.pdf"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Two Barbara variants belong to one identified saint; do not duplicate her card.",
+          "correction": "Retain original row 0 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High for the two identities and date; insufficient corroboration for all three local variants. OCA and GOARCH corroborate different compositions or modes; no original text or mode corrected.",
+          "limitation": "Local bird/snares Barbara hymn is labelled Tone 4; OCA and GOARCH explicitly give that composition in Tone 8. The local mode cannot be silently corrected."
+        },
+        {
+          "index": 1,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Preserve the second local Barbara variant without assuming every female martyr formula is personally attested.",
+          "correction": "Retain original row 1 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High for the two identities and date; insufficient corroboration for all three local variants. OCA and GOARCH corroborate different compositions or modes; no original text or mode corrected.",
+          "limitation": "Local generic lamb hymn is not the distinct Barbara-specific Tone 4 composition supplied by OCA; no independent personal attribution for this variant established."
+        },
+        {
+          "index": 2,
+          "status": "reviewed-unresolved",
+          "identityStatus": "identified",
+          "hymnStatus": "awaiting-verification",
+          "decision": "Separate John of Damascus; preserve the original nightingale hymn without substituting another composition.",
+          "correction": "Retain original row 2 without an unsupported hymn button; preserve independently established identities.",
+          "confidence": "High for the two identities and date; insufficient corroboration for all three local variants. OCA and GOARCH corroborate different compositions or modes; no original text or mode corrected.",
+          "limitation": "Local John nightingale hymn is Tone 3; consulted official sources supply Orthodox-guide/hymn-writer variants in Tone 8. This exact composition and mode remain unverified."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἁγία Μεγαλομάρτυς Βαρβάρα",
+          "kind": "saint",
+          "records": [
+            0,
+            1
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/04"
+        },
+        {
+          "label": "Ὅσιος Ἰωάννης ὁ Δαμασκηνός",
+          "kind": "saint",
+          "records": [
+            2
+          ],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2025/12/04"
+        }
+      ]
+    },
+    "12-05": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=324"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Retain one identified subject and its supported original hymn.",
+          "correction": "Associate original row 0 only with Ὅσιος Σάββας ὁ Ἡγιασμένος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH explicitly assigns the corresponding tears/desert hymn in Plagal Fourth Tone to Sabbas.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Σάββας ὁ Ἡγιασμένος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=324"
+        }
+      ]
+    },
+    "12-07": {
+      "sources": [
+        "https://digitalchantstand.goarch.org/goa/dcs/h/s/2026/12/07/li2/gr-en/index.html"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Retain one identified subject and its supported original hymn.",
+          "correction": "Associate original row 0 only with Ἅγιος Ἀμβρόσιος Ἐπίσκοπος Μεδιολάνων. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH Digital Chant Stand December 7 explicitly names Ambrose in the rule-of-faith apolytikion in Mode 4.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἀμβρόσιος Ἐπίσκοπος Μεδιολάνων",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/h/s/2026/12/07/li2/gr-en/index.html"
+        }
+      ]
+    },
+    "12-08": {
+      "sources": [
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/12/08/li3/gr-en/se.m12.d08.li3.pdf",
+        "https://www.goarch.org/chapel/saints?contentid=328"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Separate Patapius from the independently attested forefeast; no forefeast hymn occurs in the local row.",
+          "correction": "Associate original row 0 only with Ὅσιος Πατάπιος. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH’s December 8 service explicitly names Patapius in the image-preserved hymn in Mode pl. 4; its title and saint page corroborate the distinct forefeast.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Πατάπιος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/12/08/li3/gr-en/se.m12.d08.li3.pdf"
+        },
+        {
+          "label": "Προεόρτια τῆς Συλλήψεως τῆς Ἁγίας Ἄννης",
+          "kind": "forefeast",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/12/08/li3/gr-en/se.m12.d08.li3.pdf"
+        }
+      ]
+    },
+    "12-09": {
+      "sources": [
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/12/09/li2/en/se.m12.d09.li2.pdf",
+        "https://www.oca.org/saints/troparia/2025/12/09",
+        "https://digitalchantstand.goarch.org/goa/dcs/h/s/2026/12/09/li2/gr-en/index.html"
+      ],
+      "copyright": "Consulted for factual identity and attribution only. No new hymn/translation reproduced. OCA/GOARCH and other ecclesiastical sources may reserve reproduction rights; existing local dataset permission is not independently cleared or extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Conception hymn is distinct from the church-consecration commemoration.",
+          "correction": "Associate original row 0 only with Ἡ Σύλληψις τῆς Ἁγίας Ἄννης. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH December 9 service explicitly labels the corresponding consecration and Saint Anna compositions separately, both in Mode 4. The title is deliberately no more specific than the source.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "identityStatus": "identified",
+          "hymnStatus": "linked",
+          "decision": "Retain the attested generic consecration title; do not invent a church or location.",
+          "correction": "Associate original row 1 only with Ἀνάμνησις τῶν Ἐγκαινίων. Keep one card per independent subject and exactly-once source accounting.",
+          "confidence": "High: GOARCH December 9 service explicitly labels the corresponding consecration and Saint Anna compositions separately, both in Mode 4. The title is deliberately no more specific than the source.",
+          "limitation": "Identity/attribution review only; original Greek edition, punctuation, musical metadata and provenance retained verbatim. No new hymn imported; translated corroboration does not certify every Greek accent."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἡ Σύλληψις τῆς Ἁγίας Ἄννης",
+          "kind": "feast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/12/09/li2/en/se.m12.d09.li2.pdf"
+        },
+        {
+          "label": "Ἀνάμνησις τῶν Ἐγκαινίων",
+          "kind": "feast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/12/09/li2/en/se.m12.d09.li2.pdf"
+        }
+      ]
+    }
+  }
+}

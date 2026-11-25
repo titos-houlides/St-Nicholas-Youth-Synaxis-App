@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="el" class="launch-pending">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<script id="synaxis-no-page-zoom">
+/* v65.1: Disable page zoom without interfering with one-finger scrolling,
+   buttons, form input or the prayer font-size controls in Settings. */
+(() => {
+  'use strict';
+  const nonPassive = { passive: false };
+  const preventZoom = (event) => event.preventDefault();
+
+  // iOS Safari's native pinch gesture may ignore viewport maximum-scale.
+  for (const type of ['gesturestart', 'gesturechange', 'gestureend']) {
+    document.addEventListener(type, preventZoom, nonPassive);
+  }
+  document.addEventListener('touchmove', (event) => {
+    if (event.touches.length > 1) event.preventDefault();
+  }, nonPassive);
+
+  // Fallback for browsers that still zoom text on a quick double-tap.
+  // Preserve double-taps and clicks on buttons, links and editable fields.
+  let lastTap = null;
+  document.addEventListener('touchend', (event) => {
+    const target = event.target;
+    if (event.changedTouches.length !== 1 ||
+        (target instanceof Element && target.closest(
+          'button, a, summary, input, select, textarea, audio, video, [role="button"], [contenteditable]'
+        ))) {
+      lastTap = null;
+      return;
+    }
+    const touch = event.changedTouches[0];
+    const now = Date.now();
+    if (lastTap && now - lastTap.time < 300 &&
+        Math.hypot(touch.clientX - lastTap.x, touch.clientY - lastTap.y) < 30) {
+      event.preventDefault();
+      lastTap = null;
+    } else {
+      lastTap = { time: now, x: touch.clientX, y: touch.clientY };
+    }
+  }, nonPassive);
+
+  // Trackpad-pinch often arrives as Ctrl+wheel on desktop browsers.
+  document.addEventListener('wheel', (event) => {
+    if (event.ctrlKey || event.metaKey) event.preventDefault();
+  }, nonPassive);
+  // Browser-level menus/accessibility preferences may override these shortcuts.
+  document.addEventListener('keydown', (event) => {
+    if ((event.ctrlKey || event.metaKey) && !event.altKey &&
+        ['+', '=', '-', '_', '0', 'NumpadAdd', 'NumpadSubtract', 'Numpad0'].includes(event.key)) {
+      event.preventDefault();
+    }
+  }, { capture: true });
+})();
+</script>
+<style id="ios-blank-launch-guard">
+/* Blank parchment screen, before the first iOS page paint. */
+html.launch-pending,html.launch-pending body{background:#000000!important}
+html.launch-pending .app{visibility:hidden!important}
+</style>
+<meta name="theme-color" content="#000000"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Νεανική Σύναξη">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<!-- Native iOS Home Screen launch images; Safari does not generate them from manifest. -->
+<link rel="apple-touch-startup-image" href="assets/startup/launch-640x1136-v48.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-750x1334-v48.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-1125x2436-v48.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-1170x2532-v48.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-1179x2556-v48.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-1206x2622-v48.png" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-828x1792-v48.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-1242x2688-v48.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-1284x2778-v48.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-1290x2796-v48.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-1320x2868-v48.png" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-1236x2745-v48.png" media="(device-width: 412px) and (device-height: 915px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-1242x2208-v48.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-1080x2340-v48.png" media="(device-width: 360px) and (device-height: 780px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="assets/startup/launch-750x1624-v48.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+
+<title>Νεανική Σύναξη · Ι.Ν. Αγίου Νικολάου Πατρών</title><link rel="stylesheet" href="assets/css/style.css?v=65-1-nozoom">
+</head>
+<body>
+<div class="app">
+<header class="site-header" aria-label="Σταθερὴ κεφαλίδα">
+  <div class="header-art">
+    <button id="go-home" class="header-home" type="button" aria-label="Ἐπιστροφὴ στὴν Ἀρχική" title="Ἀρχική"><img class="brand-icon" src="assets/images/synaxis-logo.png" width="64" height="64" alt="Λογότυπο Νεανικῆς Συνάξεως · Ἀρχική"></button>
+    <div class="brand-title"><strong>Ι.Ν. ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ ΠΑΤΡΩΝ</strong><span>ΝΕΑΝΙΚΗ ΣΥΝΑΞΗ</span></div>
+    <button id="settings" class="header-settings" type="button" aria-label="Ρυθμίσεις και σύνδεση" title="Ρυθμίσεις και σύνδεση">
+      <svg class="header-gear-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M13.1 3.7H18.9L20 7.1L23.15 8.9L26.65 8.1L29.55 13.2L27.2 15.9V19.35L29.55 22.1L26.65 27.15L23.15 26.4L20 28.2L18.9 31H13.1L12 28.2L8.85 26.4L5.35 27.15L2.45 22.1L4.8 19.35V15.9L2.45 13.2L5.35 8.1L8.85 8.9L12 7.1Z" transform="translate(0 -1.4) scale(1 0.94)" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+        <circle cx="16" cy="16" r="4.2" stroke="currentColor" stroke-width="1.7"/>
+      </svg>
+    </button>
+  </div>
+</header>
+<aside id="appearance" class="appearance" hidden><div class="settings-title"><strong>Ἐμφάνιση</strong><button id="close-settings" aria-label="Κλείσιμο">✕</button></div><p>Χρωματικὸ θέμα</p><div id="themes" class="themes"></div><p>Μέγεθος γραμμάτων</p><div class="font-controls"><button id="smaller" aria-label="Μίκρυνση γραμμάτων">Α−</button><span id="font-size-value">100%</span><button id="bigger" aria-label="Μεγέθυνση γραμμάτων">Α+</button><button id="reset-font" aria-label="Επαναφορά μεγέθους">↺</button></div>
+<div class="reader-font-settings" aria-labelledby="reader-font-title">
+  <p id="reader-font-title">Γραμματοσειρὰ προσευχῶν</p>
+  <div class="reader-font-choices" id="reader-font-choices" role="group" aria-label="Ἐπιλογὴ γραμματοσειρᾶς">
+    <button type="button" class="reader-font-choice" data-reader-font="classic" aria-pressed="false"><span>Κλασικὴ βιβλίου</span><small class="font-sample sample-classic">Κύριε, ἐλέησον ἡμᾶς.</small></button>
+    <button type="button" class="reader-font-choice" data-reader-font="ecclesiastical" aria-pressed="false"><span>Ἐκκλησιαστική</span><small class="font-sample sample-ecclesiastical">Κύριε, ἐλέησον ἡμᾶς.</small></button>
+    <button type="button" class="reader-font-choice" data-reader-font="palatino" aria-pressed="false"><span>Παραδοσιακὴ ἔκδοση</span><small class="font-sample sample-palatino">Κύριε, ἐλέησον ἡμᾶς.</small></button>
+    <button type="button" class="reader-font-choice" data-reader-font="simple" aria-pressed="false"><span>Ἁπλὴ καὶ εὐανάγνωστη</span><small class="font-sample sample-simple">Κύριε, ἐλέησον ἡμᾶς.</small></button>
+  </div>
+  <p class="reader-font-help">Ἡ ἐπιλογὴ ἀλλάζει μόνο τὰ κείμενα προσευχῶν καὶ ἀπολυτικίων· ὄχι τὶς ἐπικεφαλίδες ἢ τὰ μενού.</p>
+</div></aside><main id="view"><div class="home-loading" aria-label="Φόρτωση Νεανικῆς Συνάξεως"></div></main>
+<nav aria-label="Κάτω πλοήγηση">
+ <button type="button" data-nav="prayers" aria-label="Προσευχές"><span aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M12 6C8 3 4 4 2 5v15c4-2 7-1 10 1 3-2 6-3 10-1V5c-3-1-7-2-10 1Zm0 0v15"/></svg></span>Προσευχές</button>
+ <button type="button" class="active" data-nav="home" aria-label="Ἀρχική"><span aria-hidden="true"><img class="nav-logo" src="assets/images/synaxis-logo.png" alt=""></span>Ἀρχική</button>
+ <button type="button" data-nav="events" aria-label="Ἐκδηλώσεις"><span aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="18" rx="2"/><path d="M7 2v5m10-5v5M2 10h20M7 15h2m5 0h2"/></svg></span>Ἐκδηλώσεις</button>
+</nav>
+</div>
+<script src="assets/js/data/prayers.js?v=64"></script>
+<script src="assets/js/data/calendar/saints.js?v=22"></script>
+<script src="assets/js/data/calendar/saints-additional.js?v=44"></script>
+<script src="assets/js/data/calendar/saints-bulk.js?v=45"></script>
+<script src="assets/js/data/calendar/saints-rubrics.js?v=47"></script>
+<script src="assets/js/data/calendar/saints-editorial.js"></script>
+<script src="assets/js/data/events.js?v=50"></script>
+<script src="assets/js/data/recordings.js?v=49"></script>
+<script src="assets/js/admin/admin.js?v=57"></script>
+<script src="assets/js/app.js?v=64"></script>
+</body></html>

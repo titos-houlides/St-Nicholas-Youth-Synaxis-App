@@ -1,0 +1,9 @@
+# Preserve exact source bytes, line endings and polytonic Greek during this archival migration.
+# Disable automatic line-ending conversion; new tooling uses LF explicitly.
+* -text
+*.png binary
+*.webp binary
+*.mp3 binary
+*.m4a binary
+*.ogg binary
+*.wav binary

@@ -1,0 +1,61 @@
+{
+  "externalRequestsBlocked": true,
+  "productionWrites": false,
+  "comparisons": [
+    "home",
+    "small",
+    "akathist-0",
+    "akathist-1",
+    "akathist-2",
+    "akathist-3",
+    "akathist-4",
+    "prayer",
+    "events",
+    "recordings",
+    "favorites",
+    "hymn-page",
+    "events-closed",
+    "events-open",
+    "events-interaction"
+  ],
+  "errors": [],
+  "missingAssets": [],
+  "chromeVersion": "Chrome/158.0.8127.88",
+  "baselineRef": "1c1e98d",
+  "auditedDateScreenshots": [
+    "audit-2-3",
+    "audit-7-12",
+    "audit-8-6",
+    "audit-8-15",
+    "audit-8-30",
+    "audit-9-17",
+    "audit-11-9",
+    "audit-11-21",
+    "audit-11-24",
+    "audit-11-25",
+    "audit-12-25",
+    "audit-12-31"
+  ],
+  "eventsScreenshotsPixelIdentical": true,
+  "approvedNovember25ScreenshotsPixelIdentical": true,
+  "screenshotDirectory": "docs/calendar/editorial/screenshots/annual-coverage",
+  "annualRenderedDates": 366,
+  "nativeDateControl": {
+    "viewports": [
+      390,
+      900
+    ],
+    "customGridAbsent": true,
+    "tabAndArrowKeys": true,
+    "enterCallsNativePicker": true,
+    "missingAndThrowingApiFallback": true,
+    "dateChangesWithoutScroll": true
+  },
+  "saintsInteractions": true,
+  "preferencePersistence": true,
+  "serviceWorker": {
+    "script": "http://127.0.0.1:54268/current/sw.js",
+    "scope": "http://127.0.0.1:54268/current/"
+  },
+  "warmedOfflineReloadAndAkathist": true
+}

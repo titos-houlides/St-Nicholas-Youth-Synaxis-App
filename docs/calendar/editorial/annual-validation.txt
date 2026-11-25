@@ -1,0 +1,28 @@
+Syntax passed: 23 JS/MJS files and inline HTML script.
+Pattern-based credential scan passed (not a proof that arbitrary secrets are absent).
+✔ Events, all non-Saints JavaScript, full hymn page and nameday integration remain byte-identical (57.0353ms)
+✔ every calendar record is represented exactly once, including reviewed records without hymns (155.3866ms)
+✔ generic or unchecked headings do not establish an individual hymn attribution (0.9114ms)
+✔ multiple supported hymns share a card without merging different or compound saints (34.5749ms)
+✔ source-backed November mappings separate saints and apodosis without rewriting hymns (36.7753ms)
+✔ Saints renders exactly one native date field and no custom calendar grid/navigation (87.5455ms)
+✔ annual presentation entities have unique stable identities and explicit source provenance (155.119ms)
+✔ mandatory independent subjects are separated; generic feast evidence is never a duplicate card (33.2946ms)
+✔ all original files survive; Phase 1 snapshots and untouched files preserve baseline bytes (2153.9532ms)
+✔ every loaded prayer, calendar, event, recording and metadata value matches baseline (41.9609ms)
+✔ editorial ledger preserves frozen queues, fingerprints and individually documented decisions (7.7794ms)
+✔ verified editorial batches use guarded original records and preserve exactly-once source accounting (189.9503ms)
+✔ January queue is reviewed; independently named subjects retain only source-supported shared or personal hymns (5.9059ms)
+✔ annual frozen work queues are individually classified, without claiming all variants are verified (76.5049ms)
+✔ major feasts, independent saints and unverified variants retain specific, supported associations (6.0845ms)
+✔ all literal runtime references exist with exact case; script order is retained (29.8216ms)
+✔ every runtime asset is served byte-for-byte over HTTP, including versioned URLs (257.2117ms)
+✔ service worker installs all relocated entries, activates and retains existing fetch semantics (35.1312ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2309.513

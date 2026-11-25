@@ -1,0 +1,32 @@
+Syntax passed: 25 JS/MJS files and inline HTML script.
+Pattern-based credential scan passed (not a proof that arbitrary secrets are absent).
+✔ calendar data is relocated verbatim from the approved app, with one runtime mapping owner (114.2531ms)
+✔ all 366 approved presentation models remain identical after extracting their data (239.2954ms)
+✔ four source layers, styles, native control and card markup retain approved bytes (244.4749ms)
+✔ HTML and service worker change only to load and precache the calendar data script (107.6885ms)
+✔ Events, all non-Saints JavaScript, full hymn page and nameday integration remain byte-identical (71.9282ms)
+✔ every calendar record is represented exactly once, including reviewed records without hymns (99.9814ms)
+✔ generic or unchecked headings do not establish an individual hymn attribution (0.8285ms)
+✔ multiple supported hymns share a card without merging different or compound saints (36.6936ms)
+✔ source-backed November mappings separate saints and apodosis without rewriting hymns (47.9406ms)
+✔ Saints renders exactly one native date field and no custom calendar grid/navigation (108.0522ms)
+✔ annual presentation entities have unique stable identities and explicit source provenance (60.0936ms)
+✔ mandatory independent subjects are separated; generic feast evidence is never a duplicate card (32.3952ms)
+✔ all original files survive; Phase 1 snapshots and untouched files preserve baseline bytes (2485.457ms)
+✔ every loaded prayer, calendar, event, recording and metadata value matches baseline (44.1791ms)
+✔ editorial ledger preserves frozen queues, fingerprints and individually documented decisions (15.8106ms)
+✔ verified editorial batches use guarded original records and preserve exactly-once source accounting (48.5022ms)
+✔ January queue is reviewed; independently named subjects retain only source-supported shared or personal hymns (2.9826ms)
+✔ annual frozen work queues are individually classified, without claiming all variants are verified (28.1757ms)
+✔ major feasts, independent saints and unverified variants retain specific, supported associations (2.1024ms)
+✔ all literal runtime references exist with exact case; script order is retained (41.9542ms)
+✔ every runtime asset is served byte-for-byte over HTTP, including versioned URLs (348.8748ms)
+✔ service worker installs all relocated entries, activates and retains existing fetch semantics (60.3997ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2726.7109

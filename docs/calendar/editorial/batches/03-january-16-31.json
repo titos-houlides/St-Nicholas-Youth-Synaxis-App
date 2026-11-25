@@ -1,0 +1,514 @@
+{
+  "id": "03-january-16-31",
+  "status": "verified",
+  "scope": "Remaining fourteen January source-queue dates: fifteen queued rows, plus the already linked Anastasius row outside the frozen queues.",
+  "days": {
+    "01-16": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/16"
+      ],
+      "copyright": "No new hymn or translation reproduced. Factual attribution only; existing local Greek and reuse status unchanged.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The local dedication and chains/Rome troparion identify the veneration of Apostle Peter's chains.",
+          "correction": "Use one specific feast card linked to original row 0 instead of an unidentified apolytikion.",
+          "confidence": "High: OCA explicitly names this January 16 observance and assigns the corresponding translated hymn in Tone 4.",
+          "limitation": "The commemoration is the veneration of the chains, not an invented additional personal memorial; exact Greek edition retained without accent normalization."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Προσκύνησις τῆς Τιμίας Ἁλύσεως τοῦ Ἀποστόλου Πέτρου",
+          "kind": "feast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/16"
+        }
+      ]
+    },
+    "01-18": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/18"
+      ],
+      "copyright": "No new source hymn copied. Factual identities and attribution added; original generic Greek variant and its permission status retained.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "Athanasius the Great and Cyril of Alexandria are independent bishops; OCA explicitly repeats the shared Tone 3 troparion under each.",
+          "correction": "Two separate saint cards, each accessing the same supported original hymn. Account for row 0 only once and omit any duplicate pair card.",
+          "confidence": "High: the local dedication names both Alexandrian archbishops; OCA's two named sections explicitly assign the corresponding hymn to each, rather than merely co-listing them on a date.",
+          "limitation": "The local Greek uses generic plural wording where the English names the bishops. Preserve the local wording and melodic-model metadata; translated corroboration is not exact-edition certification."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἀθανάσιος ὁ Μέγας, Ἀρχιεπίσκοπος Ἀλεξανδρείας",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/18"
+        },
+        {
+          "label": "Ἅγιος Κύριλλος Ἀρχιεπίσκοπος Ἀλεξανδρείας",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/18"
+        }
+      ]
+    },
+    "01-19": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/19"
+      ],
+      "copyright": "No new hymn/translation copied; factual attribution of the already supplied Greek only. No additional reuse licence claimed.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The local Egyptian dedication identifies Macarius the Great of Egypt, distinct from Macarius of Alexandria.",
+          "correction": "Link row 0 to the specifically identified Egyptian saint, without conflating the same-day Alexandrian namesake.",
+          "confidence": "High: OCA separately names both Macarii, assigning the matching desert-citizen troparion to the Egyptian in Tone 1 and a different Tone 8 troparion to the Alexandrian.",
+          "limitation": "Do not import additional same-day saints absent from the local dedication; exact Greek text, spelling and mode retained."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Μακάριος ὁ Μέγας, ὁ Αἰγύπτιος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/19"
+        }
+      ]
+    },
+    "01-20": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/20"
+      ],
+      "copyright": "No new source hymn reproduced. Factual identity and attribution only; original Greek and its reuse permissions unchanged.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The dedication and desert-rejoicing hymn identify Euthymius the Great.",
+          "correction": "Name Euthymius explicitly and associate row 0 only with his card.",
+          "confidence": "High: OCA distinguishes Euthymius the Great from other same-day namesakes and assigns the corresponding translated hymn in Tone 4.",
+          "limitation": "Translated corroboration supports attribution and mode, not every accent of the existing Greek edition; no new text imported."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Εὐθύμιος ὁ Μέγας",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/20"
+        }
+      ]
+    },
+    "01-21": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/21"
+      ],
+      "copyright": "No new hymn or translation reproduced. Existing Greek variants, including their endings and melodic-model fields, remain unchanged; factual attribution does not extend reuse rights.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The monastic apolytikion belongs to Maximus the Confessor, not Neophytus.",
+          "correction": "Separate Maximus and Neophytus; link row 0 only to Maximus.",
+          "confidence": "High attribution: the local dedication names Maximus the Confessor, the hymn explicitly names Maximus, and OCA assigns the corresponding Orthodoxy-guide troparion in Tone 8 to that saint.",
+          "limitation": "The local version has a different/shorter ending than OCA's English. No assertion of full critical-edition identity or textual completeness; preserve the supplied text verbatim."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "decision": "The martyr rubric belongs to the independently identified Neophytus of Nicea.",
+          "correction": "Link row 1 only to Neophytus; do not attach its generic singular martyr text to Maximus.",
+          "confidence": "High: local martyr rubric plus the paired dedication distinguish him; OCA explicitly assigns the matching martyr troparion in Tone 4 to Neophytus of Nicea.",
+          "limitation": "The local Greek is generic where the English names Neophytus; attribution rests on the rubric, dedication and explicit source assignment together, not a generic formula alone."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Μάξιμος ὁ Ὁμολογητής",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/21"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Νεόφυτος Νικαίας",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/21"
+        }
+      ]
+    },
+    "01-22": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/22",
+        "https://www.osotir.org/2016/01/22/to-synaksari-tis-imeras-22-1/",
+        "https://www.goarch.org/chapel/saints?contentid=399&language=en"
+      ],
+      "copyright": "Orthodox Brotherhood O Sotir supplies factual Greek-variant corroboration; OCA and GOARCH supply identities and alternative usage. No new hymn or translation copied from any of them. Existing Greek preserved; copyright/reproduction rights are not assumed cleared for publication.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The apostolic rubric and named Timothy hymn belong to Apostle Timothy, distinct from Anastasius the Persian.",
+          "correction": "One Timothy card linked only to row 0, without merging the combined source dedication into one label.",
+          "confidence": "High: local text names Timothy; OCA explicitly assigns the corresponding goodness/conscience troparion in Tone 4 to Apostle Timothy.",
+          "limitation": "Exact local Greek retained. No additional personal hymn imported and no borrowing between the two saints."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "decision": "The already linked monastic-martyr row names Anastasius and Persia; its Tone 1 Greek variant is explicitly documented by O Sotir.",
+          "correction": "Replace the generic monastic-martyr display label with Anastasius the Persian; retain row 1 and its original metadata.",
+          "confidence": "High: local named hymn and dedication agree with O Sotir's January 22 Anastasius article and expressly labelled Tone 1 apolytikion. GOARCH independently confirms the saint's identity/date.",
+          "limitation": "OCA/GOARCH list a different Tone 4 personal troparion; do not replace this attested Greek Tone 1 variant or claim all jurisdictions use the same hymn. This already-linked row is outside the initial queues."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἀπόστολος Τιμόθεος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/22"
+        },
+        {
+          "label": "Ἅγιος Ὁσιομάρτυς Ἀναστάσιος ὁ Πέρσης",
+          "kind": "saint",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.osotir.org/2016/01/22/to-synaksari-tis-imeras-22-1/"
+        }
+      ]
+    },
+    "01-23": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=400",
+        "https://digitalchantstand.goarch.org/goa/dcs/h/s/2026/01/22/ve/en/index.html"
+      ],
+      "copyright": "GOARCH reserves reproduction rights. Only factual identity and attribution added; no new English hymn or translation reproduced and no public reuse licence assumed.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "Clement of Ancyra and Agathangelus are independent martyrs; the branch/holy-flower hymn is Clement's episcopal apolytikion.",
+          "correction": "Two saint cards, row 0 linked only to Clement; Agathangelus retains a missing-local-hymn label.",
+          "confidence": "High: GOARCH names both in the life but labels the matching Fourth-Tone apolytikion specifically for Clement. The preceding-evening DCS service independently labels its matching Mode 4 hymn for Clement.",
+          "limitation": "A shared martyrdom does not establish personal attribution to Agathangelus. No hymn for him imported; local edition unchanged."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἱερομάρτυς Κλήμης Ἐπίσκοπος Ἀγκύρας",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=400"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Ἀγαθάγγελος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=400"
+        }
+      ]
+    },
+    "01-24": {
+      "sources": [
+        "https://www.goarch.org/chapel/saints?contentid=401&language=en",
+        "https://www.goarch.org/chapel/saints?contentid=402&language=en"
+      ],
+      "copyright": "GOARCH's source text carries reproduction restrictions. No new hymn or translation copied; only factual attribution of the existing Greek variant, with no new reuse licence asserted.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The local Xenia hymn is supported for Xenia of Rome, not Xenia of Saint Petersburg, who shares the date.",
+          "correction": "Disambiguate the card as Xenia of Rome and link original row 0 only to her.",
+          "confidence": "High: GOARCH content 401 explicitly assigns the matching image-preserved hymn in Plagal Fourth Tone to Xenia of Rome; content 402 has a different personal hymn for Xenia of Petersburg.",
+          "limitation": "OCA lists another Rome variant; retain the locally supplied Greek Plagal Fourth variant corroborated by GOARCH. Do not add a Petersburg card absent from local source data."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὁσία Ξένη ἡ Ῥωμαία",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.goarch.org/chapel/saints?contentid=401&language=en"
+        }
+      ]
+    },
+    "01-25": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/25"
+      ],
+      "copyright": "Factual identity and attribution only; no new source hymn copied. Original Greek and reuse status retained.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The dedication identifies Gregory the Theologian of Constantinople, distinct from Gregory of Nyssa on January 10.",
+          "correction": "Use one specifically named Gregory the Theologian card linked to row 0.",
+          "confidence": "High: OCA explicitly gives the matching theology/shepherd's-pipe troparion in Tone 1 for Gregory the Theologian.",
+          "limitation": "No cross-linking to another Gregory or automatic reuse of January 10 hymns; exact Greek edition retained."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Γρηγόριος ὁ Θεολόγος, Ἀρχιεπίσκοπος Κωνσταντινουπόλεως",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/25"
+        }
+      ]
+    },
+    "01-26": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/26"
+      ],
+      "copyright": "No new hymn/translation copied. Factual identities and common-hymn attribution only; original Greek and permission status retained.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The source's Xenophon and companions refers to his wife Mary and sons Arcadius and John, individually identified in OCA's same-day family commemoration.",
+          "correction": "Four distinct named cards with access to the attested shared family hymn; no duplicate family card and exactly-once source-row accounting.",
+          "confidence": "High identities and shared attribution: OCA expressly names all four family members in its heading and assigns the matching Tone 4 Fathers hymn to Xenophon and his family. The local generic plural dedication/hymn is preserved.",
+          "limitation": "These buttons open the common family hymn, not invented personal hymns. No additional companions inferred and no exact-edition identity asserted for OCA's translated variant."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Ξενοφῶν",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/26"
+        },
+        {
+          "label": "Ὁσία Μαρία, σύζυγος τοῦ Ὁσίου Ξενοφῶντος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/26"
+        },
+        {
+          "label": "Ὅσιος Ἀρκάδιος, υἱὸς τοῦ Ὁσίου Ξενοφῶντος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/26"
+        },
+        {
+          "label": "Ὅσιος Ἰωάννης, υἱὸς τοῦ Ὁσίου Ξενοφῶντος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/26"
+        }
+      ]
+    },
+    "01-27": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2023/01/27/100327-translation-of-the-relics-of-saint-john-chrysostom-archbishop-of"
+      ],
+      "copyright": "No new OCA text copied. Factual feast identity and attribution only; local Greek and reuse permissions unchanged.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The explicit translation-of-relics dedication identifies the January 27 observance for John Chrysostom.",
+          "correction": "One translation-of-relics feast card linked to original row 0, without an additional duplicate generic saint card.",
+          "confidence": "High: OCA's specific January 27 commemoration page explicitly assigns the corresponding grace-from-the-mouth troparion in Tone 8.",
+          "limitation": "The official page is a 2023 date instance for the same fixed January 27 feast, not evidence of a movable 2026 observance; original Greek wording retained."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἀνακομιδὴ τοῦ Λειψάνου τοῦ Ἁγίου Ἰωάννου τοῦ Χρυσοστόμου",
+          "kind": "feast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2023/01/27/100327-translation-of-the-relics-of-saint-john-chrysostom-archbishop-of"
+        }
+      ]
+    },
+    "01-28": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/28"
+      ],
+      "copyright": "No new source hymn or translation imported. Factual identity and attribution only, with existing Greek/permission status retained.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The local dedication and named hymn identify Ephraim the Syrian.",
+          "correction": "Name Ephraim explicitly and associate original row 0 with his card.",
+          "confidence": "High: OCA assigns the matching tears/desert troparion in Tone 8 to Ephraim the Syrian, consistent with the named Greek text and dedication.",
+          "limitation": "Preserve the original combined tone/automelon spelling and all polytonic text; translated corroboration does not certify every accent or melodic qualifier."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Ἐφραὶμ ὁ Σύρος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/28"
+        }
+      ]
+    },
+    "01-29": {
+      "sources": [
+        "https://www.antiochpatriarchate.org/en/page/removal-of-the-relics-of-ignatius-the-god-bearer/967/"
+      ],
+      "copyright": "Patriarchate consulted for factual feast identity and hymn attribution. No new translation or hymn text reproduced; no redistribution licence inferred. Original Greek preserved.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The local relic-translation dedication and named Ignatius hymn identify the January 29 translation of Ignatius the God-bearer's relics.",
+          "correction": "One specific translation feast card linked to row 0, without conflating it with another same-named saint or his December memorial.",
+          "confidence": "High: the Patriarchate of Antioch explicitly gives January 29 and assigns the matching apostolic-successor apolytikion in Fourth Tone to this relics observance.",
+          "limitation": "Other Orthodox sources may select a different translation troparion; the attested local variant is preserved rather than replaced. Exact Greek edition not certified from the English source."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἀνακομιδὴ τῶν Λειψάνων τοῦ Ἁγίου Ἰγνατίου τοῦ Θεοφόρου",
+          "kind": "feast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.antiochpatriarchate.org/en/page/removal-of-the-relics-of-ignatius-the-god-bearer/967/"
+        }
+      ]
+    },
+    "01-31": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/31"
+      ],
+      "copyright": "No new hymn or translation copied. Factual identities and shared attribution only; original local Greek and its reuse status retained.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The unmercenaries Cyrus and John are independently named; the shared miracle/rampart hymn is explicitly attributed to both in OCA's named heading and troparion.",
+          "correction": "Two named saint cards, each accessing the same original common hymn; no duplicate pair card and source row accounted for once.",
+          "confidence": "High: local dedication names both; OCA assigns the matching troparion in Tone 5 to the named pair and expressly names Cyrus and John within its translated variant.",
+          "limitation": "This is an attested common hymn, not a newly asserted separate personal composition. Local Greek has generic martyr wording and different political-language detail; preserve it verbatim without adapting it to OCA."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Ἀνάργυρος καὶ Μάρτυς Κῦρος",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/31"
+        },
+        {
+          "label": "Ἅγιος Ἀνάργυρος καὶ Μάρτυς Ἰωάννης",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/31"
+        }
+      ]
+    }
+  },
+  "validation": {
+    "nodeTestsPassed": 16,
+    "chromeRenderedDates": 366,
+    "eventsPixelIdenticalPairs": 4,
+    "screenshots": "docs/calendar/editorial/screenshots/03-january-16-31",
+    "baselineCommit": "176edaa"
+  }
+}

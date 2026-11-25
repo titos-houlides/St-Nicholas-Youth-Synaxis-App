@@ -1,0 +1,315 @@
+{
+  "id": "02-january-08-14",
+  "status": "verified",
+  "scope": "Next seven January dates, including the January 10 hymn-only queue item and its already identified afterfeast row.",
+  "days": {
+    "01-08": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/08"
+      ],
+      "copyright": "Factual identity and attribution only; no new copyrighted hymn or translation imported. Existing local Greek remains unchanged; no new redistribution licence asserted.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The Tone 1 Jordan hymn belongs to the Theophany afterfeast, not George or Domnica.",
+          "correction": "Separate George the Chozebite, Domnica of Constantinople and the afterfeast; link row 0 only to the latter.",
+          "confidence": "High: OCA separately names both saints and assigns the corresponding translated hymn to the afterfeast in Tone 1.",
+          "limitation": "Both saints have different external personal hymns, absent locally. No personal hymn imported; translated corroboration does not certify the exact Greek edition."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Γεώργιος ὁ Χοζεβίτης",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/08"
+        },
+        {
+          "label": "Ὁσία Δομνίκη Κωνσταντινουπόλεως",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/08"
+        },
+        {
+          "label": "Μεθέορτα τῶν Θεοφανείων",
+          "kind": "afterfeast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/08"
+        }
+      ]
+    },
+    "01-09": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/09"
+      ],
+      "copyright": "Factual attribution only. No new OCA text copied; original Greek and metadata retained without assuming new reuse rights.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The local hymn is the afterfeast troparion, not Polyeuktos's personal hymn.",
+          "correction": "Keep Polyeuktos of Melitene separate with a missing-local-hymn label; link row 0 to the afterfeast.",
+          "confidence": "High: OCA distinguishes the Tone 1 afterfeast text from both personal Polyeuktos variants.",
+          "limitation": "No personal Polyeuktos hymn is present in this local date; no external text imported. Exact Greek edition not independently certified."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Πολύευκτος Μελιτηνῆς",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/09"
+        },
+        {
+          "label": "Μεθέορτα τῶν Θεοφανείων",
+          "kind": "afterfeast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/09"
+        }
+      ]
+    },
+    "01-10": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/10"
+      ],
+      "copyright": "No new hymn text copied. OCA factual attribution corroborates the existing generic Greek variant; original text remains unchanged and its reuse permissions are not extended.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The shared Tone 4 Fathers hymn is explicitly assigned by OCA under both Gregory of Nyssa and Dometian of Melitene.",
+          "correction": "Retain two independently identified cards and allow each access to the same original hymn row, accounting for the source row only once.",
+          "confidence": "High attribution: OCA repeats the matching hymn under each named bishop and explicitly names both in its translated variant. This is affirmative support, not inference from a plural heading.",
+          "limitation": "Local Greek has a generic plural ending whereas OCA's English names the bishops. Preserve that local variant; do not claim word-for-word edition identity or import the alternative personal troparion."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "decision": "The second hymn remains the Theophany afterfeast troparion.",
+          "correction": "Preserve its existing separate afterfeast association while explicitly documenting this outside-initial-queue row.",
+          "confidence": "High: OCA's same-day afterfeast section assigns the corresponding translated Jordan text in Tone 1.",
+          "limitation": "This row was already linked at baseline and does not reduce the frozen queues; exact local Greek retained."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Γρηγόριος Ἐπίσκοπος Νύσσης",
+          "kind": "saint",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/10"
+        },
+        {
+          "label": "Ἅγιος Δομετιανὸς Ἐπίσκοπος Μελιτηνῆς",
+          "kind": "saint",
+          "records": [],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/10"
+        },
+        {
+          "label": "Μεθέορτα τῶν Θεοφανείων",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/10"
+        }
+      ]
+    },
+    "01-11": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/11"
+      ],
+      "copyright": "Factual attribution only; no new source hymn or translation imported. Existing local text and permission status unchanged.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The local Tone 1 hymn is the Theophany afterfeast troparion, not Theodosius's personal hymn.",
+          "correction": "Separate Theodosius the Cenobiarch from the afterfeast and link only the latter to row 0.",
+          "confidence": "High: OCA names Theodosius and gives a different Tone 8 personal troparion, alongside the matching Tone 1 afterfeast text.",
+          "limitation": "No personal hymn for Theodosius imported. Translated corroboration supports identity and mode, not an exact Greek critical edition."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ὅσιος Θεοδόσιος ὁ Κοινοβιάρχης",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/11"
+        },
+        {
+          "label": "Μεθέορτα τῶν Θεοφανείων",
+          "kind": "afterfeast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/11"
+        }
+      ]
+    },
+    "01-12": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/12"
+      ],
+      "copyright": "Identity and attribution facts only; no new hymn copied. Original Greek retained with no new reproduction licence claimed.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "Tatiana of Rome is independently identifiable, but the local Tone 1 hymn belongs to the Theophany afterfeast.",
+          "correction": "Separate Tatiana's card without a personal hymn; link the afterfeast only to row 0.",
+          "confidence": "High: OCA separates Tatiana's different Tone 4 troparion from the corresponding afterfeast text in Tone 1.",
+          "limitation": "Unnamed companions in OCA's fuller heading are not invented as new local individuals. No external personal hymn imported; local edition unchanged."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἁγία Μάρτυς Τατιανὴ τῆς Ῥώμης",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/12"
+        },
+        {
+          "label": "Μεθέορτα τῶν Θεοφανείων",
+          "kind": "afterfeast",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/12"
+        }
+      ]
+    },
+    "01-13": {
+      "sources": [
+        "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/01/13/ma8/gr-en/se.2026.hc.m01.ma8.gr-en.pdf",
+        "https://www.oca.org/saints/troparia/2026/01/13",
+        "https://www.oca.org/saints/troparia/2026/01/14"
+      ],
+      "copyright": "GOARCH parish-worship PDF permissions are not blanket redistribution permission. No new hymn or translation copied; only factual attribution and links added to the supplied local Greek, whose edition and reuse status remain unchanged.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "legitimate-collective",
+          "decision": "The local dedication explicitly combines Hermylus/Stratonicus with the transferred service of the Abbots. The Fathers hymn belongs to the Sinai/Raithu monastic collective, not individually to either martyr.",
+          "correction": "Separate Hermylus and Stratonicus without personal hymns; retain one collective card for the Sinai/Raithu Fathers linked to row 0.",
+          "confidence": "High with documented calendar tradition: GOARCH's January 13 service names the Sinai/Raithu Fathers in its opening commemoration and gives the corresponding Greek Mode 4 Fathers hymn on PDF page 19. OCA explicitly attributes it to that collective on January 14 and gives a different martyr hymn on January 13. The local transfer rubric corroborates Greek placement.",
+          "limitation": "Greek usage transfers the collective service to January 13 before the apodosis; OCA's January 14 date is not silently imposed. Local grammatical/typographical anomalies in the hymn are preserved, not corrected."
+        },
+        {
+          "index": 1,
+          "status": "resolved",
+          "decision": "The Tone 1 Jordan hymn belongs to the Theophany afterfeast, independent of the combined dedication.",
+          "correction": "Give the afterfeast its own card linked only to row 1.",
+          "confidence": "High: the GOARCH PDF page 19 identifies the corresponding Greek text as the feast apolytikion in Mode 1; OCA January 13 corroborates afterfeast attribution.",
+          "limitation": "No hymn of Hermylus or Stratonicus is present locally; no imported text or unsupported individual attribution."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἅγιος Μάρτυς Ἑρμύλος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/13"
+        },
+        {
+          "label": "Ἅγιος Μάρτυς Στρατόνικος",
+          "kind": "saint",
+          "records": [],
+          "hymns": [],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/13"
+        },
+        {
+          "label": "Ὅσιοι Πατέρες οἱ ἐν Σινᾷ καὶ Ῥαϊθῷ ἀναιρεθέντες",
+          "kind": "collective",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://digitalchantstand.goarch.org/goa/dcs/p/s/2026/01/13/ma8/gr-en/se.2026.hc.m01.ma8.gr-en.pdf"
+        },
+        {
+          "label": "Μεθέορτα τῶν Θεοφανείων",
+          "kind": "afterfeast",
+          "records": [
+            1
+          ],
+          "hymns": [
+            1
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/13"
+        }
+      ]
+    },
+    "01-14": {
+      "sources": [
+        "https://www.oca.org/saints/troparia/2026/01/14"
+      ],
+      "copyright": "Factual feast identity and attribution only. No new source hymn copied; original Greek, repetition rubric and reuse status retained.",
+      "reviews": [
+        {
+          "index": 0,
+          "status": "resolved",
+          "decision": "The explicit local apodosis dedication and Tone 1 Jordan hymn identify the Theophany leavetaking.",
+          "correction": "Use one apodosis card linked to the original row, without a duplicate generic feast card.",
+          "confidence": "High: OCA explicitly identifies the leavetaking on January 14 and assigns the corresponding troparion in Tone 1.",
+          "limitation": "Retain the local repetition qualifier verbatim. Do not import OCA-only saints or duplicate the Fathers service already transferred to January 13 in the local Greek source."
+        }
+      ],
+      "subjects": [
+        {
+          "label": "Ἀπόδοσις τῶν Ἁγίων Θεοφανείων",
+          "kind": "apodosis",
+          "records": [
+            0
+          ],
+          "hymns": [
+            0
+          ],
+          "evidence": "https://www.oca.org/saints/troparia/2026/01/14"
+        }
+      ]
+    }
+  },
+  "validation": {
+    "nodeTestsPassed": 15,
+    "chromeRenderedDates": 366,
+    "eventsPixelIdenticalPairs": 4,
+    "screenshots": "docs/calendar/editorial/screenshots/02-january-08-14",
+    "baselineCommit": "6f67232"
+  }
+}
