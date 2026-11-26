@@ -50,5 +50,6 @@ test('HTML and service worker change only to load and precache the calendar data
  const line='<script src="assets/js/data/calendar/saints-editorial.js"></script>\n';
  assert.equal(read('index.html').toString().replace(line,'').replace('<script src="assets/js/recordings/recording-views.js"></script>\n',''),previous('index.html').toString());
  const old="'./assets/js/data/calendar/saints-rubrics.js',";
- assert.equal(read('sw.js').toString().replace("'./assets/js/recordings/recording-views.js',",''),previous('sw.js').toString().replace(old,old+"'./assets/js/data/calendar/saints-editorial.js',"));
+ const withoutCacheVersion=text=>text.replace(/^const CACHE='[^']+';/,"const CACHE='<release-version>';");
+ assert.equal(withoutCacheVersion(read('sw.js').toString().replace("'./assets/js/recordings/recording-views.js',",'')),withoutCacheVersion(previous('sw.js').toString().replace(old,old+"'./assets/js/data/calendar/saints-editorial.js',")));
 });

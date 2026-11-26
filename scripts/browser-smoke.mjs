@@ -342,7 +342,8 @@ try {
   await waitFor('Boolean(navigator.serviceWorker.controller)');
   report.serviceWorker = await evaluate(`navigator.serviceWorker.ready.then(r=>({script:r.active.scriptURL,scope:r.scope}))`);
   assert.ok(report.serviceWorker.script.endsWith('/current/sw.js'));
-  const cacheState = await evaluate(`(async()=>{const c=await caches.open('synaxis-pwa-v65-1-no-page-zoom-structure-1');const missing=[];for(const u of [...document.scripts].filter(s=>s.src && new URL(s.src).origin===location.origin).map(s=>s.src).concat([...document.querySelectorAll('link[rel="stylesheet"]')].map(s=>s.href))){if(!await c.match(u))missing.push(u)}return {missing,keys:(await c.keys()).map(r=>r.url)}})()`);
+  const cacheName = read('sw.js').toString().match(/const CACHE='([^']+)'/)[1];
+  const cacheState = await evaluate(`(async()=>{const c=await caches.open('${cacheName}');const missing=[];for(const u of [...document.scripts].filter(s=>s.src && new URL(s.src).origin===location.origin).map(s=>s.src).concat([...document.querySelectorAll('link[rel="stylesheet"]')].map(s=>s.href))){if(!await c.match(u))missing.push(u)}return {missing,keys:(await c.keys()).map(r=>r.url)}})()`);
   assert.deepEqual(cacheState.missing, [], 'versioned script and CSS requests have warmed the runtime cache: '+JSON.stringify(cacheState));
   await send('Network.emulateNetworkConditions', { offline: true, latency: 0, downloadThroughput: 0, uploadThroughput: 0 });
   await evaluate('window.__smokeOldDocument=true');

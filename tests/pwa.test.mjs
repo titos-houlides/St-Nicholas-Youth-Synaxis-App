@@ -35,8 +35,11 @@ test('service worker installs all relocated entries, activates and retains exist
   assert.ok(skipped);
   assert.ok([...stores.values()][0].has('http://localhost/assets/js/data/prayers.js'));
   assert.ok([...stores.values()][0].has('http://localhost/assets/js/data/calendar/saints-editorial.js'));
+  assert.ok(stores.has('synaxis-pwa-v65-1-prayer-header-82a502a'));
+  stores.set('synaxis-pwa-v65-1-no-page-zoom-structure-1',new Map());
   handlers.activate({ waitUntil(promise) { pending = promise; } }); await pending;
   assert.ok(claimed);
+  assert.ok(!stores.has('synaxis-pwa-v65-1-no-page-zoom-structure-1'));
   async function request(url, method = 'GET') {
     let response;
     handlers.fetch({ request: { url, method }, respondWith(promise) { response = promise; } });

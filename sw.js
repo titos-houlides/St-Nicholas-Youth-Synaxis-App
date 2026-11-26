@@ -1,4 +1,4 @@
-const CACHE='synaxis-pwa-v65-1-no-page-zoom-structure-1';
+const CACHE='synaxis-pwa-v65-1-prayer-header-82a502a';
 const FILES=['./','./index.html','./assets/css/style.css','./assets/js/data/prayers.js','./assets/js/data/calendar/saints.js','./assets/js/data/calendar/saints-additional.js','./assets/js/data/calendar/saints-bulk.js','./assets/js/data/calendar/saints-rubrics.js','./assets/js/data/calendar/saints-editorial.js','./assets/js/data/events.js','./assets/js/data/recordings.js','./assets/js/recordings/recording-views.js','./assets/js/admin/admin.js','./assets/js/workers/mp3-worker.js','./assets/js/app.js','./manifest.webmanifest','./assets/icons/icon.svg','./assets/icons/icon-180.png','./assets/icons/icon-192.png','./assets/icons/icon-512.png','./assets/images/synaxis-photo.webp','./assets/images/synaxis-logo.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
