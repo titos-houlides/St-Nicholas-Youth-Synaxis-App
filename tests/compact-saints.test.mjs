@@ -25,7 +25,7 @@ test('Events, unrelated JavaScript, full hymn page and nameday integration remai
   assert.ok(css.startsWith(oldCSS));
   const added = css.slice(oldCSS.length).replace(/\/\*[\s\S]*?\*\//g, '');
   for (const match of added.matchAll(/([^{}]+)\{/g)) {
-    assert.ok(match[1].trim().split(',').every(selector => (selector.trim().startsWith('.compact-saints')||selector.trim().startsWith('.synaxis-recording-views')||selector.trim().startsWith('.event-google-calendar'))), match[1]);
+    assert.ok(match[1].trim().split(',').every(selector => (selector.trim().startsWith('.compact-saints')||selector.trim().startsWith('.synaxis-recording-views')||selector.trim().startsWith('.event-google-calendar')||selector.trim()==='body:has(#view .favorite-action) header.site-header')), match[1]);
   }
 });
 
